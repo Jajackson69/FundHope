@@ -1,0 +1,30 @@
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\appsettings.json
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\FundHope(Web) Presentation.staticwebassets.runtime.json
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\FundHope(Web) Presentation.exe
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\FundHope(Web) Presentation.deps.json
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\FundHope(Web) Presentation.runtimeconfig.json
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\FundHope(Web) Presentation.dll
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\FundHope(Web) Presentation.pdb
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.AssemblyInfoInputs.cache
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.AssemblyInfo.cs
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.csproj.CoreCompileInputs.cache
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.RazorAssemblyInfo.cache
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.RazorAssemblyInfo.cs
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\staticwebassets\msbuild.FundHope(Web) Presentation.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\staticwebassets\msbuild.build.FundHope(Web) Presentation.props
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.FundHope(Web) Presentation.props
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.FundHope(Web) Presentation.props
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\scopedcss\bundle\FundHope(Web) Presentation.styles.css
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\scopedcss\projectbundle\FundHope(Web) Presentation.bundle.scp.css
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.dll
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\refint\FundHope(Web) Presentation.dll
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.pdb
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.genruntimeconfig.cache
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\ref\FundHope(Web) Presentation.dll

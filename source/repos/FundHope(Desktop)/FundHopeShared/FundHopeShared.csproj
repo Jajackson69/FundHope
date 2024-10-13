@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FundHope(Desktop)\FundHope(Desktop).csproj" />
+    <ProjectReference Include="..\FundHopeBLL\FundHopeBLL.csproj" />
+    <ProjectReference Include="..\FundHopeDAL\FundHopeDAL.csproj" />
+  </ItemGroup>
+
+</Project>

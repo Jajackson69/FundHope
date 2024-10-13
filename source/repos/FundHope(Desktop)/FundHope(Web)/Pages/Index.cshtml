@@ -1,0 +1,78 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "FundHope - Home";
+}
+
+<div class="container">
+    <!-- Top navigation bar -->
+    <div class="navbar">
+        <a href="#" class="navbar-item">Log In</a>
+        <a href="/Whoweare" class="navbar-item">Who we are</a>
+        <a href="/Projects" class="navbar-item">Projects</a>
+        <a href="/Popular" class="navbar-item">Popular</a>
+        <a href="/DonateNow" class="navbar-item">Donate Now</a>
+        <input type="text" class="search-bar" placeholder="Search">
+        <button class="search-btn">Search</button>
+    </div>
+
+    <!-- Sidebar for categories and links -->
+    <div class="row">
+        <div class="col-md-3">
+            <div class="sidebar">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="/Info">Info</a></li>
+                    <li><a href="/Profile">Profile</a></li>
+                    <li><a href="/CreateProject">Create Project</a></li>
+                    <li><a href="/FAQ">FAQ</a></li>
+                    <li><a href="/Links">Links</a></li>
+                    <li><a href="/Goals">Goals</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!--Main content section: Projects-->
+        <div class="col-md-6">
+            <div class="project-feature">
+                <h3>Featured Project</h3>
+                <div class="project-thumbnail">
+                    <img src="~/images/BlindKidDog.jpg" alt="FundHope Project" class="img-fluid" />
+                </div>
+                <div class="project-description">
+                    <p>FundHope strives to help communities, so come and join us to fund hope at FundHope</p>
+                </div>
+                <div class="share-section">
+                    <button class="btn btn-secondary">Share</button>
+                </div>
+                <div class="pagination">
+                    <a href="#" class="previous">&lt;</a>
+                    <a href="#" class="next">&gt;</a>
+                </div>
+                <div class="donate-button">
+                    <button class="btn btn-primary">Donate</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Donation details sidebar -->
+        <div class="col-md-3">
+            <div class="donation-info">
+                <h3>Amount:</h3>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 50%;"></div>
+                </div>
+                <p>50% funded</p>
+                <h4>Donors:</h4>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 50%;"></div>
+                </div>
+                <p>24 donors</p>
+                <p>1400 reached of the target amount of 3000</p>
+                <h4>Target Amount:</h4>
+                <p>3000€</p>
+            </div>
+        </div>
+    </div>
+</div>
+

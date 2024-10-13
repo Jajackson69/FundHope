@@ -1,0 +1,17 @@
+Project Structure
+Web Application (ASP.NET Core)
+
+This will serve as the front-end for users to interact with the crowdfunding platform.
+It will communicate with the business logic and data access layers.
+Desktop Application (Windows Forms)
+
+This will allow administrators or users with specific permissions to manage projects, users, etc.
+It will also interact with the business logic and data access layers.
+Database
+
+This will store all necessary data, such as user information, projects, contributions, etc.
+Class Libraries
+
+CrowdfundingBLL: Business logic layer for both applications.
+CrowdfundingDAL: Data access layer for interacting with the database.
+CrowdfundingShared: Shared models and utilities.
