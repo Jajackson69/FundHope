@@ -1,25 +1,43 @@
+using FundHopeBLL;
+using FundHopeDAL;
+using FundHopeBLL.Interface;
+using FundHopeDAL.Interface;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// Get connection string from configuration
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+
+// Register services for dependency injection
+
+// Register data access services
+builder.Services.AddScoped<IUserDataAccess>(_ => new UserDataAccess(connectionString));
+builder.Services.AddScoped<ICampaignDataAccess>(_ => new CampaignDataAccess(connectionString));
+
+// Register business logic services
+builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<ICampaignService, CampaignService>();
+
+// Register Razor Pages and session services
 builder.Services.AddRazorPages();
+builder.Services.AddSession(options =>
+{
+    options.IdleTimeout = TimeSpan.FromMinutes(30); // Session timeout
+    options.Cookie.HttpOnly = true;                // Secure session cookies
+    options.Cookie.IsEssential = true;             // Essential cookies
+});
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (!app.Environment.IsDevelopment())
-{
-    app.UseExceptionHandler("/Error");
-    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
-    app.UseHsts();
-}
+// Middleware pipeline setup
+app.UseHttpsRedirection();  // Redirect HTTP to HTTPS
+app.UseStaticFiles();       // Serve static files (images, JS, CSS)
+app.UseRouting();           // Enable routing
+app.UseSession();           // Enable session middleware
+app.UseAuthorization();     // Authorization middleware
 
-app.UseHttpsRedirection();
-app.UseStaticFiles();
+// Map Razor Pages
+app.MapRazorPages();        // Map all Razor Pages to their respective routes
 
-app.UseRouting();
-
-app.UseAuthorization();
-
-app.MapRazorPages();
-
+// Run the application
 app.Run();

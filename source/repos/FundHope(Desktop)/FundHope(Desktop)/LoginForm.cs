@@ -1,21 +1,22 @@
 ﻿using System;
 using System.Windows.Forms;
-using FundHopeBLL;
+using FundHopeBLL.Interface;
 
 namespace FundHope_Desktop_
 {
     public partial class LoginForm : Form
     {
-        private UserService userService = new UserService();
+        private readonly IUserService _userService;
 
-        public LoginForm()
+        public LoginForm(IUserService userService)
         {
             InitializeComponent();
+            _userService = userService;
         }
 
         private void buttonCancel_Click(object sender, EventArgs e)
         {
-            Application.Exit(); // Close the application
+            Application.Exit();
         }
 
         private void buttonLogin_Click(object sender, EventArgs e)
@@ -23,17 +24,23 @@ namespace FundHope_Desktop_
             string username = textBoxUsername.Text;
             string password = textBoxPassword.Text;
 
-            if (userService.AuthenticateUser(username, password))
+            try
             {
-                MessageBox.Show("Login successful!", "Success", MessageBoxButtons.OK);
-                // Open Admin Dashboard
-                this.Hide(); // Hide the login form
-                AdminDashboardForm adminDashboard = new AdminDashboardForm();
-                adminDashboard.Show();
+                if (_userService.AuthenticateAdminUser(username, password)) // checks if user is admin
+                {
+                    MessageBox.Show("Login successful!", "Success", MessageBoxButtons.OK);
+                    this.Hide();
+                    var adminDashboard = new AdminDashboardForm();
+                    adminDashboard.Show();
+                }
+                else
+                {
+                    MessageBox.Show("Invalid username or password, or you are not an admin.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
             }
-            else
+            catch (Exception ex)
             {
-                MessageBox.Show("Invalid username or password.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("An error occurred: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

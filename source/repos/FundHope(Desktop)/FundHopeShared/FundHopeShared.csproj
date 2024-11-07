@@ -5,9 +5,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\FundHope(Desktop)\FundHope(Desktop).csproj" />
-    <ProjectReference Include="..\FundHopeBLL\FundHopeBLL.csproj" />
-    <ProjectReference Include="..\FundHopeDAL\FundHopeDAL.csproj" />
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
   </ItemGroup>
 
 </Project>

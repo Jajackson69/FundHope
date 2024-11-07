@@ -1,0 +1,4 @@
+MIEKE : Change UML, add security check part in a database part of the code/ add more functionalities.
+ANDREA : Show full project documents with functionalities/modify UML.
+RAFAYEL : Separate folder documents from code/to the form add novalidate/Showcase progress and discuss with him every Thursday.
+JESSIE : Do Desktop part of the code.

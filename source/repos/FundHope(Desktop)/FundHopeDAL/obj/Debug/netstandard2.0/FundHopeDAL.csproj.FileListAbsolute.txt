@@ -1,10 +1,13 @@
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Debug\netstandard2.0\FundHopeDAL.deps.json
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Debug\netstandard2.0\FundHopeDAL.dll
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Debug\netstandard2.0\FundHopeDAL.pdb
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Debug\netstandard2.0\FundHopeShared.dll
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Debug\netstandard2.0\FundHopeShared.pdb
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Debug\netstandard2.0\FundHopeDAL.csproj.AssemblyReference.cache
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Debug\netstandard2.0\FundHopeDAL.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Debug\netstandard2.0\FundHopeDAL.AssemblyInfoInputs.cache
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Debug\netstandard2.0\FundHopeDAL.AssemblyInfo.cs
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Debug\netstandard2.0\FundHopeDAL.csproj.CoreCompileInputs.cache
+C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Debug\netstandard2.0\FundHope.7B7E5B83.Up2Date
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Debug\netstandard2.0\FundHopeDAL.dll
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Debug\netstandard2.0\FundHopeDAL.pdb

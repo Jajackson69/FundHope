@@ -1,28 +1,40 @@
-﻿using System;
-using System.Data;
-using FundHopeDAL;
+﻿using FundHopeBLL.Interface;
+using FundHopeDAL.Interface;
+using FundHopeShared;
+using FundHopeShared.User;
 
 namespace FundHopeBLL
 {
-    public class UserService
+    public class UserService : IUserService
     {
-        private UserDataAccess userDataAccess = new UserDataAccess();
+        private readonly IUserDataAccess _userDataAccess;
+
+        public UserService(IUserDataAccess userDataAccess)
+        {
+            _userDataAccess = userDataAccess;
+        }
+
+        public bool AuthenticateAdminUser(string username, string password)
+        {
+            var user = _userDataAccess.GetUser(username, password);
+            return user is AdminUser;
+        }
 
         public bool AuthenticateUser(string username, string password)
         {
-            DataTable userTable = userDataAccess.GetUser(username, password);
+            var user = _userDataAccess.GetUser(username, password);
+            return user != null; // Returns true if user exists, false otherwise
+        }
 
-            if (userTable.Rows.Count > 0)
+        public bool RegisterUser(string username, string password, string email)
+        {
+            if (_userDataAccess.GetUser(username, password) != null)
             {
-                // Admin exists, valid
-                int role = Convert.ToInt32(userTable.Rows[0]["Role"]);
-                if (role == 1) // Admin
-                {
-                    return true;
-                }
+                return false; // User already exists
             }
 
-            return false; // Not Admin Authentication failed
+            // Insert the new user into the database (UserID is auto-incremented)
+            return _userDataAccess.InsertUser(username, password, email, UserRole.RegularUser);
         }
     }
 }

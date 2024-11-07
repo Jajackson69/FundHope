@@ -11,4 +11,13 @@
     <Folder Include="wwwroot\images\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FundHopeBLL\FundHopeBLL.csproj" />
+    <ProjectReference Include="..\FundHopeShared\FundHopeShared.csproj" />
+  </ItemGroup>
+
 </Project>

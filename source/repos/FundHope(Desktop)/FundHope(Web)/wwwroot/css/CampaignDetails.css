@@ -1,0 +1,112 @@
+﻿/* CampaignDetails.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.campaign-container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campaign-image img {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.campaign-info h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.category {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.progress-section {
+    margin: 15px 0;
+}
+
+.amount-raised {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.progress-bar {
+    background-color: #e9ecef;
+    border-radius: 5px;
+    height: 10px;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress {
+    background-color: #28a745;
+    height: 100%;
+    width: 0; /* dynamic width based on progress percentage */
+    border-radius: 5px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.donate-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.share-button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.donate-button:hover {
+    background-color: #0056b3;
+}
+
+.share-button:hover {
+    background-color: #5a6268;
+}
+
+.campaign-description h2 {
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.campaign-description p {
+    line-height: 1.6;
+}
+
+.campaign-details p {
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+}

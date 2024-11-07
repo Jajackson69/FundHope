@@ -1,0 +1,47 @@
+﻿@page "{id:int}"
+@model CampaignDetailsModel
+
+<link rel="stylesheet" href="~/css/CampaignOwnerDetails.css" asp-append-version="true" />
+
+<div class="campaign-container">
+    <!-- Campaign Image Section -->
+    <div class="campaign-image">
+        <img src="@Model.Campaign.Picture" alt="@Model.Campaign.Title" />
+    </div>
+
+    <!-- Campaign Info Section -->
+    <div class="campaign-info">
+        <h1>@Model.Campaign.Title</h1>
+        <p class="category">@Model.Campaign.Category</p>
+
+        <!-- Progress and Goal Section -->
+        <div class="progress-section">
+            <p class="amount-raised">@String.Format("{0:C}", Model.Campaign.AmountRaised) raised of @String.Format("{0:C}", Model.Campaign.AmountToRaise) goal</p>
+            <div class="progress-bar">
+                <div class="progress" style="width: @Model.Campaign.ProgressPercentage%"></div>
+            </div>
+        </div>
+
+        <!-- Action Buttons for Campaign Owner -->
+        <div class="owner-action-buttons">
+            <a asp-page="/EditCampaign" asp-route-id="@Model.Campaign.Id" class="edit-button">Edit Campaign</a>
+            <a asp-page="/ManageDonations" asp-route-id="@Model.Campaign.Id" class="manage-button">Manage Donations</a>
+            <a asp-page="/ViewAnalytics" asp-route-id="@Model.Campaign.Id" class="analytics-button">View Analytics</a>
+            <form method="post" asp-page-handler="Delete" asp-route-id="@Model.Campaign.Id" style="display:inline;">
+                <button type="submit" class="delete-button">Delete Campaign</button>
+            </form>
+        </div>
+
+        <!-- Campaign Description -->
+        <div class="campaign-description">
+            <h2>Story</h2>
+            <p>@Model.Campaign.Description</p>
+        </div>
+
+        <!-- Additional Campaign Details -->
+        <div class="campaign-details">
+            <p><strong>Image Description:</strong> @Model.Campaign.ImageDescription</p>
+            <p><strong>End Date:</strong> @Model.Campaign.DateLimit?.ToString("MMMM dd, yyyy")</p>
+        </div>
+    </div>
+</div>

@@ -135,6 +135,7 @@
             this.buttonManageProjects.TabIndex = 5;
             this.buttonManageProjects.Text = "ManageProjects";
             this.buttonManageProjects.UseVisualStyleBackColor = true;
+            this.buttonManageProjects.Click += new System.EventHandler(this.buttonManageProjects_Click);
             // 
             // buttonManageUsers
             // 
@@ -144,6 +145,7 @@
             this.buttonManageUsers.TabIndex = 6;
             this.buttonManageUsers.Text = "ManageUsers";
             this.buttonManageUsers.UseVisualStyleBackColor = true;
+            this.buttonManageUsers.Click += new System.EventHandler(this.buttonManageUsers_Click);
             // 
             // buttonViewReports
             // 
@@ -202,9 +204,10 @@
             this.NotifNumberLabel.Font = new System.Drawing.Font("Arial", 4.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.NotifNumberLabel.Location = new System.Drawing.Point(1778, 79);
             this.NotifNumberLabel.Name = "NotifNumberLabel";
-            this.NotifNumberLabel.Size = new System.Drawing.Size(14, 16);
+            this.NotifNumberLabel.Size = new System.Drawing.Size(0, 16);
             this.NotifNumberLabel.TabIndex = 13;
-            this.NotifNumberLabel.Text = "1";
+            this.NotifNumberLabel.Visible = false;
+            this.NotifNumberLabel.Click += new System.EventHandler(this.NotifNumberLabel_Click);
             // 
             // pictureBox2
             // 
@@ -226,7 +229,7 @@
             this.pictureBox1.TabIndex = 11;
             this.pictureBox1.TabStop = false;
             // 
-            // MainForm
+            // AdminDashboardForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -241,8 +244,9 @@
             this.Controls.Add(this.listBoxNotifications);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.labelTitle);
-            this.Name = "MainForm";
+            this.Name = "AdminDashboardForm";
             this.Text = "AdminDashboard";
+            this.Load += new System.EventHandler(this.AdminDashboardForm_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.panel1.ResumeLayout(false);

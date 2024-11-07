@@ -1,36 +1,82 @@
 ﻿using System;
-using System.Data;
 using System.Data.SqlClient;
+using FundHopeDAL.Interface;
+using FundHopeShared;
+using FundHopeShared.User;
 
 namespace FundHopeDAL
 {
-    public class UserDataAccess
+    public class UserDataAccess : IUserDataAccess
     {
-        private string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_fhpj;User ID=dbi526275_fhpj;Password=69100GANG;TrustServerCertificate=True;";
+        private readonly string _connectionString;
 
-        public DataTable GetUser(string username, string password)
+        public UserDataAccess(string connectionString)
         {
-            string query = "SELECT * FROM Users WHERE Username = @Username AND Password = @Password";
-            DataTable userTable = new DataTable(); //try to get user and password from user database
+            _connectionString = connectionString;
+        }
 
-            using (SqlConnection connection = new SqlConnection(connectionString))
+        public BaseUser GetUser(string username, string password)
+        {
+            string query = "SELECT UserID, Username, Password, Role FROM Users WHERE Username COLLATE SQL_Latin1_General_CP1_CS_AS = @Username " +
+                           "AND Password COLLATE SQL_Latin1_General_CP1_CS_AS = @Password";
+
+            using (var connection = new SqlConnection(_connectionString))
             {
-                SqlCommand command = new SqlCommand(query, connection);
+                var command = new SqlCommand(query, connection);
                 command.Parameters.AddWithValue("@Username", username);
                 command.Parameters.AddWithValue("@Password", password);
 
-                try
+                connection.Open();
+                using (var reader = command.ExecuteReader())
                 {
-                    connection.Open();
-                    SqlDataAdapter adapter = new SqlDataAdapter(command);
-                    adapter.Fill(userTable);
-                }
-                catch (Exception ex)
-                {
-                    throw new Exception("Error retrieving user: " + ex.Message);
+                    if (reader.Read())
+                    {
+                        byte roleValue = reader.GetByte(reader.GetOrdinal("Role"));
+                        UserRole role = (UserRole)roleValue;
+
+                        if (role == UserRole.Admin)
+                        {
+                            return new AdminUser
+                            {
+                                Id = reader.GetInt32(reader.GetOrdinal("UserID")),
+                                Username = reader.GetString(reader.GetOrdinal("Username")),
+                                Password = reader.GetString(reader.GetOrdinal("Password"))
+                            };
+                        }
+                        else if (role == UserRole.RegularUser)
+                        {
+                            return new RegularUser
+                            {
+                                Id = reader.GetInt32(reader.GetOrdinal("UserID")),
+                                Username = reader.GetString(reader.GetOrdinal("Username")),
+                                Password = reader.GetString(reader.GetOrdinal("Password"))
+                            };
+                        }
+                    }
                 }
             }
-            return userTable; //send to BLL
+            return null;
+        }
+
+        public bool InsertUser(string username, string password, string email, UserRole role)
+        {
+            string query = "INSERT INTO Users (Username, Password, Email, Role, CreatedAt) " +
+                           "VALUES (@Username, @Password, @Email, @Role, @CreatedAt)";
+
+            using (var connection = new SqlConnection(_connectionString))
+            {
+                var command = new SqlCommand(query, connection);
+                command.Parameters.AddWithValue("@Username", username);
+                command.Parameters.AddWithValue("@Password", password);
+                command.Parameters.AddWithValue("@Email", email);
+                command.Parameters.AddWithValue("@Role", (byte)role);
+                command.Parameters.AddWithValue("@CreatedAt", DateTime.UtcNow);
+
+                connection.Open();
+                int rowsAffected = command.ExecuteNonQuery();
+
+                return rowsAffected > 0;
+            }
         }
     }
 }

@@ -18,6 +18,18 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = C:\Users\ashid\source\repos\FundHope(Desktop)\FundHope(Web)
 build_property._RazorSourceGeneratorDebug = 
 
+[C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/CampaignDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/CampaignOwnerDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25Pd25lckRldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Campaigns.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/CreateProject.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3JlYXRlUHJvamVjdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
@@ -50,6 +62,14 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGlua3MuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9nb3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Popular.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUG9wdWxhci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
@@ -64,6 +84,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Projects.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVjdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVnaXN0ZXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/ashid/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Shared/_ValidationScriptsPartial.cshtml]

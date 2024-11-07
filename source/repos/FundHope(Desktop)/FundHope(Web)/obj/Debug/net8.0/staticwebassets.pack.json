@@ -5,6 +5,18 @@
       "PackagePath": "staticwebassets\\FundHope(Web) Presentation.bundle.scp.css"
     },
     {
+      "Id": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignDetails.css",
+      "PackagePath": "staticwebassets\\css\\CampaignDetails.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignOwnerDetails.css",
+      "PackagePath": "staticwebassets\\css\\CampaignOwnerDetails.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\Campaigns.css",
+      "PackagePath": "staticwebassets\\css\\Campaigns.css"
+    },
+    {
       "Id": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\site.css",
       "PackagePath": "staticwebassets\\css\\site.css"
     },
@@ -247,6 +259,14 @@
     {
       "Id": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\IMG_5636.JPG",
+      "PackagePath": "staticwebassets\\uploads\\IMG_5636.JPG"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\cat.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\cat.jpeg"
     },
     {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FundHope(Web) Presentation.Microsoft.AspNetCore.StaticWebAssets.props",
