@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Windows.Forms;
+using FundHopeBLL;
 using FundHopeBLL.Interface;
 
 namespace FundHope_Desktop_
@@ -7,11 +8,17 @@ namespace FundHope_Desktop_
     public partial class LoginForm : Form
     {
         private readonly IUserService _userService;
+        private readonly ICampaignService _campaignService;
+        private readonly IAdminPanelService _adminPanelService;
+        private readonly ICampaignManagementService _campaignManagementService;
 
-        public LoginForm(IUserService userService)
+        public LoginForm(IUserService userService, ICampaignService campaignService, IAdminPanelService adminPanelService, ICampaignManagementService campaignManagementService)
         {
             InitializeComponent();
             _userService = userService;
+            _campaignService = campaignService;
+            _adminPanelService = adminPanelService;
+            _campaignManagementService = campaignManagementService; 
         }
 
         private void buttonCancel_Click(object sender, EventArgs e)
@@ -30,7 +37,7 @@ namespace FundHope_Desktop_
                 {
                     MessageBox.Show("Login successful!", "Success", MessageBoxButtons.OK);
                     this.Hide();
-                    var adminDashboard = new AdminDashboardForm();
+                    var adminDashboard = new AdminDashboardForm(_userService, _campaignService, _adminPanelService, _campaignManagementService ); 
                     adminDashboard.Show();
                 }
                 else

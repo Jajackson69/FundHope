@@ -28,190 +28,123 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.labelTitle = new System.Windows.Forms.Label();
+            this.labelManageProjects = new System.Windows.Forms.Label();
             this.dataGridViewProject = new System.Windows.Forms.DataGridView();
-            this.ProjectID = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.ProjectName = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Creator = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.FundingGoal = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.FundsRaised = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Status = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.CreationDate = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.SearchButton = new System.Windows.Forms.Button();
-            this.textBoxSearch = new System.Windows.Forms.TextBox();
             this.buttonReactivateProject = new System.Windows.Forms.Button();
-            this.buttonDisableProject = new System.Windows.Forms.Button();
+            this.buttonDisaproveProject = new System.Windows.Forms.Button();
             this.buttonApproveProject = new System.Windows.Forms.Button();
-            this.comboBoxStatus = new System.Windows.Forms.ComboBox();
             this.groupBoxInfo = new System.Windows.Forms.GroupBox();
+            this.panel8 = new System.Windows.Forms.Panel();
+            this.labelEndDate = new System.Windows.Forms.Label();
+            this.labelEndDateValue = new System.Windows.Forms.Label();
+            this.labelStartDate = new System.Windows.Forms.Label();
+            this.labelStartDateValue = new System.Windows.Forms.Label();
+            this.labelStatus = new System.Windows.Forms.Label();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.panel7 = new System.Windows.Forms.Panel();
+            this.checkBoxApproved = new System.Windows.Forms.CheckBox();
+            this.textBoxReason = new System.Windows.Forms.TextBox();
+            this.StatusValue = new System.Windows.Forms.Label();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.panel9 = new System.Windows.Forms.Panel();
+            this.labelPercentageValue = new System.Windows.Forms.Label();
+            this.labelPercentage = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.panel6 = new System.Windows.Forms.Panel();
+            this.FundingGoalValue = new System.Windows.Forms.Label();
+            this.panel5 = new System.Windows.Forms.Panel();
+            this.FundsRaisedValue = new System.Windows.Forms.Label();
+            this.labelFundsRaised = new System.Windows.Forms.Label();
+            this.labelFundingGoal = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.textBoxCategory = new System.Windows.Forms.TextBox();
+            this.labelCategory = new System.Windows.Forms.Label();
+            this.textBoxEmail = new System.Windows.Forms.TextBox();
+            this.labelEmail = new System.Windows.Forms.Label();
+            this.labelName = new System.Windows.Forms.Label();
+            this.textBoxName = new System.Windows.Forms.TextBox();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.labelTitle = new System.Windows.Forms.Label();
+            this.textBoxDescription = new System.Windows.Forms.TextBox();
             this.labelCreatorDetails = new System.Windows.Forms.Label();
             this.labelFundingDetails = new System.Windows.Forms.Label();
             this.labelProjectDescription = new System.Windows.Forms.Label();
-            this.panel3 = new System.Windows.Forms.Panel();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.textBoxName = new System.Windows.Forms.TextBox();
-            this.labelName = new System.Windows.Forms.Label();
-            this.textBoxDescription = new System.Windows.Forms.TextBox();
-            this.labelEmail = new System.Windows.Forms.Label();
-            this.textBoxEmail = new System.Windows.Forms.TextBox();
-            this.labelFundingGoal = new System.Windows.Forms.Label();
-            this.labelFundsRaised = new System.Windows.Forms.Label();
-            this.labelCreatedSince = new System.Windows.Forms.Label();
-            this.panel5 = new System.Windows.Forms.Panel();
-            this.panel6 = new System.Windows.Forms.Panel();
-            this.labelStatus = new System.Windows.Forms.Label();
-            this.StatusValue = new System.Windows.Forms.Label();
-            this.textBoxReason = new System.Windows.Forms.TextBox();
             this.buttonDeleteProject = new System.Windows.Forms.Button();
-            this.FundsRaisedValue = new System.Windows.Forms.Label();
-            this.FundingGoalValue = new System.Windows.Forms.Label();
-            this.labelPhone = new System.Windows.Forms.Label();
-            this.textBoxPhone = new System.Windows.Forms.TextBox();
+            this.buttonDeactivate = new System.Windows.Forms.Button();
+            this.buttonSwitch = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewProject)).BeginInit();
             this.groupBoxInfo.SuspendLayout();
+            this.panel8.SuspendLayout();
+            this.panel4.SuspendLayout();
+            this.panel7.SuspendLayout();
+            this.panel3.SuspendLayout();
+            this.panel9.SuspendLayout();
+            this.panel6.SuspendLayout();
+            this.panel5.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panel1.SuspendLayout();
-            this.panel3.SuspendLayout();
-            this.panel4.SuspendLayout();
-            this.panel5.SuspendLayout();
-            this.panel6.SuspendLayout();
             this.SuspendLayout();
             // 
-            // labelTitle
+            // labelManageProjects
             // 
-            this.labelTitle.AutoSize = true;
-            this.labelTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 25.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTitle.Location = new System.Drawing.Point(12, 9);
-            this.labelTitle.Name = "labelTitle";
-            this.labelTitle.Size = new System.Drawing.Size(549, 79);
-            this.labelTitle.TabIndex = 2;
-            this.labelTitle.Text = "Manage Projects";
+            this.labelManageProjects.AutoSize = true;
+            this.labelManageProjects.Font = new System.Drawing.Font("Microsoft Sans Serif", 25.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelManageProjects.Location = new System.Drawing.Point(12, 9);
+            this.labelManageProjects.Name = "labelManageProjects";
+            this.labelManageProjects.Size = new System.Drawing.Size(549, 79);
+            this.labelManageProjects.TabIndex = 2;
+            this.labelManageProjects.Text = "Manage Projects";
             // 
             // dataGridViewProject
             // 
+            this.dataGridViewProject.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dataGridViewProject.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
             this.dataGridViewProject.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridViewProject.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.ProjectID,
-            this.ProjectName,
-            this.Creator,
-            this.FundingGoal,
-            this.FundsRaised,
-            this.Status,
-            this.CreationDate});
             this.dataGridViewProject.Location = new System.Drawing.Point(12, 113);
             this.dataGridViewProject.Name = "dataGridViewProject";
+            this.dataGridViewProject.ReadOnly = true;
             this.dataGridViewProject.RowHeadersWidth = 82;
             this.dataGridViewProject.RowTemplate.Height = 33;
-            this.dataGridViewProject.Size = new System.Drawing.Size(2040, 499);
+            this.dataGridViewProject.Size = new System.Drawing.Size(2860, 499);
             this.dataGridViewProject.TabIndex = 3;
-            // 
-            // ProjectID
-            // 
-            this.ProjectID.HeaderText = "Project ID";
-            this.ProjectID.MinimumWidth = 10;
-            this.ProjectID.Name = "ProjectID";
-            this.ProjectID.ReadOnly = true;
-            this.ProjectID.Width = 200;
-            // 
-            // ProjectName
-            // 
-            this.ProjectName.HeaderText = "Project Name\n";
-            this.ProjectName.MinimumWidth = 10;
-            this.ProjectName.Name = "ProjectName";
-            this.ProjectName.ReadOnly = true;
-            this.ProjectName.Width = 200;
-            // 
-            // Creator
-            // 
-            this.Creator.HeaderText = "Creator (Username)\n";
-            this.Creator.MinimumWidth = 10;
-            this.Creator.Name = "Creator";
-            this.Creator.Width = 200;
-            // 
-            // FundingGoal
-            // 
-            this.FundingGoal.HeaderText = "Funding Goal\n";
-            this.FundingGoal.MinimumWidth = 10;
-            this.FundingGoal.Name = "FundingGoal";
-            this.FundingGoal.Width = 200;
-            // 
-            // FundsRaised
-            // 
-            this.FundsRaised.HeaderText = "Funds Raised\n";
-            this.FundsRaised.MinimumWidth = 10;
-            this.FundsRaised.Name = "FundsRaised";
-            this.FundsRaised.Width = 200;
-            // 
-            // Status
-            // 
-            this.Status.HeaderText = "Status";
-            this.Status.MinimumWidth = 10;
-            this.Status.Name = "Status";
-            this.Status.Width = 200;
-            // 
-            // CreationDate
-            // 
-            this.CreationDate.HeaderText = "Creation Date\n";
-            this.CreationDate.MinimumWidth = 10;
-            this.CreationDate.Name = "CreationDate";
-            this.CreationDate.Width = 200;
-            // 
-            // SearchButton
-            // 
-            this.SearchButton.Location = new System.Drawing.Point(1730, 713);
-            this.SearchButton.Name = "SearchButton";
-            this.SearchButton.Size = new System.Drawing.Size(311, 29);
-            this.SearchButton.TabIndex = 6;
-            this.SearchButton.Text = "Search";
-            this.SearchButton.UseVisualStyleBackColor = true;
-            // 
-            // textBoxSearch
-            // 
-            this.textBoxSearch.Location = new System.Drawing.Point(1730, 647);
-            this.textBoxSearch.Multiline = true;
-            this.textBoxSearch.Name = "textBoxSearch";
-            this.textBoxSearch.Size = new System.Drawing.Size(311, 56);
-            this.textBoxSearch.TabIndex = 5;
+            this.dataGridViewProject.SelectionChanged += new System.EventHandler(this.dataGridViewProject_SelectionChanged);
             // 
             // buttonReactivateProject
             // 
-            this.buttonReactivateProject.Location = new System.Drawing.Point(746, 647);
+            this.buttonReactivateProject.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonReactivateProject.Location = new System.Drawing.Point(1204, 647);
             this.buttonReactivateProject.Name = "buttonReactivateProject";
-            this.buttonReactivateProject.Size = new System.Drawing.Size(297, 108);
+            this.buttonReactivateProject.Size = new System.Drawing.Size(374, 157);
             this.buttonReactivateProject.TabIndex = 11;
-            this.buttonReactivateProject.Text = "Reactivate Project";
+            this.buttonReactivateProject.Text = "Set Status to \'Active\'";
             this.buttonReactivateProject.UseVisualStyleBackColor = true;
+            this.buttonReactivateProject.Click += new System.EventHandler(this.buttonReactivateProject_Click);
             // 
-            // buttonDisableProject
+            // buttonDisaproveProject
             // 
-            this.buttonDisableProject.Location = new System.Drawing.Point(383, 647);
-            this.buttonDisableProject.Name = "buttonDisableProject";
-            this.buttonDisableProject.Size = new System.Drawing.Size(297, 108);
-            this.buttonDisableProject.TabIndex = 10;
-            this.buttonDisableProject.Text = "Disable Project";
-            this.buttonDisableProject.UseVisualStyleBackColor = true;
+            this.buttonDisaproveProject.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonDisaproveProject.Location = new System.Drawing.Point(634, 647);
+            this.buttonDisaproveProject.Name = "buttonDisaproveProject";
+            this.buttonDisaproveProject.Size = new System.Drawing.Size(374, 157);
+            this.buttonDisaproveProject.TabIndex = 10;
+            this.buttonDisaproveProject.Text = "Disapprove Project";
+            this.buttonDisaproveProject.UseVisualStyleBackColor = true;
+            this.buttonDisaproveProject.Click += new System.EventHandler(this.buttonDisaproveProject_Click);
             // 
             // buttonApproveProject
             // 
-            this.buttonApproveProject.Location = new System.Drawing.Point(18, 647);
+            this.buttonApproveProject.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonApproveProject.Location = new System.Drawing.Point(72, 646);
             this.buttonApproveProject.Name = "buttonApproveProject";
-            this.buttonApproveProject.Size = new System.Drawing.Size(297, 108);
+            this.buttonApproveProject.Size = new System.Drawing.Size(374, 156);
             this.buttonApproveProject.TabIndex = 9;
             this.buttonApproveProject.Text = "Approve Project";
             this.buttonApproveProject.UseVisualStyleBackColor = true;
-            // 
-            // comboBoxStatus
-            // 
-            this.comboBoxStatus.FormattingEnabled = true;
-            this.comboBoxStatus.Location = new System.Drawing.Point(1545, 670);
-            this.comboBoxStatus.Name = "comboBoxStatus";
-            this.comboBoxStatus.Size = new System.Drawing.Size(121, 33);
-            this.comboBoxStatus.TabIndex = 13;
+            this.buttonApproveProject.Click += new System.EventHandler(this.buttonApproveProject_Click);
             // 
             // groupBoxInfo
             // 
+            this.groupBoxInfo.Controls.Add(this.panel8);
             this.groupBoxInfo.Controls.Add(this.labelStatus);
             this.groupBoxInfo.Controls.Add(this.panel4);
             this.groupBoxInfo.Controls.Add(this.panel3);
@@ -220,229 +153,188 @@
             this.groupBoxInfo.Controls.Add(this.labelCreatorDetails);
             this.groupBoxInfo.Controls.Add(this.labelFundingDetails);
             this.groupBoxInfo.Controls.Add(this.labelProjectDescription);
-            this.groupBoxInfo.Location = new System.Drawing.Point(58, 840);
+            this.groupBoxInfo.Location = new System.Drawing.Point(12, 829);
             this.groupBoxInfo.Name = "groupBoxInfo";
-            this.groupBoxInfo.Size = new System.Drawing.Size(1994, 400);
+            this.groupBoxInfo.Size = new System.Drawing.Size(2860, 918);
             this.groupBoxInfo.TabIndex = 14;
             this.groupBoxInfo.TabStop = false;
-            this.groupBoxInfo.Text = "More Info";
             // 
-            // panel2
+            // panel8
             // 
-            this.panel2.BackColor = System.Drawing.SystemColors.ButtonShadow;
-            this.panel2.Controls.Add(this.textBoxPhone);
-            this.panel2.Controls.Add(this.labelPhone);
-            this.panel2.Controls.Add(this.textBoxEmail);
-            this.panel2.Controls.Add(this.labelEmail);
-            this.panel2.Controls.Add(this.labelName);
-            this.panel2.Controls.Add(this.textBoxName);
-            this.panel2.Location = new System.Drawing.Point(506, 128);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(479, 261);
-            this.panel2.TabIndex = 5;
+            this.panel8.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.panel8.Controls.Add(this.labelEndDate);
+            this.panel8.Controls.Add(this.labelEndDateValue);
+            this.panel8.Controls.Add(this.labelStartDate);
+            this.panel8.Controls.Add(this.labelStartDateValue);
+            this.panel8.Location = new System.Drawing.Point(999, 607);
+            this.panel8.Name = "panel8";
+            this.panel8.Size = new System.Drawing.Size(1024, 172);
+            this.panel8.TabIndex = 17;
             // 
-            // panel1
+            // labelEndDate
             // 
-            this.panel1.BackColor = System.Drawing.SystemColors.ButtonShadow;
-            this.panel1.Controls.Add(this.textBoxDescription);
-            this.panel1.Location = new System.Drawing.Point(6, 128);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(479, 261);
-            this.panel1.TabIndex = 4;
+            this.labelEndDate.AutoSize = true;
+            this.labelEndDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelEndDate.Location = new System.Drawing.Point(24, 104);
+            this.labelEndDate.Name = "labelEndDate";
+            this.labelEndDate.Size = new System.Drawing.Size(238, 55);
+            this.labelEndDate.TabIndex = 18;
+            this.labelEndDate.Text = "End Date:";
             // 
-            // labelCreatorDetails
+            // labelEndDateValue
             // 
-            this.labelCreatorDetails.AutoSize = true;
-            this.labelCreatorDetails.Location = new System.Drawing.Point(658, 81);
-            this.labelCreatorDetails.Name = "labelCreatorDetails";
-            this.labelCreatorDetails.Size = new System.Drawing.Size(155, 25);
-            this.labelCreatorDetails.TabIndex = 2;
-            this.labelCreatorDetails.Text = "Creator Details";
+            this.labelEndDateValue.AutoSize = true;
+            this.labelEndDateValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
+            this.labelEndDateValue.Location = new System.Drawing.Point(328, 115);
+            this.labelEndDateValue.Name = "labelEndDateValue";
+            this.labelEndDateValue.Size = new System.Drawing.Size(0, 44);
+            this.labelEndDateValue.TabIndex = 17;
             // 
-            // labelFundingDetails
+            // labelStartDate
             // 
-            this.labelFundingDetails.AutoSize = true;
-            this.labelFundingDetails.Location = new System.Drawing.Point(1167, 81);
-            this.labelFundingDetails.Name = "labelFundingDetails";
-            this.labelFundingDetails.Size = new System.Drawing.Size(141, 25);
-            this.labelFundingDetails.TabIndex = 1;
-            this.labelFundingDetails.Text = "Funding Goal";
+            this.labelStartDate.AutoSize = true;
+            this.labelStartDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelStartDate.Location = new System.Drawing.Point(16, 17);
+            this.labelStartDate.Name = "labelStartDate";
+            this.labelStartDate.Size = new System.Drawing.Size(253, 55);
+            this.labelStartDate.TabIndex = 16;
+            this.labelStartDate.Text = "Start Date:";
             // 
-            // labelProjectDescription
+            // labelStartDateValue
             // 
-            this.labelProjectDescription.AutoSize = true;
-            this.labelProjectDescription.Location = new System.Drawing.Point(139, 81);
-            this.labelProjectDescription.Name = "labelProjectDescription";
-            this.labelProjectDescription.Size = new System.Drawing.Size(193, 25);
-            this.labelProjectDescription.TabIndex = 0;
-            this.labelProjectDescription.Text = "Project Description";
+            this.labelStartDateValue.AutoSize = true;
+            this.labelStartDateValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F);
+            this.labelStartDateValue.Location = new System.Drawing.Point(328, 26);
+            this.labelStartDateValue.Name = "labelStartDateValue";
+            this.labelStartDateValue.Size = new System.Drawing.Size(0, 44);
+            this.labelStartDateValue.TabIndex = 13;
             // 
-            // panel3
+            // labelStatus
             // 
-            this.panel3.BackColor = System.Drawing.SystemColors.ButtonShadow;
-            this.panel3.Controls.Add(this.panel6);
-            this.panel3.Controls.Add(this.panel5);
-            this.panel3.Controls.Add(this.labelCreatedSince);
-            this.panel3.Controls.Add(this.labelFundsRaised);
-            this.panel3.Controls.Add(this.labelFundingGoal);
-            this.panel3.Location = new System.Drawing.Point(1006, 128);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(479, 261);
-            this.panel3.TabIndex = 6;
+            this.labelStatus.AutoSize = true;
+            this.labelStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 25.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelStatus.Location = new System.Drawing.Point(2328, 56);
+            this.labelStatus.Name = "labelStatus";
+            this.labelStatus.Size = new System.Drawing.Size(229, 79);
+            this.labelStatus.TabIndex = 8;
+            this.labelStatus.Text = "Status";
             // 
             // panel4
             // 
             this.panel4.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.panel4.Controls.Add(this.panel7);
             this.panel4.Controls.Add(this.textBoxReason);
             this.panel4.Controls.Add(this.StatusValue);
-            this.panel4.Location = new System.Drawing.Point(1504, 128);
+            this.panel4.Location = new System.Drawing.Point(2044, 143);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(479, 261);
+            this.panel4.Size = new System.Drawing.Size(731, 461);
             this.panel4.TabIndex = 7;
             // 
-            // textBoxName
+            // panel7
             // 
-            this.textBoxName.Location = new System.Drawing.Point(182, 25);
-            this.textBoxName.Multiline = true;
-            this.textBoxName.Name = "textBoxName";
-            this.textBoxName.ReadOnly = true;
-            this.textBoxName.Size = new System.Drawing.Size(268, 39);
-            this.textBoxName.TabIndex = 0;
+            this.panel7.BackColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.panel7.Controls.Add(this.checkBoxApproved);
+            this.panel7.Location = new System.Drawing.Point(3, 361);
+            this.panel7.Name = "panel7";
+            this.panel7.Size = new System.Drawing.Size(725, 100);
+            this.panel7.TabIndex = 9;
             // 
-            // labelName
+            // checkBoxApproved
             // 
-            this.labelName.AutoSize = true;
-            this.labelName.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelName.Location = new System.Drawing.Point(12, 33);
-            this.labelName.Name = "labelName";
-            this.labelName.Size = new System.Drawing.Size(86, 31);
-            this.labelName.TabIndex = 8;
-            this.labelName.Text = "Name";
+            this.checkBoxApproved.AutoSize = true;
+            this.checkBoxApproved.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.checkBoxApproved.Location = new System.Drawing.Point(18, 27);
+            this.checkBoxApproved.Name = "checkBoxApproved";
+            this.checkBoxApproved.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.checkBoxApproved.Size = new System.Drawing.Size(239, 55);
+            this.checkBoxApproved.TabIndex = 17;
+            this.checkBoxApproved.Text = "Approved";
+            this.checkBoxApproved.UseVisualStyleBackColor = true;
             // 
-            // textBoxDescription
+            // textBoxReason
             // 
-            this.textBoxDescription.Location = new System.Drawing.Point(3, 3);
-            this.textBoxDescription.Multiline = true;
-            this.textBoxDescription.Name = "textBoxDescription";
-            this.textBoxDescription.ReadOnly = true;
-            this.textBoxDescription.Size = new System.Drawing.Size(473, 255);
-            this.textBoxDescription.TabIndex = 9;
+            this.textBoxReason.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxReason.Location = new System.Drawing.Point(3, 76);
+            this.textBoxReason.Multiline = true;
+            this.textBoxReason.Name = "textBoxReason";
+            this.textBoxReason.ReadOnly = true;
+            this.textBoxReason.Size = new System.Drawing.Size(725, 288);
+            this.textBoxReason.TabIndex = 10;
             // 
-            // labelEmail
+            // StatusValue
             // 
-            this.labelEmail.AutoSize = true;
-            this.labelEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelEmail.Location = new System.Drawing.Point(12, 93);
-            this.labelEmail.Name = "labelEmail";
-            this.labelEmail.Size = new System.Drawing.Size(81, 31);
-            this.labelEmail.TabIndex = 9;
-            this.labelEmail.Text = "Email";
+            this.StatusValue.AutoSize = true;
+            this.StatusValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
+            this.StatusValue.Location = new System.Drawing.Point(276, 10);
+            this.StatusValue.Name = "StatusValue";
+            this.StatusValue.Size = new System.Drawing.Size(156, 63);
+            this.StatusValue.TabIndex = 16;
+            this.StatusValue.Text = "None";
+            this.StatusValue.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
-            // textBoxEmail
+            // panel3
             // 
-            this.textBoxEmail.Location = new System.Drawing.Point(182, 85);
-            this.textBoxEmail.Multiline = true;
-            this.textBoxEmail.Name = "textBoxEmail";
-            this.textBoxEmail.ReadOnly = true;
-            this.textBoxEmail.Size = new System.Drawing.Size(268, 39);
-            this.textBoxEmail.TabIndex = 10;
+            this.panel3.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.panel3.Controls.Add(this.panel9);
+            this.panel3.Controls.Add(this.panel6);
+            this.panel3.Controls.Add(this.panel5);
+            this.panel3.Controls.Add(this.labelFundsRaised);
+            this.panel3.Controls.Add(this.labelFundingGoal);
+            this.panel3.Location = new System.Drawing.Point(1548, 143);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(475, 461);
+            this.panel3.TabIndex = 6;
             // 
-            // labelFundingGoal
+            // panel9
             // 
-            this.labelFundingGoal.AutoSize = true;
-            this.labelFundingGoal.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelFundingGoal.Location = new System.Drawing.Point(32, 137);
-            this.labelFundingGoal.Name = "labelFundingGoal";
-            this.labelFundingGoal.Size = new System.Drawing.Size(176, 31);
-            this.labelFundingGoal.TabIndex = 11;
-            this.labelFundingGoal.Text = "Funding Goal";
+            this.panel9.BackColor = System.Drawing.Color.MediumPurple;
+            this.panel9.Controls.Add(this.labelPercentageValue);
+            this.panel9.Controls.Add(this.labelPercentage);
+            this.panel9.Controls.Add(this.label1);
+            this.panel9.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.panel9.Location = new System.Drawing.Point(3, 385);
+            this.panel9.Name = "panel9";
+            this.panel9.Size = new System.Drawing.Size(469, 76);
+            this.panel9.TabIndex = 19;
             // 
-            // labelFundsRaised
+            // labelPercentageValue
             // 
-            this.labelFundsRaised.AutoSize = true;
-            this.labelFundsRaised.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelFundsRaised.Location = new System.Drawing.Point(32, 33);
-            this.labelFundsRaised.Name = "labelFundsRaised";
-            this.labelFundsRaised.Size = new System.Drawing.Size(182, 31);
-            this.labelFundsRaised.TabIndex = 12;
-            this.labelFundsRaised.Text = "Funds Raised";
+            this.labelPercentageValue.AutoSize = true;
+            this.labelPercentageValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelPercentageValue.Location = new System.Drawing.Point(273, 9);
+            this.labelPercentageValue.Name = "labelPercentageValue";
+            this.labelPercentageValue.Size = new System.Drawing.Size(0, 67);
+            this.labelPercentageValue.TabIndex = 21;
             // 
-            // labelCreatedSince
+            // labelPercentage
             // 
-            this.labelCreatedSince.AutoSize = true;
-            this.labelCreatedSince.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelCreatedSince.Location = new System.Drawing.Point(3, 230);
-            this.labelCreatedSince.Name = "labelCreatedSince";
-            this.labelCreatedSince.Size = new System.Drawing.Size(168, 29);
-            this.labelCreatedSince.TabIndex = 13;
-            this.labelCreatedSince.Text = "Created since ";
+            this.labelPercentage.AutoSize = true;
+            this.labelPercentage.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelPercentage.Location = new System.Drawing.Point(0, 22);
+            this.labelPercentage.Name = "labelPercentage";
+            this.labelPercentage.Size = new System.Drawing.Size(248, 51);
+            this.labelPercentage.TabIndex = 20;
+            this.labelPercentage.Text = "Current % :";
             // 
-            // panel5
+            // label1
             // 
-            this.panel5.BackColor = System.Drawing.Color.Peru;
-            this.panel5.Controls.Add(this.FundsRaisedValue);
-            this.panel5.Location = new System.Drawing.Point(244, 15);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(232, 76);
-            this.panel5.TabIndex = 14;
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(3, 5);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(0, 51);
+            this.label1.TabIndex = 18;
+            this.label1.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // panel6
             // 
             this.panel6.BackColor = System.Drawing.Color.Peru;
             this.panel6.Controls.Add(this.FundingGoalValue);
-            this.panel6.Location = new System.Drawing.Point(244, 117);
+            this.panel6.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.panel6.Location = new System.Drawing.Point(240, 272);
             this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(232, 76);
+            this.panel6.Size = new System.Drawing.Size(253, 76);
             this.panel6.TabIndex = 15;
-            // 
-            // labelStatus
-            // 
-            this.labelStatus.AutoSize = true;
-            this.labelStatus.Location = new System.Drawing.Point(1715, 81);
-            this.labelStatus.Name = "labelStatus";
-            this.labelStatus.Size = new System.Drawing.Size(73, 25);
-            this.labelStatus.TabIndex = 8;
-            this.labelStatus.Text = "Status";
-            // 
-            // StatusValue
-            // 
-            this.StatusValue.AutoSize = true;
-            this.StatusValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.StatusValue.Location = new System.Drawing.Point(184, 15);
-            this.StatusValue.Name = "StatusValue";
-            this.StatusValue.Size = new System.Drawing.Size(112, 42);
-            this.StatusValue.TabIndex = 16;
-            this.StatusValue.Text = "None";
-            this.StatusValue.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            // 
-            // textBoxReason
-            // 
-            this.textBoxReason.Location = new System.Drawing.Point(3, 60);
-            this.textBoxReason.Multiline = true;
-            this.textBoxReason.Name = "textBoxReason";
-            this.textBoxReason.ReadOnly = true;
-            this.textBoxReason.Size = new System.Drawing.Size(473, 198);
-            this.textBoxReason.TabIndex = 10;
-            // 
-            // buttonDeleteProject
-            // 
-            this.buttonDeleteProject.Location = new System.Drawing.Point(1114, 647);
-            this.buttonDeleteProject.Name = "buttonDeleteProject";
-            this.buttonDeleteProject.Size = new System.Drawing.Size(297, 108);
-            this.buttonDeleteProject.TabIndex = 15;
-            this.buttonDeleteProject.Text = "Delete Project";
-            this.buttonDeleteProject.UseVisualStyleBackColor = true;
-            // 
-            // FundsRaisedValue
-            // 
-            this.FundsRaisedValue.AutoSize = true;
-            this.FundsRaisedValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.FundsRaisedValue.Location = new System.Drawing.Point(3, 10);
-            this.FundsRaisedValue.Name = "FundsRaisedValue";
-            this.FundsRaisedValue.Size = new System.Drawing.Size(47, 51);
-            this.FundsRaisedValue.TabIndex = 17;
-            this.FundsRaisedValue.Text = "1";
-            this.FundsRaisedValue.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // FundingGoalValue
             // 
@@ -450,62 +342,255 @@
             this.FundingGoalValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FundingGoalValue.Location = new System.Drawing.Point(3, 5);
             this.FundingGoalValue.Name = "FundingGoalValue";
-            this.FundingGoalValue.Size = new System.Drawing.Size(47, 51);
+            this.FundingGoalValue.Size = new System.Drawing.Size(0, 51);
             this.FundingGoalValue.TabIndex = 18;
-            this.FundingGoalValue.Text = "1";
             this.FundingGoalValue.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
-            // labelPhone
+            // panel5
             // 
-            this.labelPhone.AutoSize = true;
-            this.labelPhone.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelPhone.Location = new System.Drawing.Point(12, 162);
-            this.labelPhone.Name = "labelPhone";
-            this.labelPhone.Size = new System.Drawing.Size(92, 31);
-            this.labelPhone.TabIndex = 11;
-            this.labelPhone.Text = "Phone";
+            this.panel5.BackColor = System.Drawing.Color.Peru;
+            this.panel5.Controls.Add(this.FundsRaisedValue);
+            this.panel5.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.panel5.Location = new System.Drawing.Point(240, 85);
+            this.panel5.Name = "panel5";
+            this.panel5.Size = new System.Drawing.Size(247, 76);
+            this.panel5.TabIndex = 14;
             // 
-            // textBoxPhone
+            // FundsRaisedValue
             // 
-            this.textBoxPhone.Location = new System.Drawing.Point(182, 154);
-            this.textBoxPhone.Multiline = true;
-            this.textBoxPhone.Name = "textBoxPhone";
-            this.textBoxPhone.ReadOnly = true;
-            this.textBoxPhone.Size = new System.Drawing.Size(268, 39);
-            this.textBoxPhone.TabIndex = 12;
+            this.FundsRaisedValue.AutoSize = true;
+            this.FundsRaisedValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.FundsRaisedValue.Location = new System.Drawing.Point(3, 10);
+            this.FundsRaisedValue.Name = "FundsRaisedValue";
+            this.FundsRaisedValue.Size = new System.Drawing.Size(0, 51);
+            this.FundsRaisedValue.TabIndex = 17;
+            this.FundsRaisedValue.TextAlign = System.Drawing.ContentAlignment.TopCenter;
+            // 
+            // labelFundsRaised
+            // 
+            this.labelFundsRaised.AutoSize = true;
+            this.labelFundsRaised.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
+            this.labelFundsRaised.Location = new System.Drawing.Point(6, 19);
+            this.labelFundsRaised.Name = "labelFundsRaised";
+            this.labelFundsRaised.Size = new System.Drawing.Size(360, 63);
+            this.labelFundsRaised.TabIndex = 12;
+            this.labelFundsRaised.Text = "Funds Raised";
+            // 
+            // labelFundingGoal
+            // 
+            this.labelFundingGoal.AutoSize = true;
+            this.labelFundingGoal.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
+            this.labelFundingGoal.Location = new System.Drawing.Point(6, 206);
+            this.labelFundingGoal.Name = "labelFundingGoal";
+            this.labelFundingGoal.Size = new System.Drawing.Size(352, 63);
+            this.labelFundingGoal.TabIndex = 11;
+            this.labelFundingGoal.Text = "Funding Goal";
+            // 
+            // panel2
+            // 
+            this.panel2.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.panel2.Controls.Add(this.textBoxCategory);
+            this.panel2.Controls.Add(this.labelCategory);
+            this.panel2.Controls.Add(this.textBoxEmail);
+            this.panel2.Controls.Add(this.labelEmail);
+            this.panel2.Controls.Add(this.labelName);
+            this.panel2.Controls.Add(this.textBoxName);
+            this.panel2.Location = new System.Drawing.Point(1010, 143);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(498, 461);
+            this.panel2.TabIndex = 5;
+            // 
+            // textBoxCategory
+            // 
+            this.textBoxCategory.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxCategory.Location = new System.Drawing.Point(18, 367);
+            this.textBoxCategory.Multiline = true;
+            this.textBoxCategory.Name = "textBoxCategory";
+            this.textBoxCategory.ReadOnly = true;
+            this.textBoxCategory.Size = new System.Drawing.Size(465, 76);
+            this.textBoxCategory.TabIndex = 14;
+            // 
+            // labelCategory
+            // 
+            this.labelCategory.AutoSize = true;
+            this.labelCategory.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
+            this.labelCategory.Location = new System.Drawing.Point(12, 301);
+            this.labelCategory.Name = "labelCategory";
+            this.labelCategory.Size = new System.Drawing.Size(246, 63);
+            this.labelCategory.TabIndex = 13;
+            this.labelCategory.Text = "Category";
+            // 
+            // textBoxEmail
+            // 
+            this.textBoxEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F);
+            this.textBoxEmail.Location = new System.Drawing.Point(18, 222);
+            this.textBoxEmail.Multiline = true;
+            this.textBoxEmail.Name = "textBoxEmail";
+            this.textBoxEmail.ReadOnly = true;
+            this.textBoxEmail.Size = new System.Drawing.Size(465, 76);
+            this.textBoxEmail.TabIndex = 10;
+            // 
+            // labelEmail
+            // 
+            this.labelEmail.AutoSize = true;
+            this.labelEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
+            this.labelEmail.Location = new System.Drawing.Point(12, 155);
+            this.labelEmail.Name = "labelEmail";
+            this.labelEmail.Size = new System.Drawing.Size(164, 63);
+            this.labelEmail.TabIndex = 9;
+            this.labelEmail.Text = "Email";
+            // 
+            // labelName
+            // 
+            this.labelName.AutoSize = true;
+            this.labelName.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F);
+            this.labelName.Location = new System.Drawing.Point(3, 10);
+            this.labelName.Name = "labelName";
+            this.labelName.Size = new System.Drawing.Size(171, 63);
+            this.labelName.TabIndex = 8;
+            this.labelName.Text = "Name";
+            // 
+            // textBoxName
+            // 
+            this.textBoxName.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F);
+            this.textBoxName.Location = new System.Drawing.Point(18, 76);
+            this.textBoxName.Multiline = true;
+            this.textBoxName.Name = "textBoxName";
+            this.textBoxName.ReadOnly = true;
+            this.textBoxName.Size = new System.Drawing.Size(465, 76);
+            this.textBoxName.TabIndex = 0;
+            // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.panel1.Controls.Add(this.labelTitle);
+            this.panel1.Controls.Add(this.textBoxDescription);
+            this.panel1.Location = new System.Drawing.Point(14, 143);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(967, 461);
+            this.panel1.TabIndex = 4;
+            // 
+            // labelTitle
+            // 
+            this.labelTitle.AutoSize = true;
+            this.labelTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelTitle.Location = new System.Drawing.Point(13, 0);
+            this.labelTitle.Name = "labelTitle";
+            this.labelTitle.Size = new System.Drawing.Size(129, 61);
+            this.labelTitle.TabIndex = 15;
+            this.labelTitle.Text = "Title";
+            // 
+            // textBoxDescription
+            // 
+            this.textBoxDescription.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textBoxDescription.Location = new System.Drawing.Point(3, 60);
+            this.textBoxDescription.Multiline = true;
+            this.textBoxDescription.Name = "textBoxDescription";
+            this.textBoxDescription.ReadOnly = true;
+            this.textBoxDescription.Size = new System.Drawing.Size(961, 398);
+            this.textBoxDescription.TabIndex = 9;
+            // 
+            // labelCreatorDetails
+            // 
+            this.labelCreatorDetails.AutoSize = true;
+            this.labelCreatorDetails.Font = new System.Drawing.Font("Microsoft Sans Serif", 25.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelCreatorDetails.Location = new System.Drawing.Point(1015, 56);
+            this.labelCreatorDetails.Name = "labelCreatorDetails";
+            this.labelCreatorDetails.Size = new System.Drawing.Size(493, 79);
+            this.labelCreatorDetails.TabIndex = 2;
+            this.labelCreatorDetails.Text = "Creator Details";
+            // 
+            // labelFundingDetails
+            // 
+            this.labelFundingDetails.AutoSize = true;
+            this.labelFundingDetails.Font = new System.Drawing.Font("Microsoft Sans Serif", 25.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelFundingDetails.Location = new System.Drawing.Point(1562, 56);
+            this.labelFundingDetails.Name = "labelFundingDetails";
+            this.labelFundingDetails.Size = new System.Drawing.Size(446, 79);
+            this.labelFundingDetails.TabIndex = 1;
+            this.labelFundingDetails.Text = "Funding Goal";
+            // 
+            // labelProjectDescription
+            // 
+            this.labelProjectDescription.AutoSize = true;
+            this.labelProjectDescription.Font = new System.Drawing.Font("Microsoft Sans Serif", 26F);
+            this.labelProjectDescription.Location = new System.Drawing.Point(183, 56);
+            this.labelProjectDescription.Name = "labelProjectDescription";
+            this.labelProjectDescription.Size = new System.Drawing.Size(622, 79);
+            this.labelProjectDescription.TabIndex = 0;
+            this.labelProjectDescription.Text = "Project Description";
+            // 
+            // buttonDeleteProject
+            // 
+            this.buttonDeleteProject.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonDeleteProject.Location = new System.Drawing.Point(2317, 646);
+            this.buttonDeleteProject.Name = "buttonDeleteProject";
+            this.buttonDeleteProject.Size = new System.Drawing.Size(374, 157);
+            this.buttonDeleteProject.TabIndex = 15;
+            this.buttonDeleteProject.Text = "Delete Project";
+            this.buttonDeleteProject.UseVisualStyleBackColor = true;
+            this.buttonDeleteProject.Click += new System.EventHandler(this.buttonDeleteProject_Click);
+            // 
+            // buttonDeactivate
+            // 
+            this.buttonDeactivate.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonDeactivate.Location = new System.Drawing.Point(1766, 647);
+            this.buttonDeactivate.Name = "buttonDeactivate";
+            this.buttonDeactivate.Size = new System.Drawing.Size(374, 157);
+            this.buttonDeactivate.TabIndex = 16;
+            this.buttonDeactivate.Text = "Set Status to \'Inactive\'";
+            this.buttonDeactivate.UseVisualStyleBackColor = true;
+            this.buttonDeactivate.Click += new System.EventHandler(this.buttonDeactivate_Click);
+            // 
+            // buttonSwitch
+            // 
+            this.buttonSwitch.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buttonSwitch.Location = new System.Drawing.Point(2080, 18);
+            this.buttonSwitch.Name = "buttonSwitch";
+            this.buttonSwitch.Size = new System.Drawing.Size(374, 89);
+            this.buttonSwitch.TabIndex = 17;
+            this.buttonSwitch.Text = "Switch to Deleted Projects";
+            this.buttonSwitch.UseVisualStyleBackColor = true;
+            this.buttonSwitch.Click += new System.EventHandler(this.buttonSwitch_Click);
             // 
             // Manage_Projects_Form
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(2078, 1283);
+            this.ClientSize = new System.Drawing.Size(2884, 1759);
+            this.Controls.Add(this.buttonSwitch);
+            this.Controls.Add(this.buttonDeactivate);
             this.Controls.Add(this.buttonDeleteProject);
             this.Controls.Add(this.groupBoxInfo);
-            this.Controls.Add(this.comboBoxStatus);
             this.Controls.Add(this.buttonReactivateProject);
-            this.Controls.Add(this.buttonDisableProject);
+            this.Controls.Add(this.buttonDisaproveProject);
             this.Controls.Add(this.buttonApproveProject);
-            this.Controls.Add(this.SearchButton);
-            this.Controls.Add(this.textBoxSearch);
             this.Controls.Add(this.dataGridViewProject);
-            this.Controls.Add(this.labelTitle);
+            this.Controls.Add(this.labelManageProjects);
             this.Name = "Manage_Projects_Form";
             this.Text = "Manage Projects";
+            this.Load += new System.EventHandler(this.Manage_Projects_Form_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewProject)).EndInit();
             this.groupBoxInfo.ResumeLayout(false);
             this.groupBoxInfo.PerformLayout();
+            this.panel8.ResumeLayout(false);
+            this.panel8.PerformLayout();
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
+            this.panel7.ResumeLayout(false);
+            this.panel7.PerformLayout();
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
+            this.panel9.ResumeLayout(false);
+            this.panel9.PerformLayout();
+            this.panel6.ResumeLayout(false);
+            this.panel6.PerformLayout();
+            this.panel5.ResumeLayout(false);
+            this.panel5.PerformLayout();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
-            this.panel3.ResumeLayout(false);
-            this.panel3.PerformLayout();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
-            this.panel5.ResumeLayout(false);
-            this.panel5.PerformLayout();
-            this.panel6.ResumeLayout(false);
-            this.panel6.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -513,21 +598,11 @@
 
         #endregion
 
-        private System.Windows.Forms.Label labelTitle;
+        private System.Windows.Forms.Label labelManageProjects;
         private System.Windows.Forms.DataGridView dataGridViewProject;
-        private System.Windows.Forms.DataGridViewTextBoxColumn ProjectID;
-        private System.Windows.Forms.DataGridViewTextBoxColumn ProjectName;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Creator;
-        private System.Windows.Forms.DataGridViewTextBoxColumn FundingGoal;
-        private System.Windows.Forms.DataGridViewTextBoxColumn FundsRaised;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Status;
-        private System.Windows.Forms.DataGridViewTextBoxColumn CreationDate;
-        private System.Windows.Forms.Button SearchButton;
-        private System.Windows.Forms.TextBox textBoxSearch;
         private System.Windows.Forms.Button buttonReactivateProject;
-        private System.Windows.Forms.Button buttonDisableProject;
+        private System.Windows.Forms.Button buttonDisaproveProject;
         private System.Windows.Forms.Button buttonApproveProject;
-        private System.Windows.Forms.ComboBox comboBoxStatus;
         private System.Windows.Forms.GroupBox groupBoxInfo;
         private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.Panel panel1;
@@ -543,7 +618,6 @@
         private System.Windows.Forms.TextBox textBoxEmail;
         private System.Windows.Forms.Panel panel6;
         private System.Windows.Forms.Panel panel5;
-        private System.Windows.Forms.Label labelCreatedSince;
         private System.Windows.Forms.Label labelFundsRaised;
         private System.Windows.Forms.Label labelFundingGoal;
         private System.Windows.Forms.Label labelStatus;
@@ -552,7 +626,21 @@
         private System.Windows.Forms.Button buttonDeleteProject;
         private System.Windows.Forms.Label FundingGoalValue;
         private System.Windows.Forms.Label FundsRaisedValue;
-        private System.Windows.Forms.TextBox textBoxPhone;
-        private System.Windows.Forms.Label labelPhone;
+        private System.Windows.Forms.TextBox textBoxCategory;
+        private System.Windows.Forms.Label labelCategory;
+        private System.Windows.Forms.Label labelTitle;
+        private System.Windows.Forms.Panel panel7;
+        private System.Windows.Forms.CheckBox checkBoxApproved;
+        private System.Windows.Forms.Panel panel8;
+        private System.Windows.Forms.Label labelStartDate;
+        private System.Windows.Forms.Label labelStartDateValue;
+        private System.Windows.Forms.Label labelEndDate;
+        private System.Windows.Forms.Label labelEndDateValue;
+        private System.Windows.Forms.Panel panel9;
+        private System.Windows.Forms.Label labelPercentageValue;
+        private System.Windows.Forms.Label labelPercentage;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Button buttonDeactivate;
+        private System.Windows.Forms.Button buttonSwitch;
     }
 }

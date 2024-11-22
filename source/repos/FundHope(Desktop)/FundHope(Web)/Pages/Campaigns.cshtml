@@ -13,13 +13,14 @@
     <form method="post" enctype="multipart/form-data" novalidate>
         <input type="text" asp-for="NewCampaign.Title" placeholder="Title" />
 
-        <select asp-for="SelectedCategory">
+        <select asp-for="SelectedCategoryId">
             <option value="">Select a category</option>
             @foreach (var category in Model.Categories)
             {
-                <option value="@category">@category</option>
+                <option value="@category.CategoryId">@category.CategoryName</option>
             }
         </select>
+
 
         <input type="file" asp-for="ImageFile" />
         <textarea asp-for="NewCampaign.Description" placeholder="Description"></textarea>
@@ -51,7 +52,7 @@ else
             {
                 <tr>
                     <td>@campaign.Title</td>
-                    <td>@campaign.Category?.Name</td>
+                    <td>@campaign.Category.CategoryName</td>
                     <td>
                         <a asp-page="/CampaignOwnerDetails" asp-route-id="@campaign.Id" class="view-button">View</a>
                         <form method="post" asp-page-handler="Delete" asp-route-id="@campaign.Id" style="display:inline;">

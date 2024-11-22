@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "sBj6TELsCwA=",
+  "dgSpecHash": "mwPN6y5o2uk=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\FundHopeBLL.csproj",
+  "projectFilePath": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\FundHopeBLL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ashid\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\ashid\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

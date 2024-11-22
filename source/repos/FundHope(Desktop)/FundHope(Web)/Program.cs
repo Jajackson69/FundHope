@@ -11,8 +11,8 @@ var connectionString = builder.Configuration.GetConnectionString("DefaultConnect
 // Register services for dependency injection
 
 // Register data access services
-builder.Services.AddScoped<IUserDataAccess>(_ => new UserDataAccess(connectionString));
-builder.Services.AddScoped<ICampaignDataAccess>(_ => new CampaignDataAccess(connectionString));
+builder.Services.AddScoped<IUserRepository>(_ => new UserRepository(connectionString));
+builder.Services.AddScoped<ICampaignRepository>(_ => new CampaignRepository());
 
 // Register business logic services
 builder.Services.AddScoped<IUserService, UserService>();

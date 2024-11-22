@@ -2221,7 +2221,6 @@
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "BCrypt.Net-Next >= 4.0.3",
       "FundHopeBLL >= 1.0.0",
       "FundHopeShared >= 1.0.0"
     ]
@@ -2233,11 +2232,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\FundHope(Web) Presentation.csproj",
+      "projectUniqueName": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\FundHope(Web) Presentation.csproj",
       "projectName": "FundHope(Web) Presentation",
-      "projectPath": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\FundHope(Web) Presentation.csproj",
+      "projectPath": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\FundHope(Web) Presentation.csproj",
       "packagesPath": "C:\\Users\\ashid\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\obj\\",
+      "outputPath": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2251,7 +2250,6 @@
         "net8.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
@@ -2259,11 +2257,11 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\FundHopeBLL.csproj": {
-              "projectPath": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\FundHopeBLL.csproj"
+            "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\FundHopeBLL.csproj": {
+              "projectPath": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\FundHopeBLL.csproj"
             },
-            "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\FundHopeShared.csproj": {
-              "projectPath": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\FundHopeShared.csproj"
+            "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\FundHopeShared.csproj": {
+              "projectPath": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\FundHopeShared.csproj"
             }
           }
         }
@@ -2282,12 +2280,6 @@
     "frameworks": {
       "net8.0": {
         "targetAlias": "net8.0",
-        "dependencies": {
-          "BCrypt.Net-Next": {
-            "target": "Package",
-            "version": "[4.0.3, )"
-          }
-        },
         "imports": [
           "net461",
           "net462",

@@ -1,10 +1,10 @@
 using FundHopeBLL.Interface;
-using FundHopeShared;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Http;
 using System.IO;
 using System.Collections.Generic;
+using FundHopeShared.Campaign;
 
 namespace FundHope_Web_.Pages
 {
@@ -15,30 +15,27 @@ namespace FundHope_Web_.Pages
         public CampaignsModel(ICampaignService campaignService)
         {
             _campaignService = campaignService;
-            NewCampaign = new ConcreteCampaign(); // Instantiate the concrete class
+            NewCampaign = new ConcreteCampaign();
         }
 
         [BindProperty]
-        public ConcreteCampaign NewCampaign { get; set; } // Use ConcreteCampaign
+        public ConcreteCampaign NewCampaign { get; set; }
 
         [BindProperty]
         public IFormFile ImageFile { get; set; }
 
         [BindProperty]
-        public string SelectedCategory { get; set; }
+        public int SelectedCategoryId { get; set; }  
 
-        public List<string> Categories { get; set; } = new List<string>
-        {
-            "Animals",
-            "Health",
-            "Family",
-            "City" // Add other categories as needed
-        };
+        public List<Category> Categories { get; set; } = new List<Category>();
 
         public List<BaseCampaign> Campaigns { get; set; } = new List<BaseCampaign>();
 
         public void OnGet()
         {
+           
+            Categories = _campaignService.GetCategories();
+
             var username = HttpContext.Session.GetString("Username");
             if (!string.IsNullOrEmpty(username))
             {
@@ -53,6 +50,7 @@ namespace FundHope_Web_.Pages
                 return Page();
             }
 
+            
             if (ImageFile != null)
             {
                 var uploadsDir = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot/uploads");
@@ -76,15 +74,28 @@ namespace FundHope_Web_.Pages
                 NewCampaign.UserName = username;
             }
 
-            NewCampaign.Category = new Category { Name = SelectedCategory }; // Set the selected category
-            _campaignService.CreateCampaign(NewCampaign);
+          
+            var selectedCategory = Categories.Find(c => c.CategoryId == SelectedCategoryId);
+            if (selectedCategory != null)
+            {
+                NewCampaign.Category = selectedCategory;
+            }
+            else
+            {
+
+                ModelState.AddModelError("SelectedCategoryId", "Invalid category selected.");
+                return Page();
+            }
+
+
+            _campaignService.CreateCampaign(NewCampaign);  
             return RedirectToPage();
         }
 
         public IActionResult OnPostDelete(int id)
         {
             var campaign = _campaignService.GetCampaignById(id);
-            if (campaign?.UserName == HttpContext.Session.GetString("Username")) // Check ownership
+            if (campaign?.UserName == HttpContext.Session.GetString("Username"))
             {
                 _campaignService.DeleteCampaign(id);
             }

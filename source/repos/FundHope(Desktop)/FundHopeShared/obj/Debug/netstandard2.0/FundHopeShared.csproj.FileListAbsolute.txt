@@ -8,3 +8,13 @@ C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstanda
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.csproj.CoreCompileInputs.cache
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.dll
 C:\Users\ashid\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.pdb
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\bin\Debug\netstandard2.0\FundHopeShared.deps.json
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\bin\Debug\netstandard2.0\FundHopeShared.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\bin\Debug\netstandard2.0\FundHopeShared.pdb
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.csproj.AssemblyReference.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.AssemblyInfoInputs.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.AssemblyInfo.cs
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.csproj.CoreCompileInputs.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeShared\obj\Debug\netstandard2.0\FundHopeShared.pdb

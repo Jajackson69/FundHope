@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "vbqU/hMmwYU=",
+  "dgSpecHash": "QjXhP1a4Wro=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ashid\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\FundHopeShared.csproj",
+  "projectFilePath": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\FundHopeShared.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ashid\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\ashid\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",

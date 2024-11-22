@@ -14,6 +14,6 @@
     <p><strong>Amount to Raise:</strong> $@Model.Campaign.AmountToRaise</p>
     @if (Model.Campaign.DateLimit.HasValue)
     {
-        <p><strong>Date Limit:</strong> @Model.Campaign.DateLimit.Value.ToString("MMMM dd, yyyy")</p>
+        <p><strong>Date Limit:</strong> @Model.Campaign.DateLimit.Value.ToString("dd MMMM, yyyy")</p>
     }
 </div>
