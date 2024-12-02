@@ -1,0 +1,21 @@
+﻿using System.Collections.Generic;
+using System.Data;
+using System.Security.Cryptography;
+using FundHopeShared.Campaign;
+
+namespace FundHopeDAL.Interface
+{
+    public interface ICampaignManagementRepository
+    {
+        DataTable GetAllCampaigns();
+        void ApproveCampaign(int campaignId);
+        void DisapproveCampaign(int campaignId);
+        DataTable GetAllDeletedCampaigns();
+        void SetInactiveStatus(int campaignId);
+        void SetActiveStatus(int campaignId);
+        void DeleteSpecificCampaign(int CampaignId, string DeletedReason);
+        void DisapproveDeletedCampaign(int campaignId);
+        void SetDeletedCampaignInactiveStatus(int campaignId);
+        void SetDeletedCampaignActiveStatus(int campaignId);
+    }
+}

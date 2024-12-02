@@ -12,7 +12,7 @@ var connectionString = builder.Configuration.GetConnectionString("DefaultConnect
 
 // Register data access services
 builder.Services.AddScoped<IUserRepository>(_ => new UserRepository(connectionString));
-builder.Services.AddScoped<ICampaignRepository>(_ => new CampaignRepository());
+builder.Services.AddScoped<ICampaignRepository>(_ => new CampaignRepository(connectionString));
 
 // Register business logic services
 builder.Services.AddScoped<IUserService, UserService>();

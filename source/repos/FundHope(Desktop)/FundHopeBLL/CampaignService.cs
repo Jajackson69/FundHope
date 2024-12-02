@@ -1,4 +1,5 @@
 ﻿using FundHopeBLL.Interface;
+using FundHopeDAL;
 using FundHopeDAL.Interface;
 using FundHopeShared.Campaign;
 using System.Collections.Generic;
@@ -22,8 +23,10 @@ namespace FundHopeBLL
 
         public List<BaseCampaign> GetUserCampaigns(string username)
         {
-            return _campaignDataAccess.GetUserCampaigns(username);
+            return _campaignDataAccess.GetUserCampaigns(username);  
         }
+
+
 
         public void UpdateCampaign(BaseCampaign campaign)
         {
@@ -37,12 +40,14 @@ namespace FundHopeBLL
 
         public BaseCampaign GetCampaignById(int id)
         {
-            return _campaignDataAccess.GetCampaignById(id);
-        }
-        public List<Category> GetCategories()
-        { return _campaignDataAccess.GetCategories();}
+            var campaign = _campaignDataAccess.GetCampaignById(id); 
 
-        public DataTable GetAllCampaigns()
-        {  return _campaignDataAccess.GetAllCampaigns();}
+            return campaign;
+        }
+
+
+        public List<BaseCampaign> GetAllCampaignsForDisplay()
+        { return _campaignDataAccess.GetAllCampaignsForDisplay();}
+
     }
 }

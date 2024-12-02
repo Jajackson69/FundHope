@@ -8,7 +8,7 @@ namespace FundHope_Web_.Pages
     {
         public IActionResult OnGet()
         {
-            // clear the session to log out the user
+            
             HttpContext.Session.Clear();
 
            

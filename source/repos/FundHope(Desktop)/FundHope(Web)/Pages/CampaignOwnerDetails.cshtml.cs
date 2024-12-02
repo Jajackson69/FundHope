@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using FundHopeShared;
 using FundHopeBLL;
 using FundHopeBLL.Interface;
 using FundHopeShared.Campaign;
@@ -29,7 +30,7 @@ namespace FundHope_Web_.Pages
         public IActionResult OnPostDelete(int id)
         {
             var campaign = _campaignService.GetCampaignById(id);
-            if (campaign?.UserName == HttpContext.Session.GetString("Username")) // Check ownership
+            if (campaign.UserName == HttpContext.Session.GetString("Username")) // Check ownership
             {
                 _campaignService.DeleteCampaign(id);
             }

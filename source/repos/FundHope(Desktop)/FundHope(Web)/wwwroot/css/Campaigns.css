@@ -7,15 +7,6 @@ h1, h2 {
     text-align: center;
 }
 
-form {
-    background-color: #fff;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    max-width: 600px;
-    margin: 20px auto;
-}
-
 input[type="text"],
 input[type="number"],
 input[type="date"],
@@ -72,8 +63,8 @@ tr:hover {
     color: red;
 }
 
-/* Styling for View and Delete buttons */
-.view-button, .delete-button {
+/* Common styling for action buttons */
+.action-button {
     padding: 6px 10px;
     border-radius: 4px;
     font-size: 14px;
@@ -84,22 +75,24 @@ tr:hover {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
+/* View Button */
 .view-button {
-    background-color: #28a745;
+    background-color: #28a745; /* Green */
     color: white;
-    margin-right: 5px; /* Adds spacing between buttons */
 }
 
     .view-button:hover {
         background-color: #218838;
+        transform: scale(1.05);
     }
 
+/* Delete Button */
 .delete-button {
-    background-color: #dc3545;
+    background-color: #dc3545; /* Red */
     color: white;
-    
 }
 
     .delete-button:hover {
         background-color: #c82333;
+        transform: scale(1.05);
     }

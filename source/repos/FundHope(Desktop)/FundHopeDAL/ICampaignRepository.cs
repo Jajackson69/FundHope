@@ -12,6 +12,6 @@ namespace FundHopeDAL.Interface
         void UpdateCampaign(BaseCampaign campaign);
         void DeleteCampaign(int id);
         BaseCampaign GetCampaignById(int id);
-        List<Category> GetCategories();
+        List<BaseCampaign> GetAllCampaignsForDisplay();
     }
 }

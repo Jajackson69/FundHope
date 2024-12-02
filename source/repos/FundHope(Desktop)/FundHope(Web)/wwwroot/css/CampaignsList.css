@@ -1,0 +1,96 @@
+﻿/* campaigns-list.css */
+
+/* Overall Page Styling */
+h1 {
+    text-align: center;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    color: #2c3e50;
+}
+
+.campaign-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns (left, middle, right) */
+    gap: 20px;
+    margin: 20px auto;
+    max-width: 1200px; /* Ensures the grid is centered and has max width */
+    padding-bottom: 50px; /* Space for bottom padding */
+}
+
+.campaign-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    height: 350px; /* Adjusting height to fit image and progress bar */
+    overflow: hidden; /* Prevents overflow */
+}
+
+    .campaign-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .campaign-card img {
+        width: 100%;
+        height: auto;
+        max-height: 150px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        object-fit: cover;
+    }
+
+    .campaign-card h3 {
+        margin: 10px 0;
+        color: #2c3e50;
+        font-size: 1.2em;
+        font-weight: bold;
+    }
+
+    .campaign-card p {
+        margin: 5px 0;
+        color: #555;
+        font-size: 0.9em;
+    }
+
+    .campaign-card .category {
+        font-size: 0.85em;
+        color: #7f8c8d;
+    }
+
+    .campaign-card .status {
+        font-weight: bold;
+        color: #e74c3c;
+    }
+
+    /* Styling the progress bar */
+    .campaign-card .progress {
+        margin-top: 15px;
+        height: 10px; /* Smaller progress bar */
+        background-color: #ecf0f1;
+        border-radius: 5px;
+        overflow: hidden;
+    }
+
+    .campaign-card .progress-bar {
+        height: 100%;
+        width: 0;
+        background-color: #3498db;
+        transition: width 0.5s ease;
+    }
+
+/* Add Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .campaign-list {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .campaign-list {
+        grid-template-columns: 1fr; /* 1 column on very small screens */
+    }
+}

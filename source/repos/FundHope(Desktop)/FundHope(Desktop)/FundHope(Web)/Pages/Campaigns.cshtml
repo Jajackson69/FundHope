@@ -1,0 +1,70 @@
+﻿@page
+@model CampaignsModel
+@{
+    ViewData["Title"] = "Campaigns";
+}
+
+<link rel="stylesheet" href="~/css/Campaigns.css" asp-append-version="true" />
+
+<h1>Campaigns</h1>
+
+@if (HttpContext.Session.GetString("Username") != null) // Check if user is logged in
+{
+    <form method="post" enctype="multipart/form-data" novalidate>
+        <input type="text" asp-for="NewCampaign.Title" placeholder="Title" />
+
+        <select asp-for="SelectedCategoryId">
+            <option value="">Select a category</option>
+            @foreach (var category in Model.Categories)
+            {
+                <option value="@category.CategoryId">@category.CategoryName</option>
+            }
+        </select>
+
+
+        <input type="file" asp-for="ImageFile" />
+        <textarea asp-for="NewCampaign.Description" placeholder="Description"></textarea>
+        <input type="text" asp-for="NewCampaign.ImageDescription" placeholder="Image Description" />
+        <input type="number" asp-for="NewCampaign.AmountToRaise" placeholder="Amount to Raise" />
+        <input type="date" asp-for="NewCampaign.DateLimit" />
+        <button type="submit">Create Campaign</button>
+    </form>
+}
+else
+{
+    <p class="alert">You must be logged in to create a campaign.</p>
+}
+
+<h2>Existing Campaigns</h2>
+
+@if (Model.Campaigns != null && Model.Campaigns.Count > 0)
+{
+    <table>
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var campaign in Model.Campaigns)
+            {
+                <tr>
+                    <td>@campaign.Title</td>
+                    <td>@campaign.Category.CategoryName</td>
+                    <td>
+                        <a asp-page="/CampaignOwnerDetails" asp-route-id="@campaign.Id" class="view-button">View</a>
+                        <form method="post" asp-page-handler="Delete" asp-route-id="@campaign.Id" style="display:inline;">
+                            <button type="submit" class="delete-button">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No campaigns have been found for you, PLEASE LOG IN. or Create a CAMPAIGN</p>
+}

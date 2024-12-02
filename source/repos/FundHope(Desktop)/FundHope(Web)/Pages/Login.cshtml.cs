@@ -1,7 +1,9 @@
 using FundHopeBLL.Interface;
+using FundHopeShared.Campaign;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using System.ComponentModel.DataAnnotations;
+using System.Security.Claims;
 
 public class LoginModel : PageModel
 {
@@ -24,26 +26,38 @@ public class LoginModel : PageModel
 
     public IActionResult OnPost()
     {
+        
+        if (string.IsNullOrEmpty(Username) || string.IsNullOrEmpty(Password))
+        {
+            ModelState.AddModelError(string.Empty, "Both fields are required.");
+            return Page();
+        }
+
         if (!ModelState.IsValid)
         {
             return Page();
         }
 
+        // Check if the user exists
         bool isAuthenticated = _userService.AuthenticateUser(Username, Password);
 
         if (isAuthenticated)
         {
             HttpContext.Session.SetString("Username", Username);
+            HttpContext.Session.SetString(nameof(CampaignCategory.Animals), Username);
+            HttpContext.Session.SetString(ClaimTypes.Name, Username);
             return RedirectToPage("/Index");
         }
 
-        ModelState.AddModelError(string.Empty, "Invalid login attempt.");
+        // If authentication fails, show custom error message
+        ModelState.AddModelError(string.Empty, "Invalid login attempt. Please check your username or password.");
         return Page();
     }
+
+
     public IActionResult OnGetLogout()
     {
         HttpContext.Session.Clear(); // Clears all session data
         return RedirectToPage("/Index");
     }
-
 }

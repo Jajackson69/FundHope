@@ -18,7 +18,7 @@ namespace FundHope_Desktop_
             string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_fhpj;User ID=dbi526275_fhpj;Password=69100GANG";
             IUserRepository userDataAccess = new UserRepository(connectionString);
             IUserService userService = new UserService(userDataAccess);
-            ICampaignRepository campaignDataAccess = new CampaignRepository();
+            ICampaignRepository campaignDataAccess = new CampaignRepository(connectionString);
             ICampaignService campaignService = new CampaignService(campaignDataAccess);
             IAdminPanelRepository adminPanelRepository = new AdminPanelRepository(connectionString);
             IAdminPanelService adminPanelService = new AdminPanelService(adminPanelRepository);

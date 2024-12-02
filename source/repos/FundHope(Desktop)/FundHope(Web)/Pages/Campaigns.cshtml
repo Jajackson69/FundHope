@@ -1,5 +1,5 @@
 ﻿@page
-@model CampaignsModel
+@model FundHope_Web_.Pages.CampaignsModel
 @{
     ViewData["Title"] = "Campaigns";
 }
@@ -8,25 +8,25 @@
 
 <h1>Campaigns</h1>
 
-@if (HttpContext.Session.GetString("Username") != null) // Check if user is logged in
+@if (HttpContext.Session.GetString("Username") != null) 
 {
     <form method="post" enctype="multipart/form-data" novalidate>
-        <input type="text" asp-for="NewCampaign.Title" placeholder="Title" />
+        <input type="text" asp-for="NewCampaign.Title" placeholder="Title" required />
 
-        <select asp-for="SelectedCategoryId">
+        <!-- Dropdown for selecting campaign category -->
+        <select asp-for="SelectedCategory" required>
             <option value="">Select a category</option>
-            @foreach (var category in Model.Categories)
+            @foreach (var category in Enum.GetValues(typeof(FundHopeShared.Campaign.CampaignCategory)).Cast<FundHopeShared.Campaign.CampaignCategory>())
             {
-                <option value="@category.CategoryId">@category.CategoryName</option>
+                <option value="@category">@category</option> <!-- Use enum values directly -->
             }
         </select>
 
-
         <input type="file" asp-for="ImageFile" />
-        <textarea asp-for="NewCampaign.Description" placeholder="Description"></textarea>
+        <textarea asp-for="NewCampaign.Description" placeholder="Description" required></textarea>
         <input type="text" asp-for="NewCampaign.ImageDescription" placeholder="Image Description" />
-        <input type="number" asp-for="NewCampaign.AmountToRaise" placeholder="Amount to Raise" />
-        <input type="date" asp-for="NewCampaign.DateLimit" />
+        <input type="number" asp-for="NewCampaign.AmountToRaise" placeholder="Amount to Raise" required />
+        <input type="date" asp-for="NewCampaign.DateLimit" required />
         <button type="submit">Create Campaign</button>
     </form>
 }
@@ -52,11 +52,13 @@ else
             {
                 <tr>
                     <td>@campaign.Title</td>
-                    <td>@campaign.Category.CategoryName</td>
+                    <td>@campaign.Category</td> 
                     <td>
-                        <a asp-page="/CampaignOwnerDetails" asp-route-id="@campaign.Id" class="view-button">View</a>
-                        <form method="post" asp-page-handler="Delete" asp-route-id="@campaign.Id" style="display:inline;">
-                            <button type="submit" class="delete-button">Delete</button>
+                        <!-- Use action-button and view-button for the View link -->
+                        <a asp-page="/CampaignOwnerDetails" asp-route-id="@campaign.Id" class="action-button view-button">View</a>
+                        <!-- Use action-button and delete-button for the Delete button -->
+                        <form method="post" asp-page-handler="Delete" asp-route-id="@campaign.Id" style="display:inline" onsubmit="return confirmDelete();">
+                            <button type="submit" class="action-button delete-button">Delete</button>
                         </form>
                     </td>
                 </tr>
@@ -66,5 +68,8 @@ else
 }
 else
 {
-    <p>No campaigns have been found for you, PLEASE LOG IN. or Create a CAMPAIGN</p>
+    <p>No campaigns have been found. Please log in or create a campaign.</p>
 }
+
+<!-- Link to the external JavaScript file -->
+<script src="~/js/scripts.js"></script>

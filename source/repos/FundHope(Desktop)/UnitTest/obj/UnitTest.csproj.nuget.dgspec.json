@@ -317,7 +317,7 @@
             },
             "xunit": {
               "target": "Package",
-              "version": "[2.9.0, )"
+              "version": "[2.9.2, )"
             },
             "xunit.runner.visualstudio": {
               "target": "Package",

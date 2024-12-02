@@ -11,7 +11,7 @@ namespace FundHopeBLL.Interface
         void UpdateCampaign(BaseCampaign campaign);
         void DeleteCampaign(int id);
         BaseCampaign GetCampaignById(int id);
-        List<Category> GetCategories();
-        DataTable GetAllCampaigns();
+        List<BaseCampaign> GetAllCampaignsForDisplay();
+
     }
 }

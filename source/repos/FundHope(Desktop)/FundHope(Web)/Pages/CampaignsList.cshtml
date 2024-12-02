@@ -1,0 +1,61 @@
+﻿@page
+@model CampaignsListModel
+@{
+    ViewData["Title"] = "All Campaigns";
+}
+
+<!-- Link to the CSS file -->
+<head>
+    <link rel="stylesheet" href="~/css/campaignslist.css" asp-append-version="true" />
+</head>
+
+<h1>All Campaigns</h1>
+
+@if (Model.Campaigns.Any())
+{
+    <div class="campaign-list">
+        @foreach (var campaign in Model.Campaigns)
+        {
+            <div class="campaign-card">
+                <!-- Campaign Image Section -->
+                <div class="campaign-image">
+                    @if (!string.IsNullOrEmpty(campaign.Picture))  }<!-- Ensure the picture exists -->
+                    {
+                        <img src="@campaign.Picture" alt="Image of @campaign.Title" class="campaign-image" />
+                    }
+                    else
+                    {
+                        <!-- Display default image if none exists -->
+                        <img src="~/images/default_campaign_image.jpg" alt="No Image Available" class="campaign-image" />
+                    }
+                </div>
+
+                <!-- Campaign Info Section -->
+                <div class="campaign-info">
+                    <h3>@campaign.Title</h3>
+                    <p class="category">@campaign.Category.ToString()</p>
+
+                    <!-- Progress and Goal Section -->
+                    <div class="progress-section">
+                        <p class="amount-raised">@String.Format("{0:C}", campaign.AmountRaised) raised of @String.Format("{0:C}", campaign.AmountToRaise) goal</p>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: @campaign.ProgressPercentage%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Donate button -->
+                    <form method="post" asp-page="Donate" asp-route-campaignId="@campaign.Id">
+                        <button type="submit" class="btn">Donate</button>
+                    </form>
+                </div>
+
+            </div>
+        }
+    </div>
+}
+else
+{
+    <p>No campaigns available.</p>
+}
+
+<script src="~/js/scripts.js"></script>

@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using FundHopeShared;
 using FundHopeBLL.Interface;
 using FundHopeShared.Campaign;
 

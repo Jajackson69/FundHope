@@ -1,5 +1,5 @@
 ﻿@page "{id:int}"
-@model CampaignDetailsModel
+@model CampaignOwnerDetailsModel
 
 <link rel="stylesheet" href="~/css/CampaignOwnerDetails.css" asp-append-version="true" />
 
@@ -24,11 +24,11 @@
 
         <!-- Action Buttons for Campaign Owner -->
         <div class="owner-action-buttons">
-            <a asp-page="/EditCampaign" asp-route-id="@Model.Campaign.Id" class="edit-button">Edit Campaign</a>
+            <a asp-page="/EditCampaign" asp-route-id="@Model.Campaign.Id" class="edit-button"onclick="return confirmEdit();">Edit Campaign</a>
             <a asp-page="/ManageDonations" asp-route-id="@Model.Campaign.Id" class="manage-button">Manage Donations</a>
             <a asp-page="/ViewAnalytics" asp-route-id="@Model.Campaign.Id" class="analytics-button">View Analytics</a>
-            <form method="post" asp-page-handler="Delete" asp-route-id="@Model.Campaign.Id" style="display:inline;">
-                <button type="submit" class="delete-button">Delete Campaign</button>
+            <form method="post" asp-page-handler="Delete" asp-route-id="@Model.Campaign.Id" style="display:inline" onsubmit="return confirmDelete();">
+            <button type="submit" class="action-button delete-button">Delete</button>
             </form>
         </div>
 
@@ -41,7 +41,9 @@
         <!-- Additional Campaign Details -->
         <div class="campaign-details">
             <p><strong>Image Description:</strong> @Model.Campaign.ImageDescription</p>
-            <p><strong>End Date:</strong> @Model.Campaign.DateLimit?.ToString("dd MMMM, yyyy")</p>
+            <p><strong>End Date:</strong> @Model.Campaign.DateLimit?.ToString("MMMM dd, yyyy")</p>
         </div>
     </div>
 </div>
+
+<script src="~/js/scripts.js"></script>

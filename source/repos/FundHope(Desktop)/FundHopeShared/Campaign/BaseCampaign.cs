@@ -3,11 +3,11 @@ using System;
 
 namespace FundHopeShared.Campaign
 {
-    public abstract class BaseCampaign
+    public class BaseCampaign
     {
         public int Id { get; set; }
         public string Title { get; set; }
-        public Category Category { get; set; } 
+        public CampaignCategory Category { get; set; } 
         public string Picture { get; set; }
         public string Description { get; set; }
         public string ImageDescription { get; set; }
