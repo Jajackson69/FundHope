@@ -72,6 +72,19 @@
             this.buttonDeleteProject = new System.Windows.Forms.Button();
             this.buttonDeactivate = new System.Windows.Forms.Button();
             this.buttonSwitch = new System.Windows.Forms.Button();
+            this.comboBoxCategory = new System.Windows.Forms.ComboBox();
+            this.comboBoxStatus = new System.Windows.Forms.ComboBox();
+            this.textBoxMinAmount = new System.Windows.Forms.TextBox();
+            this.textBoxMaxAmount = new System.Windows.Forms.TextBox();
+            this.FilterButton = new System.Windows.Forms.Button();
+            this.CategoryLabel = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.textBoxMaxRaisedAmount = new System.Windows.Forms.TextBox();
+            this.textBoxMinRaisedAmount = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewProject)).BeginInit();
             this.groupBoxInfo.SuspendLayout();
             this.panel8.SuspendLayout();
@@ -100,19 +113,19 @@
             this.dataGridViewProject.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dataGridViewProject.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
             this.dataGridViewProject.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridViewProject.Location = new System.Drawing.Point(12, 113);
+            this.dataGridViewProject.Location = new System.Drawing.Point(12, 18);
             this.dataGridViewProject.Name = "dataGridViewProject";
             this.dataGridViewProject.ReadOnly = true;
             this.dataGridViewProject.RowHeadersWidth = 82;
             this.dataGridViewProject.RowTemplate.Height = 33;
-            this.dataGridViewProject.Size = new System.Drawing.Size(2860, 499);
+            this.dataGridViewProject.Size = new System.Drawing.Size(2352, 499);
             this.dataGridViewProject.TabIndex = 3;
             this.dataGridViewProject.SelectionChanged += new System.EventHandler(this.dataGridViewProject_SelectionChanged);
             // 
             // buttonReactivateProject
             // 
             this.buttonReactivateProject.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonReactivateProject.Location = new System.Drawing.Point(1204, 647);
+            this.buttonReactivateProject.Location = new System.Drawing.Point(934, 553);
             this.buttonReactivateProject.Name = "buttonReactivateProject";
             this.buttonReactivateProject.Size = new System.Drawing.Size(374, 157);
             this.buttonReactivateProject.TabIndex = 11;
@@ -123,7 +136,7 @@
             // buttonDisaproveProject
             // 
             this.buttonDisaproveProject.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonDisaproveProject.Location = new System.Drawing.Point(634, 647);
+            this.buttonDisaproveProject.Location = new System.Drawing.Point(503, 553);
             this.buttonDisaproveProject.Name = "buttonDisaproveProject";
             this.buttonDisaproveProject.Size = new System.Drawing.Size(374, 157);
             this.buttonDisaproveProject.TabIndex = 10;
@@ -134,7 +147,7 @@
             // buttonApproveProject
             // 
             this.buttonApproveProject.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonApproveProject.Location = new System.Drawing.Point(72, 646);
+            this.buttonApproveProject.Location = new System.Drawing.Point(70, 554);
             this.buttonApproveProject.Name = "buttonApproveProject";
             this.buttonApproveProject.Size = new System.Drawing.Size(374, 156);
             this.buttonApproveProject.TabIndex = 9;
@@ -155,7 +168,7 @@
             this.groupBoxInfo.Controls.Add(this.labelProjectDescription);
             this.groupBoxInfo.Location = new System.Drawing.Point(12, 829);
             this.groupBoxInfo.Name = "groupBoxInfo";
-            this.groupBoxInfo.Size = new System.Drawing.Size(2860, 918);
+            this.groupBoxInfo.Size = new System.Drawing.Size(2860, 813);
             this.groupBoxInfo.TabIndex = 14;
             this.groupBoxInfo.TabStop = false;
             // 
@@ -523,7 +536,7 @@
             // buttonDeleteProject
             // 
             this.buttonDeleteProject.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonDeleteProject.Location = new System.Drawing.Point(2317, 646);
+            this.buttonDeleteProject.Location = new System.Drawing.Point(1800, 553);
             this.buttonDeleteProject.Name = "buttonDeleteProject";
             this.buttonDeleteProject.Size = new System.Drawing.Size(374, 157);
             this.buttonDeleteProject.TabIndex = 15;
@@ -534,7 +547,7 @@
             // buttonDeactivate
             // 
             this.buttonDeactivate.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonDeactivate.Location = new System.Drawing.Point(1766, 647);
+            this.buttonDeactivate.Location = new System.Drawing.Point(1368, 553);
             this.buttonDeactivate.Name = "buttonDeactivate";
             this.buttonDeactivate.Size = new System.Drawing.Size(374, 157);
             this.buttonDeactivate.TabIndex = 16;
@@ -545,7 +558,7 @@
             // buttonSwitch
             // 
             this.buttonSwitch.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.buttonSwitch.Location = new System.Drawing.Point(2080, 18);
+            this.buttonSwitch.Location = new System.Drawing.Point(2447, 18);
             this.buttonSwitch.Name = "buttonSwitch";
             this.buttonSwitch.Size = new System.Drawing.Size(374, 89);
             this.buttonSwitch.TabIndex = 17;
@@ -553,11 +566,133 @@
             this.buttonSwitch.UseVisualStyleBackColor = true;
             this.buttonSwitch.Click += new System.EventHandler(this.buttonSwitch_Click);
             // 
+            // comboBoxCategory
+            // 
+            this.comboBoxCategory.FormattingEnabled = true;
+            this.comboBoxCategory.Location = new System.Drawing.Point(2614, 252);
+            this.comboBoxCategory.Name = "comboBoxCategory";
+            this.comboBoxCategory.Size = new System.Drawing.Size(242, 33);
+            this.comboBoxCategory.TabIndex = 18;
+            // 
+            // comboBoxStatus
+            // 
+            this.comboBoxStatus.FormattingEnabled = true;
+            this.comboBoxStatus.Location = new System.Drawing.Point(2614, 340);
+            this.comboBoxStatus.Name = "comboBoxStatus";
+            this.comboBoxStatus.Size = new System.Drawing.Size(242, 33);
+            this.comboBoxStatus.TabIndex = 19;
+            // 
+            // textBoxMinAmount
+            // 
+            this.textBoxMinAmount.Location = new System.Drawing.Point(2614, 425);
+            this.textBoxMinAmount.Name = "textBoxMinAmount";
+            this.textBoxMinAmount.Size = new System.Drawing.Size(242, 31);
+            this.textBoxMinAmount.TabIndex = 20;
+            // 
+            // textBoxMaxAmount
+            // 
+            this.textBoxMaxAmount.Location = new System.Drawing.Point(2614, 504);
+            this.textBoxMaxAmount.Name = "textBoxMaxAmount";
+            this.textBoxMaxAmount.Size = new System.Drawing.Size(242, 31);
+            this.textBoxMaxAmount.TabIndex = 21;
+            // 
+            // FilterButton
+            // 
+            this.FilterButton.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.FilterButton.Location = new System.Drawing.Point(2539, 730);
+            this.FilterButton.Name = "FilterButton";
+            this.FilterButton.Size = new System.Drawing.Size(299, 93);
+            this.FilterButton.TabIndex = 22;
+            this.FilterButton.Text = "Filter";
+            this.FilterButton.UseVisualStyleBackColor = true;
+            this.FilterButton.Click += new System.EventHandler(this.FilterButton_Click);
+            // 
+            // CategoryLabel
+            // 
+            this.CategoryLabel.AutoSize = true;
+            this.CategoryLabel.Location = new System.Drawing.Point(2492, 260);
+            this.CategoryLabel.Name = "CategoryLabel";
+            this.CategoryLabel.Size = new System.Drawing.Size(99, 25);
+            this.CategoryLabel.TabIndex = 23;
+            this.CategoryLabel.Text = "Category";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(2518, 348);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(73, 25);
+            this.label3.TabIndex = 24;
+            this.label3.Text = "Status";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(2385, 431);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(206, 25);
+            this.label4.TabIndex = 25;
+            this.label4.Text = "Min AmountToRaise";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Location = new System.Drawing.Point(2379, 510);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(212, 25);
+            this.label5.TabIndex = 26;
+            this.label5.Text = "Max AmountToRaise";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Location = new System.Drawing.Point(2398, 588);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(193, 25);
+            this.label6.TabIndex = 27;
+            this.label6.Text = "Min AmountRaised";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Location = new System.Drawing.Point(2392, 656);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(199, 25);
+            this.label7.TabIndex = 28;
+            this.label7.Text = "Max AmountRaised";
+            // 
+            // textBoxMaxRaisedAmount
+            // 
+            this.textBoxMaxRaisedAmount.Location = new System.Drawing.Point(2614, 653);
+            this.textBoxMaxRaisedAmount.Name = "textBoxMaxRaisedAmount";
+            this.textBoxMaxRaisedAmount.Size = new System.Drawing.Size(242, 31);
+            this.textBoxMaxRaisedAmount.TabIndex = 30;
+            // 
+            // textBoxMinRaisedAmount
+            // 
+            this.textBoxMinRaisedAmount.Location = new System.Drawing.Point(2614, 582);
+            this.textBoxMinRaisedAmount.Name = "textBoxMinRaisedAmount";
+            this.textBoxMinRaisedAmount.Size = new System.Drawing.Size(242, 31);
+            this.textBoxMinRaisedAmount.TabIndex = 29;
+            // 
             // Manage_Projects_Form
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(2884, 1759);
+            this.Controls.Add(this.textBoxMaxRaisedAmount);
+            this.Controls.Add(this.textBoxMinRaisedAmount);
+            this.Controls.Add(this.label7);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.label5);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.CategoryLabel);
+            this.Controls.Add(this.FilterButton);
+            this.Controls.Add(this.textBoxMaxAmount);
+            this.Controls.Add(this.textBoxMinAmount);
+            this.Controls.Add(this.comboBoxStatus);
+            this.Controls.Add(this.comboBoxCategory);
             this.Controls.Add(this.buttonSwitch);
             this.Controls.Add(this.buttonDeactivate);
             this.Controls.Add(this.buttonDeleteProject);
@@ -642,5 +777,18 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button buttonDeactivate;
         private System.Windows.Forms.Button buttonSwitch;
+        private System.Windows.Forms.ComboBox comboBoxCategory;
+        private System.Windows.Forms.ComboBox comboBoxStatus;
+        private System.Windows.Forms.TextBox textBoxMinAmount;
+        private System.Windows.Forms.TextBox textBoxMaxAmount;
+        private System.Windows.Forms.Button FilterButton;
+        private System.Windows.Forms.Label CategoryLabel;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.TextBox textBoxMaxRaisedAmount;
+        private System.Windows.Forms.TextBox textBoxMinRaisedAmount;
     }
 }

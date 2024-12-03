@@ -17,7 +17,7 @@ namespace FundHope_Desktop_
         {
             InitializeComponent();
             _campaignManagementService = campaignManagementService;
-
+            PopulateComboBoxes();
 
         }
 
@@ -210,6 +210,24 @@ namespace FundHope_Desktop_
                 else { checkBoxApproved.Checked = false; }
             }
         }
+        private void PopulateComboBoxes()
+        {
+            // Populate Category ComboBox
+            comboBoxCategory.Items.Clear();
+            foreach (var category in Enum.GetValues(typeof(FundHopeShared.Campaign.CampaignCategory)))
+            {
+                comboBoxCategory.Items.Add(category);
+            }
+
+            // Add a default option for "All"
+            comboBoxCategory.Items.Insert(0, "All Categories");
+            comboBoxCategory.SelectedIndex = 0; // Default selection
+
+            // Populate Status ComboBox
+            comboBoxStatus.Items.Clear();
+            comboBoxStatus.Items.AddRange(new string[] { "All Statuses", "Active", "Inactive", "Approved", "Disapproved" });
+            comboBoxStatus.SelectedIndex = 0; // Default selection
+        }
 
         private void buttonReactivateProject_Click(object sender, EventArgs e)
         {
@@ -303,5 +321,83 @@ namespace FundHope_Desktop_
         {
             LoadForm();
         }
+
+        private void FilterButton_Click(object sender, EventArgs e)
+        {
+            // retrieves filter inputs
+            string category = comboBoxCategory.SelectedItem?.ToString();
+            string status = comboBoxStatus.SelectedItem?.ToString();
+
+            // handles "All" selections
+            if (category == "All Categories")
+                category = null; // no category filter
+            if (status == "All Statuses")
+                status = null; // no status filter
+
+            decimal? minAmount = null, maxAmount = null;
+            decimal? minRaisedAmount = null, maxRaisedAmount = null;
+
+            if (decimal.TryParse(textBoxMinAmount.Text, out var parsedMin))
+                minAmount = parsedMin;
+
+            if (decimal.TryParse(textBoxMaxAmount.Text, out var parsedMax))
+                maxAmount = parsedMax;
+
+            if (decimal.TryParse(textBoxMinRaisedAmount.Text, out var parsedMinRaised))
+                minRaisedAmount = parsedMinRaised;
+
+            if (decimal.TryParse(textBoxMaxRaisedAmount.Text, out var parsedMaxRaised))
+                maxRaisedAmount = parsedMaxRaised;
+
+            // Validate Min/Max Amount ranges
+            if (minAmount.HasValue && maxAmount.HasValue && minAmount > maxAmount)
+            {
+                MessageBox.Show("Minimum Amount to Raise cannot be greater than the Maximum Amount to Raise.", "Validation Error");
+                return;
+            }
+
+            if (minRaisedAmount.HasValue && maxRaisedAmount.HasValue && minRaisedAmount > maxRaisedAmount)
+            {
+                MessageBox.Show("Minimum Raised Amount cannot be greater than the Maximum Raised Amount.", "Validation Error");
+                return;
+            }
+
+            try
+            {
+                // fetch filter info
+                DataTable filteredCampaigns = _campaignManagementService.GetFilteredCampaigns(
+                    category, status, minAmount, maxAmount, minRaisedAmount, maxRaisedAmount);
+
+                // display
+                UpdateDataGrid(filteredCampaigns);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error applying filters: {ex.Message}", "Error");
+            }
+        }
+
+
+        private void UpdateDataGrid(DataTable campaigns)
+        {
+            if (campaigns?.Rows.Count > 0)
+            {
+                dataGridViewProject.AutoGenerateColumns = true;
+                dataGridViewProject.DataSource = campaigns;
+
+                // Clear existing selections
+                if (dataGridViewProject.Rows.Count > 0)
+                {
+                    dataGridViewProject.ClearSelection();
+                    dataGridViewProject.Rows[0].Selected = true;
+                }
+            }
+            else
+            {
+                MessageBox.Show("No campaigns match the selected criteria.", "No Results");
+                dataGridViewProject.DataSource = null;
+            }
+        }
+
     }
 }

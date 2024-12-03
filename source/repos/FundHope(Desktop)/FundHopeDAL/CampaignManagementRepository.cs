@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
+using System.Text;
 using FundHopeDAL.Interface;
 using FundHopeShared;
 using FundHopeShared.Campaign;
@@ -208,6 +209,59 @@ namespace FundHopeDAL
                     conn.Open();
                     cmd.ExecuteNonQuery();
                 }
+            }
+        }
+
+        public DataTable GetFilteredCampaigns(string category = null, string status = null, decimal? minAmount = null, decimal? maxAmount = null, decimal? minRaisedAmount = null, decimal? maxRaisedAmount = null)
+        {
+            var query = new StringBuilder("SELECT c.Id, c.Title, c.AmountToRaise, c.Description, c.UserName, c.AmountRaised, c.ProgressPercentage, cat.CategoryName AS Category, c.Status, c.StartDate, c.DateLimit, c.ApprovalStatus, u.Email " +
+                                         "FROM Campaigns c INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId INNER JOIN Users u ON c.UserName = u.UserName WHERE 1=1");
+
+            if (!string.IsNullOrEmpty(category))
+                query.Append(" AND cat.CategoryName = @Category");
+
+            if (!string.IsNullOrEmpty(status))
+                query.Append(" AND c.Status = @Status");
+
+            if (minAmount.HasValue)
+                query.Append(" AND c.AmountToRaise >= @MinAmount");
+
+            if (maxAmount.HasValue)
+                query.Append(" AND c.AmountToRaise <= @MaxAmount");
+
+            if (minRaisedAmount.HasValue)
+                query.Append(" AND c.AmountRaised >= @MinRaisedAmount");
+
+            if (maxRaisedAmount.HasValue)
+                query.Append(" AND c.AmountRaised <= @MaxRaisedAmount");
+
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                var cmd = new SqlCommand(query.ToString(), conn);
+
+                if (!string.IsNullOrEmpty(category))
+                    cmd.Parameters.AddWithValue("@Category", category);
+
+                if (!string.IsNullOrEmpty(status))
+                    cmd.Parameters.AddWithValue("@Status", status);
+
+                if (minAmount.HasValue)
+                    cmd.Parameters.AddWithValue("@MinAmount", minAmount.Value);
+
+                if (maxAmount.HasValue)
+                    cmd.Parameters.AddWithValue("@MaxAmount", maxAmount.Value);
+
+                if (minRaisedAmount.HasValue)
+                    cmd.Parameters.AddWithValue("@MinRaisedAmount", minRaisedAmount.Value);
+
+                if (maxRaisedAmount.HasValue)
+                    cmd.Parameters.AddWithValue("@MaxRaisedAmount", maxRaisedAmount.Value);
+
+                var adapter = new SqlDataAdapter(cmd);
+                var dataTable = new DataTable();
+                conn.Open();
+                adapter.Fill(dataTable);
+                return dataTable;
             }
         }
     }

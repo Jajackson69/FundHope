@@ -219,5 +219,30 @@ namespace FundHopeDAL
 
             return campaigns;
         }
+
+        public DataTable GetPagedCampaigns(int pageNumber, int pageSize)
+        {
+            var offset = (pageNumber - 1) * pageSize;
+            string query = "SELECT c.Id, c.Title, c.AmountToRaise, c.Description, c.UserName, c.AmountRaised, c.ProgressPercentage, cat.CategoryName AS Category, c.Status, c.StartDate, c.DateLimit, c.ApprovalStatus, u.Email " +
+                           "FROM Campaigns c " +
+                           "INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId " +
+                           "INNER JOIN Users u ON c.UserName = u.UserName " +
+                           "ORDER BY c.StartDate " +
+                           "OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY";
+
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                var cmd = new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@Offset", offset);
+                cmd.Parameters.AddWithValue("@PageSize", pageSize);
+
+                var adapter = new SqlDataAdapter(cmd);
+                var dataTable = new DataTable();
+                conn.Open();
+                adapter.Fill(dataTable);
+                return dataTable;
+            }
+        }
+
     }
 }

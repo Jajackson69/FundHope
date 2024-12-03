@@ -49,5 +49,6 @@ namespace FundHopeBLL
         public List<BaseCampaign> GetAllCampaignsForDisplay()
         { return _campaignDataAccess.GetAllCampaignsForDisplay();}
 
+
     }
 }

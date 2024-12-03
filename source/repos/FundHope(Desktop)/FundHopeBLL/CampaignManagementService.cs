@@ -36,5 +36,7 @@ namespace FundHopeBLL
         { _campaignManagementDataAccess.SetDeletedCampaignInactiveStatus(campaignId); }
         public void SetDeletedCampaignActiveStatus(int campaignId)
         { _campaignManagementDataAccess.SetDeletedCampaignActiveStatus(campaignId); }
+        public DataTable GetFilteredCampaigns(string category = null, string status = null, decimal? minAmount = null, decimal? maxAmount = null, decimal? minRaisedAmount = null, decimal? maxRaisedAmount = null)
+        {   return _campaignManagementDataAccess.GetFilteredCampaigns(category, status, minAmount, maxAmount, minRaisedAmount, maxRaisedAmount); }
     }
 } 

@@ -17,5 +17,6 @@ namespace FundHopeDAL.Interface
         void DisapproveDeletedCampaign(int campaignId);
         void SetDeletedCampaignInactiveStatus(int campaignId);
         void SetDeletedCampaignActiveStatus(int campaignId);
+        DataTable GetFilteredCampaigns(string category = null, string status = null, decimal? minAmount = null, decimal? maxAmount = null, decimal? minRaisedAmount = null, decimal? maxRaisedAmount = null);
     }
 }
