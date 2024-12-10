@@ -11,7 +11,7 @@
     <p><strong>Category:</strong> <span class="category">@Model.Campaign.Category</span></p>
     <p><strong>Image Description:</strong> @Model.Campaign.ImageDescription</p>
     <p><strong>Description:</strong> @Model.Campaign.Description</p>
-    <p><strong>Amount to Raise:</strong> $@Model.Campaign.AmountToRaise</p>
+    <p><strong>Amount to Raise:</strong> @Model.Campaign.AmountToRaise €</p>
     @if (Model.Campaign.DateLimit.HasValue)
     {
         <p><strong>Date Limit:</strong> @Model.Campaign.DateLimit.Value.ToString("dd MMMM, yyyy")</p>

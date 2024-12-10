@@ -43,9 +43,11 @@
             this.ProjectsCreatedNumber = new System.Windows.Forms.Label();
             this.labelTotalFunds = new System.Windows.Forms.Label();
             this.labelAnnouncements = new System.Windows.Forms.Label();
-            this.labelProjectsCreated = new System.Windows.Forms.Label();
+            this.labelCampaignsCreated = new System.Windows.Forms.Label();
             this.buttonAddUser = new System.Windows.Forms.Button();
             this.buttonFilter = new System.Windows.Forms.Button();
+            this.labelCampaigns = new System.Windows.Forms.Label();
+            this.labelFundsRaised = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewUsers)).BeginInit();
             this.groupBox.SuspendLayout();
             this.panel4.SuspendLayout();
@@ -119,7 +121,7 @@
             this.groupBox.Controls.Add(this.panel1);
             this.groupBox.Controls.Add(this.labelTotalFunds);
             this.groupBox.Controls.Add(this.labelAnnouncements);
-            this.groupBox.Controls.Add(this.labelProjectsCreated);
+            this.groupBox.Controls.Add(this.labelCampaignsCreated);
             this.groupBox.Location = new System.Drawing.Point(52, 815);
             this.groupBox.Name = "groupBox";
             this.groupBox.Size = new System.Drawing.Size(1976, 447);
@@ -130,6 +132,7 @@
             // panel4
             // 
             this.panel4.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.panel4.Controls.Add(this.labelFundsRaised);
             this.panel4.Controls.Add(this.TotalFundsRaisedValue);
             this.panel4.Location = new System.Drawing.Point(1653, 165);
             this.panel4.Name = "panel4";
@@ -163,10 +166,12 @@
             this.listViewAnnouncements.Size = new System.Drawing.Size(1256, 262);
             this.listViewAnnouncements.TabIndex = 0;
             this.listViewAnnouncements.UseCompatibleStateImageBehavior = false;
+            this.listViewAnnouncements.View = System.Windows.Forms.View.List;
             // 
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.SystemColors.ButtonShadow;
+            this.panel1.Controls.Add(this.labelCampaigns);
             this.panel1.Controls.Add(this.ProjectsCreatedNumber);
             this.panel1.Location = new System.Drawing.Point(52, 165);
             this.panel1.Name = "panel1";
@@ -201,14 +206,14 @@
             this.labelAnnouncements.TabIndex = 1;
             this.labelAnnouncements.Text = "List of projects:";
             // 
-            // labelProjectsCreated
+            // labelCampaignsCreated
             // 
-            this.labelProjectsCreated.AutoSize = true;
-            this.labelProjectsCreated.Location = new System.Drawing.Point(62, 100);
-            this.labelProjectsCreated.Name = "labelProjectsCreated";
-            this.labelProjectsCreated.Size = new System.Drawing.Size(178, 25);
-            this.labelProjectsCreated.TabIndex = 0;
-            this.labelProjectsCreated.Text = "Projects Created:";
+            this.labelCampaignsCreated.AutoSize = true;
+            this.labelCampaignsCreated.Location = new System.Drawing.Point(62, 100);
+            this.labelCampaignsCreated.Name = "labelCampaignsCreated";
+            this.labelCampaignsCreated.Size = new System.Drawing.Size(208, 25);
+            this.labelCampaignsCreated.TabIndex = 0;
+            this.labelCampaignsCreated.Text = "Campaigns Created:";
             // 
             // buttonAddUser
             // 
@@ -230,6 +235,24 @@
             this.buttonFilter.Text = "Switch to Deleted Users";
             this.buttonFilter.UseVisualStyleBackColor = true;
             this.buttonFilter.Click += new System.EventHandler(this.buttonFilter_Click);
+            // 
+            // labelCampaigns
+            // 
+            this.labelCampaigns.AutoSize = true;
+            this.labelCampaigns.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelCampaigns.Location = new System.Drawing.Point(32, 75);
+            this.labelCampaigns.Name = "labelCampaigns";
+            this.labelCampaigns.Size = new System.Drawing.Size(0, 51);
+            this.labelCampaigns.TabIndex = 19;
+            // 
+            // labelFundsRaised
+            // 
+            this.labelFundsRaised.AutoSize = true;
+            this.labelFundsRaised.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelFundsRaised.Location = new System.Drawing.Point(81, 63);
+            this.labelFundsRaised.Name = "labelFundsRaised";
+            this.labelFundsRaised.Size = new System.Drawing.Size(0, 51);
+            this.labelFundsRaised.TabIndex = 20;
             // 
             // Manage_Users_Form
             // 
@@ -272,7 +295,7 @@
         private System.Windows.Forms.GroupBox groupBox;
         private System.Windows.Forms.Label labelTotalFunds;
         private System.Windows.Forms.Label labelAnnouncements;
-        private System.Windows.Forms.Label labelProjectsCreated;
+        private System.Windows.Forms.Label labelCampaignsCreated;
         private System.Windows.Forms.Panel panel4;
         private System.Windows.Forms.Panel panel3;
         private System.Windows.Forms.Panel panel1;
@@ -281,5 +304,7 @@
         private System.Windows.Forms.ListView listViewAnnouncements;
         private System.Windows.Forms.Button buttonAddUser;
         private System.Windows.Forms.Button buttonFilter;
+        private System.Windows.Forms.Label labelFundsRaised;
+        private System.Windows.Forms.Label labelCampaigns;
     }
 }

@@ -10,7 +10,7 @@
         ArtsㅤandㅤCulture = 6,
         EmergencyㅤRelief = 7,
         SportsㅤandㅤRecreation = 8,
-        Small‎ㅤBusiness = 9,
+        SmallㅤBusiness = 9,
         Technology = 10
     }
 }

@@ -18,7 +18,7 @@ namespace FundHope_Desktop_
             _userService = userService;
             _campaignService = campaignService;
             _adminPanelService = adminPanelService;
-            _campaignManagementService = campaignManagementService; 
+            _campaignManagementService = campaignManagementService;
         }
 
         private void buttonCancel_Click(object sender, EventArgs e)
@@ -37,7 +37,10 @@ namespace FundHope_Desktop_
                 {
                     MessageBox.Show("Login successful!", "Success", MessageBoxButtons.OK);
                     this.Hide();
-                    var adminDashboard = new AdminDashboardForm(_userService, _campaignService, _adminPanelService, _campaignManagementService ); 
+
+                    // Create AdminDashboardForm and set it to full screen
+                    var adminDashboard = new AdminDashboardForm(_userService, _campaignService, _adminPanelService, _campaignManagementService);
+                    adminDashboard.WindowState = FormWindowState.Maximized; //full screen
                     adminDashboard.Show();
                 }
                 else

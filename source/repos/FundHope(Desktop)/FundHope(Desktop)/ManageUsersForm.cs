@@ -69,7 +69,44 @@ namespace FundHope_Desktop_
 
         private void buttonEditUser_Click(object sender, EventArgs e)
         {
+            try
+            {
+                // Ensure a row is selected
+                if (dataGridViewUsers.SelectedRows.Count == 0)
+                {
+                    MessageBox.Show("Please select a user to edit.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
+                }
+
+                // Get user details from the selected row
+                int userId = Convert.ToInt32(dataGridViewUsers.SelectedRows[0].Cells["UserID"].Value);
+                string username = dataGridViewUsers.SelectedRows[0].Cells["Username"].Value.ToString();
+                string email = dataGridViewUsers.SelectedRows[0].Cells["Email"].Value.ToString();
+
+                // Create a RegularUser object for editing
+                RegularUser userToEdit = new RegularUser
+                {
+                    Id = userId,
+                    Username = username,
+                    Email = email
+                };
+
+                // Open the EditUserForm with the selected user details
+                using (var editUserForm = new EditUserForm(_userService, userToEdit))
+                {
+                    if (editUserForm.ShowDialog() == DialogResult.OK)
+                    {
+                        // Reload the user list after successful update
+                        LoadUserList();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error editing user: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
+
 
         private string ShowDeletionReasonInputBox(string username)
         {
@@ -89,13 +126,21 @@ namespace FundHope_Desktop_
             if (userCampaigns.Count == 0)
             {
                 listViewAnnouncements.Items.Add("No campaigns found for this user.");
+                labelCampaigns.Text = "0";
+                labelFundsRaised.Text = "0€";
             }
             else
             {
+                decimal totalFundsRaised = 0;
+
                 foreach (var campaign in userCampaigns)
                 {
                     listViewAnnouncements.Items.Add(campaign.Title);
+                    totalFundsRaised += campaign.AmountRaised;
                 }
+
+                labelCampaigns.Text = $"{userCampaigns.Count}";
+                labelFundsRaised.Text = $"{totalFundsRaised:F2}€";
             }
         }
 

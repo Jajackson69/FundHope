@@ -2,32 +2,66 @@
 @model CampaignsListModel
 
 <head>
-    <link rel="stylesheet" href="~/css/campaignslist.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/CampaignsList.css" />
 </head>
 
 <h1>All Campaigns</h1>
 
-<div id="campaignList">
+<div id="campaignList" class="row">
     @foreach (var campaign in Model.Campaigns)
     {
-        <a href="/CampaignDetails/@campaign.Id" class="campaign-link">
-            <div class="campaign-card">
-                <div class="campaign-image">
-                    <img src="@campaign.Picture" alt="Image of @campaign.Title" class="campaign-image" />
-                </div>
-                <div class="campaign-info">
-                    <h3>@campaign.Title</h3>
-                    <p>@campaign.Category</p>
-                    <p>@campaign.Description</p>
-                    
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm" style="width: 100%;">
+                <img src="@campaign.Picture" class="card-img-top" alt="Image of @campaign.Title">
+                <div class="card-body">
+                    <h5 class="card-title">@campaign.Title</h5>
+                    <p class="card-text">@campaign.Description</p>
+                    <p class="card-text"><small class="text-muted">@campaign.Category</small></p>
+                    <div class="d-flex justify-content-between">
+                        <a href="/CampaignDetails/@campaign.Id" class="btn btn-primary">Learn More</a>
+                    </div>
                 </div>
             </div>
-        </a>
+        </div>
     }
 </div>
 
-<!-- Scroll Loader -->
-<div id="loader" style="display: none;">Loading more campaigns...</div>
+<nav aria-label="Campaigns pagination">
+    <ul class="pagination justify-content-center">
+        @if (Model.PageNumber > 1)
+        {
+            <li class="page-item">
+                <a class="page-link" href="/CampaignsList?pageNumber=@(Model.PageNumber - 1)">Previous</a>
+            </li>
+        }
+        else
+        {
+            <li class="page-item disabled">
+                <span class="page-link">Previous</span>
+            </li>
+        }
 
-<!-- JS file -->
-<script src="~/js/campaigns.js"></script>
+        @for (int i = Model.PageNumber - 1; i <= Model.PageNumber + 1 && i <= Model.TotalPages; i++)
+        {
+            if (i >= 1)
+            {
+                <li class="page-item @(i == Model.PageNumber ? "active" : "")">
+                    <a class="page-link" href="/CampaignsList?pageNumber=@i">@i</a>
+                </li>
+            }
+        }
+
+        @if (Model.PageNumber < Model.TotalPages)
+        {
+            <li class="page-item">
+                <a class="page-link" href="/CampaignsList?pageNumber=@(Model.PageNumber + 1)">Next</a>
+            </li>
+        }
+        else
+        {
+            <li class="page-item disabled">
+                <span class="page-link">Next</span>
+            </li>
+        }
+    </ul>
+</nav>

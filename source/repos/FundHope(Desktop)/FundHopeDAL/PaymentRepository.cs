@@ -4,7 +4,7 @@ using System.Text;
 
 namespace FundHopeDAL
 {
-    internal class DonationRepository
+    class PaymentRepository
     {
     }
 }

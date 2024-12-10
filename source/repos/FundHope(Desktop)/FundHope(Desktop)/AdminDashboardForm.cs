@@ -48,13 +48,14 @@ namespace FundHope_Desktop_
         private void buttonManageProjects_Click(object sender, EventArgs e)
         {
             Manage_Projects_Form manage_Projects_Form = new Manage_Projects_Form(_campaignManagementService);
+            manage_Projects_Form.WindowState = FormWindowState.Maximized; 
             manage_Projects_Form.Show();
         }
 
         private void buttonManageUsers_Click(object sender, EventArgs e)
         {
-            
             Manage_Users_Form manage_Users_Form = new Manage_Users_Form(_userService, _campaignService);
+            manage_Users_Form.WindowState = FormWindowState.Maximized;  
             manage_Users_Form.Show();
         }
     }

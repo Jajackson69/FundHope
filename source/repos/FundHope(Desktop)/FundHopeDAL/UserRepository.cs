@@ -143,14 +143,13 @@ namespace FundHopeDAL
         }
         public bool UpdateRegularUser(RegularUser user)
         {
-            string query = @"UPDATE Users SET Username = @Username, Password = @Password, Email = @Email 
+            string query = @"UPDATE Users SET Username = @Username, Email = @Email 
                              WHERE UserID = @UserID AND RoleID = 2";
 
             using (var connection = new SqlConnection(_connectionString))
             {
                 var command = new SqlCommand(query, connection);
                 command.Parameters.AddWithValue("@Username", user.Username);
-                command.Parameters.AddWithValue("@Password", user.Password);
                 command.Parameters.AddWithValue("@Email", user.Email);
                 command.Parameters.AddWithValue("@UserID", user.Id);
 
