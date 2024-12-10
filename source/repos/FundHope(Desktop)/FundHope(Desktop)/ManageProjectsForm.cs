@@ -173,12 +173,20 @@ namespace FundHope_Desktop_
         {
             if (dataGridViewProject.SelectedRows.Count > 0)
             {
-                
                 DataGridViewRow selectedRow = dataGridViewProject.SelectedRows[0];
                 string valid = selectedRow.Cells["ApprovalStatus"].Value.ToString();
                 labelTitle.Text = selectedRow.Cells["Title"].Value.ToString();
-                FundingGoalValue.Text = selectedRow.Cells["AmountToRaise"].Value.ToString();
-                FundsRaisedValue.Text = selectedRow.Cells["AmountRaised"].Value.ToString();
+
+                if (decimal.TryParse(selectedRow.Cells["AmountToRaise"].Value.ToString(), out decimal amountToRaise))
+                {
+                    FundingGoalValue.Text = $"{amountToRaise:N2} €"; // Format with the euro symbol on the right
+                }
+
+                if (decimal.TryParse(selectedRow.Cells["AmountRaised"].Value.ToString(), out decimal amountRaised))
+                {
+                    FundsRaisedValue.Text = $"{amountRaised:N2} €"; // Format with the euro symbol on the right
+                }
+
                 textBoxCategory.Text = selectedRow.Cells["Category"].Value.ToString();
                 textBoxDescription.Text = selectedRow.Cells["Description"].Value.ToString();
                 textBoxName.Text = selectedRow.Cells["UserName"].Value.ToString();
@@ -205,11 +213,10 @@ namespace FundHope_Desktop_
                 }
 
                 labelPercentageValue.Text = $"{Convert.ToDecimal(selectedRow.Cells["ProgressPercentage"].Value):0.00}%";
-                if (valid == "Approved")
-                { checkBoxApproved.Checked = true; }
-                else { checkBoxApproved.Checked = false; }
+                checkBoxApproved.Checked = valid == "Approved";
             }
         }
+
         private void PopulateComboBoxes()
         {
             // Populate Category ComboBox

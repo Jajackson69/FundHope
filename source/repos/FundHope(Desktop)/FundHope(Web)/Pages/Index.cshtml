@@ -1,77 +1,77 @@
 ﻿@page
-@model IndexModel
+@model FundHope_Web_.Pages.IndexModel
 @{
     ViewData["Title"] = "FundHope - Home";
+
+    Layout = "_Layout";
 }
 
 <div class="container">
-    <!-- Top navigation bar -->
-    <div class="navbar">
-        <a href="/Campaigns" class="navbar-item">Campaigns</a>
-        <a href="/Whoweare" class="navbar-item">Who we are</a>
-        <a href="/CampaignsList" class="navbar-item">Projects</a>
-        <a href="/Popular" class="navbar-item">Popular</a>
-        <a href="/DonateNow" class="navbar-item">Donate Now</a>
-        <input type="text" class="search-bar" placeholder="Search">
-        <button class="search-btn">Search</button>
-    </div>
+    <h1 class="text-center my-4">Welcome to FundHope</h1>
 
-    <!-- Sidebar for categories and links -->
-    <div class="row">
-        <div class="col-md-3">
-            <div class="sidebar">
-                <h3>Categories</h3>
-                <ul>
-                    <li><a href="/Info">Info</a></li>
-                    <li><a href="/Profile">Profile</a></li>
-                    <li><a href="/FAQ">FAQ</a></li>
-                    <li><a href="/Links">Links</a></li>
-                    <li><a href="/Goals">Goals</a></li>
-                </ul>
-            </div>
-        </div>
-
-        <!--Main content section: Projects-->
+    <div class="row mb-5">
+        <!-- Featured Campaign Section -->
         <div class="col-md-6">
-            <div class="project-feature">
-                <h3>Featured Project</h3>
-                <div class="project-thumbnail">
-                    <img src="~/images/BlindKidDog.jpg" alt="FundHope Project" class="img-fluid" />
-                </div>
-                <div class="project-description">
-                    <p>FundHope strives to help communities, so come and join us to fund hope at FundHope</p>
-                </div>
-                <div class="share-section">
-                    <button class="btn btn-secondary">Share</button>
-                </div>
-                <div class="pagination">
-                    <a href="#" class="previous">&lt;</a>
-                    <a href="#" class="next">&gt;</a>
-                </div>
-                <div class="donate-button">
-                    <button class="btn btn-primary">Donate</button>
-                </div>
+            <h3 class="text-primary">Featured Campaign</h3>
+            <div class="project-thumbnail mb-3">
+                <img src="~/images/BlindKidDog.jpg" alt="FundHope Project" class="img-fluid rounded shadow" />
             </div>
+            <p>Join us in supporting this amazing cause! FundHope is here to help communities in need, and your contributions can make a real difference.</p>
+            <a href="/CampaignsList" class="btn btn-primary">See All Campaigns</a>
         </div>
 
-        <!-- Donation details sidebar -->
-        <div class="col-md-3">
-            <div class="donation-info">
-                <h3>Amount:</h3>
-                <div class="progress-bar">
-                    <div class="progress" style="width: 50%;"></div>
-                </div>
-                <p>50% funded</p>
-                <h4>Donors:</h4>
-                <div class="progress-bar">
-                    <div class="progress" style="width: 50%;"></div>
-                </div>
-                <p>24 donors</p>
-                <p>1400 reached of the target amount of 3000</p>
-                <h4>Target Amount:</h4>
-                <p>3000€</p>
-            </div>
+        <!-- How It Works Section -->
+        <div class="col-md-6">
+            <h3 class="text-success">How It Works</h3>
+            <p>At FundHope, we aim to bring people together to fund important causes and make a difference. Your contributions matter! Here's how you can get involved:</p>
+            <ul>
+                <li><strong>Browse Campaigns:</strong> Find causes that resonate with you.</li>
+                <li><strong>Donate:</strong> Make a difference with your contribution.</li>
+                <li><strong>Share:</strong> Spread the word and help us reach more people.</li>
+            </ul>
+            <a href="/DonateNow" class="btn btn-secondary">Donate Now</a>
         </div>
     </div>
-</div>
 
+    <!-- Join the Community Section -->
+    <div class="text-center my-5">
+        <h2 class="text-warning">Join the FundHope Community</h2>
+        <p>Help create a brighter future for communities in need. Your support is essential to make a meaningful impact.</p>
+        <a href="/Register" class="btn btn-lg btn-danger">Become a Part of FundHope</a>
+    </div>
+
+    <!-- Statistics Section -->
+    <section class="statistics my-5 py-5">
+        <div class="container">
+            <div class="row text-center justify-content-center">
+                <div class="col-md-2 col-6 mb-4">
+                    <h6 class="text-uppercase text-muted">Total Campaigns</h6>
+                    <p class="h3 mb-0"><strong>@Model.TotalCampaigns</strong></p>
+                </div>
+                <div class="col-md-2 col-6 mb-4">
+                    <h6 class="text-uppercase text-muted">Total Users</h6>
+                    <p class="h3 mb-0"><strong>@Model.TotalUsers</strong></p>
+                </div>
+                <div class="col-md-2 col-6 mb-4">
+                    <h6 class="text-uppercase text-muted">Active Campaigns</h6>
+                    <p class="h3 mb-0"><strong>@Model.TotalActiveCampaigns</strong></p>
+                </div>
+                <div class="col-md-2 col-6 mb-4">
+                    <h6 class="text-uppercase text-muted">Active Users</h6>
+                    <p class="h3 mb-0"><strong>@Model.TotalActiveUsers</strong></p>
+                </div>
+                <div class="col-md-2 col-6 mb-4">
+                    <h6 class="text-uppercase text-muted">Total Raised</h6>
+                    <p class="h3 mb-0"><strong>1500+</strong></p>
+                </div>
+                <div class="col-md-2 col-6 mb-4">
+                    <h6 class="text-uppercase text-muted">Total Donors</h6>
+                    <p class="h3 mb-0"><strong>500+</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+</div>

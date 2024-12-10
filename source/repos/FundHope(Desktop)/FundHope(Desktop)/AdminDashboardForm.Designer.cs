@@ -31,11 +31,16 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AdminDashboardForm));
             this.labelTitle = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.labelTotalContributions = new System.Windows.Forms.Label();
+            this.labelActiveUsers = new System.Windows.Forms.Label();
+            this.labelActiveProjects = new System.Windows.Forms.Label();
+            this.labelTotalUsers = new System.Windows.Forms.Label();
+            this.labelTotalProjects = new System.Windows.Forms.Label();
             this.TotalContributionsLabel = new System.Windows.Forms.Label();
             this.ActiveUsersLabel = new System.Windows.Forms.Label();
             this.TotalUsersLabel = new System.Windows.Forms.Label();
-            this.ActiveProjectsLabel = new System.Windows.Forms.Label();
-            this.TotalProjectsLabel = new System.Windows.Forms.Label();
+            this.ActiveCampaignsLabel = new System.Windows.Forms.Label();
+            this.TotalCampaignsLabel = new System.Windows.Forms.Label();
             this.buttonManageProjects = new System.Windows.Forms.Button();
             this.buttonManageUsers = new System.Windows.Forms.Button();
             this.buttonViewReports = new System.Windows.Forms.Button();
@@ -46,11 +51,6 @@
             this.NotifNumberLabel = new System.Windows.Forms.Label();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.labelTotalProjects = new System.Windows.Forms.Label();
-            this.labelTotalUsers = new System.Windows.Forms.Label();
-            this.labelActiveProjects = new System.Windows.Forms.Label();
-            this.labelActiveUsers = new System.Windows.Forms.Label();
-            this.labelTotalContributions = new System.Windows.Forms.Label();
             this.groupBox1.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -78,14 +78,64 @@
             this.groupBox1.Controls.Add(this.TotalContributionsLabel);
             this.groupBox1.Controls.Add(this.ActiveUsersLabel);
             this.groupBox1.Controls.Add(this.TotalUsersLabel);
-            this.groupBox1.Controls.Add(this.ActiveProjectsLabel);
-            this.groupBox1.Controls.Add(this.TotalProjectsLabel);
+            this.groupBox1.Controls.Add(this.ActiveCampaignsLabel);
+            this.groupBox1.Controls.Add(this.TotalCampaignsLabel);
             this.groupBox1.Location = new System.Drawing.Point(21, 79);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(1333, 652);
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Info";
+            // 
+            // labelTotalContributions
+            // 
+            this.labelTotalContributions.AutoSize = true;
+            this.labelTotalContributions.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelTotalContributions.Location = new System.Drawing.Point(560, 584);
+            this.labelTotalContributions.Name = "labelTotalContributions";
+            this.labelTotalContributions.Size = new System.Drawing.Size(56, 61);
+            this.labelTotalContributions.TabIndex = 9;
+            this.labelTotalContributions.Text = "0";
+            // 
+            // labelActiveUsers
+            // 
+            this.labelActiveUsers.AutoSize = true;
+            this.labelActiveUsers.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelActiveUsers.Location = new System.Drawing.Point(560, 460);
+            this.labelActiveUsers.Name = "labelActiveUsers";
+            this.labelActiveUsers.Size = new System.Drawing.Size(56, 61);
+            this.labelActiveUsers.TabIndex = 8;
+            this.labelActiveUsers.Text = "0";
+            // 
+            // labelActiveProjects
+            // 
+            this.labelActiveProjects.AutoSize = true;
+            this.labelActiveProjects.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelActiveProjects.Location = new System.Drawing.Point(560, 327);
+            this.labelActiveProjects.Name = "labelActiveProjects";
+            this.labelActiveProjects.Size = new System.Drawing.Size(56, 61);
+            this.labelActiveProjects.TabIndex = 7;
+            this.labelActiveProjects.Text = "0";
+            // 
+            // labelTotalUsers
+            // 
+            this.labelTotalUsers.AutoSize = true;
+            this.labelTotalUsers.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelTotalUsers.Location = new System.Drawing.Point(560, 196);
+            this.labelTotalUsers.Name = "labelTotalUsers";
+            this.labelTotalUsers.Size = new System.Drawing.Size(56, 61);
+            this.labelTotalUsers.TabIndex = 6;
+            this.labelTotalUsers.Text = "0";
+            // 
+            // labelTotalProjects
+            // 
+            this.labelTotalProjects.AutoSize = true;
+            this.labelTotalProjects.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelTotalProjects.Location = new System.Drawing.Point(560, 75);
+            this.labelTotalProjects.Name = "labelTotalProjects";
+            this.labelTotalProjects.Size = new System.Drawing.Size(56, 61);
+            this.labelTotalProjects.TabIndex = 5;
+            this.labelTotalProjects.Text = "0";
             // 
             // TotalContributionsLabel
             // 
@@ -117,25 +167,25 @@
             this.TotalUsersLabel.TabIndex = 2;
             this.TotalUsersLabel.Text = "Total Users\n";
             // 
-            // ActiveProjectsLabel
+            // ActiveCampaignsLabel
             // 
-            this.ActiveProjectsLabel.AutoSize = true;
-            this.ActiveProjectsLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.ActiveProjectsLabel.Location = new System.Drawing.Point(50, 327);
-            this.ActiveProjectsLabel.Name = "ActiveProjectsLabel";
-            this.ActiveProjectsLabel.Size = new System.Drawing.Size(380, 61);
-            this.ActiveProjectsLabel.TabIndex = 1;
-            this.ActiveProjectsLabel.Text = "Active Projects\n";
+            this.ActiveCampaignsLabel.AutoSize = true;
+            this.ActiveCampaignsLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.ActiveCampaignsLabel.Location = new System.Drawing.Point(50, 327);
+            this.ActiveCampaignsLabel.Name = "ActiveCampaignsLabel";
+            this.ActiveCampaignsLabel.Size = new System.Drawing.Size(454, 61);
+            this.ActiveCampaignsLabel.TabIndex = 1;
+            this.ActiveCampaignsLabel.Text = "Active Campaigns";
             // 
-            // TotalProjectsLabel
+            // TotalCampaignsLabel
             // 
-            this.TotalProjectsLabel.AutoSize = true;
-            this.TotalProjectsLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.TotalProjectsLabel.Location = new System.Drawing.Point(50, 72);
-            this.TotalProjectsLabel.Name = "TotalProjectsLabel";
-            this.TotalProjectsLabel.Size = new System.Drawing.Size(352, 61);
-            this.TotalProjectsLabel.TabIndex = 0;
-            this.TotalProjectsLabel.Text = "Total Projects\n";
+            this.TotalCampaignsLabel.AutoSize = true;
+            this.TotalCampaignsLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TotalCampaignsLabel.Location = new System.Drawing.Point(50, 72);
+            this.TotalCampaignsLabel.Name = "TotalCampaignsLabel";
+            this.TotalCampaignsLabel.Size = new System.Drawing.Size(426, 61);
+            this.TotalCampaignsLabel.TabIndex = 0;
+            this.TotalCampaignsLabel.Text = "Total Campaigns";
             // 
             // buttonManageProjects
             // 
@@ -239,56 +289,6 @@
             this.pictureBox1.TabIndex = 11;
             this.pictureBox1.TabStop = false;
             // 
-            // labelTotalProjects
-            // 
-            this.labelTotalProjects.AutoSize = true;
-            this.labelTotalProjects.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTotalProjects.Location = new System.Drawing.Point(560, 75);
-            this.labelTotalProjects.Name = "labelTotalProjects";
-            this.labelTotalProjects.Size = new System.Drawing.Size(56, 61);
-            this.labelTotalProjects.TabIndex = 5;
-            this.labelTotalProjects.Text = "0";
-            // 
-            // labelTotalUsers
-            // 
-            this.labelTotalUsers.AutoSize = true;
-            this.labelTotalUsers.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTotalUsers.Location = new System.Drawing.Point(560, 196);
-            this.labelTotalUsers.Name = "labelTotalUsers";
-            this.labelTotalUsers.Size = new System.Drawing.Size(56, 61);
-            this.labelTotalUsers.TabIndex = 6;
-            this.labelTotalUsers.Text = "0";
-            // 
-            // labelActiveProjects
-            // 
-            this.labelActiveProjects.AutoSize = true;
-            this.labelActiveProjects.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelActiveProjects.Location = new System.Drawing.Point(560, 327);
-            this.labelActiveProjects.Name = "labelActiveProjects";
-            this.labelActiveProjects.Size = new System.Drawing.Size(56, 61);
-            this.labelActiveProjects.TabIndex = 7;
-            this.labelActiveProjects.Text = "0";
-            // 
-            // labelActiveUsers
-            // 
-            this.labelActiveUsers.AutoSize = true;
-            this.labelActiveUsers.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelActiveUsers.Location = new System.Drawing.Point(560, 460);
-            this.labelActiveUsers.Name = "labelActiveUsers";
-            this.labelActiveUsers.Size = new System.Drawing.Size(56, 61);
-            this.labelActiveUsers.TabIndex = 8;
-            this.labelActiveUsers.Text = "0";
-            // 
-            // labelTotalContributions
-            // 
-            this.labelTotalContributions.AutoSize = true;
-            this.labelTotalContributions.Font = new System.Drawing.Font("Microsoft Sans Serif", 19.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelTotalContributions.Location = new System.Drawing.Point(560, 584);
-            this.labelTotalContributions.Name = "labelTotalContributions";
-            this.labelTotalContributions.Size = new System.Drawing.Size(56, 61);
-            this.labelTotalContributions.TabIndex = 9;
-            this.labelTotalContributions.Text = "0";
-            // 
             // AdminDashboardForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
@@ -321,8 +321,8 @@
 
         private System.Windows.Forms.Label labelTitle;
         private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.Label ActiveProjectsLabel;
-        private System.Windows.Forms.Label TotalProjectsLabel;
+        private System.Windows.Forms.Label ActiveCampaignsLabel;
+        private System.Windows.Forms.Label TotalCampaignsLabel;
         private System.Windows.Forms.Label TotalContributionsLabel;
         private System.Windows.Forms.Label ActiveUsersLabel;
         private System.Windows.Forms.Label TotalUsersLabel;

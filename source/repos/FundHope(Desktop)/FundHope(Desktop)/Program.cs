@@ -14,13 +14,11 @@ namespace FundHope_Desktop_
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-
-            string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_fhpj;User ID=dbi526275_fhpj;Password=69100GANG";
-            IUserRepository userDataAccess = new UserRepository(connectionString);
+            IUserRepository userDataAccess = new UserRepository();
             IUserService userService = new UserService(userDataAccess);
-            ICampaignRepository campaignDataAccess = new CampaignRepository(connectionString);
+            ICampaignRepository campaignDataAccess = new CampaignRepository();
             ICampaignService campaignService = new CampaignService(campaignDataAccess);
-            IAdminPanelRepository adminPanelRepository = new AdminPanelRepository(connectionString);
+            IAdminPanelRepository adminPanelRepository = new AdminPanelRepository();
             IAdminPanelService adminPanelService = new AdminPanelService(adminPanelRepository);
             ICampaignManagementRepository campaignManagementRepository = new CampaignManagementRepository();
             ICampaignManagementService campaignManagementService = new CampaignManagementService(campaignManagementRepository); 

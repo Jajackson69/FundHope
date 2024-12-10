@@ -8,5 +8,7 @@ namespace FundHopeDAL
     {
         int GetTotalCampaigns();
         int GetTotalUsers();
+        int GetTotalActiveUsers();
+        int GetTotalActiveCampaigns();
     }
 }

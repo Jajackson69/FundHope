@@ -11,8 +11,12 @@ namespace FundHopeDAL
 {
     public class CampaignManagementRepository : ICampaignManagementRepository
     {
-        private string _connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_fhpj;User ID=dbi526275_fhpj;Password=69100GANG";
+        private readonly string _connectionString;
 
+        public CampaignManagementRepository()
+        {
+            _connectionString = ConnectionStringProvider.GetConnectionString();
+        }
         public DataTable GetAllCampaigns()
         {
             string query = "SELECT c.Id, c.Title, c.AmountToRaise, c.Description, c.UserName, c.AmountRaised, c.ProgressPercentage, cat.CategoryName AS Category, c.Status, c.StartDate, c.DateLimit, c.ApprovalStatus, u.Email " +
@@ -100,8 +104,37 @@ namespace FundHopeDAL
         }
 
 
-
-
+        public List<CampaignContribution> GetContributions()
+        {
+            List<CampaignContribution> contributions = new List<CampaignContribution>();
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(_connectionString))
+                {
+                    connection.Open();
+                    string query = "SELECT Id AS CampaignId, AmountRaised, AmountToRaise FROM Campaigns";
+                    using (SqlCommand command = new SqlCommand(query, connection))
+                    {
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                            while (reader.Read())
+                            {
+                                contributions.Add(new CampaignContribution
+                                {
+                                    CampaignId = reader.GetInt32(0),
+                                    AmountRaised = reader.GetDecimal(1),
+                                    AmountToRaise = reader.GetDecimal(2)
+                                });
+                            }
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+            }
+            return contributions;
+        }
 
 
         public void ApproveCampaign(int campaignId)

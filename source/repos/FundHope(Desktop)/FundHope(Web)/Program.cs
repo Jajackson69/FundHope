@@ -6,17 +6,20 @@ using FundHopeDAL.Interface;
 var builder = WebApplication.CreateBuilder(args);
 
 // Get connection string from configuration
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
 
 // Register services for dependency injection
 
 // Register data access services
-builder.Services.AddScoped<IUserRepository>(_ => new UserRepository(connectionString));
-builder.Services.AddScoped<ICampaignRepository>(_ => new CampaignRepository(connectionString));
+builder.Services.AddScoped<IUserRepository>(_ => new UserRepository());
+builder.Services.AddScoped<ICampaignRepository>(_ => new CampaignRepository());
+builder.Services.AddScoped<IAdminPanelRepository>(_ => new AdminPanelRepository());
+
 
 // Register business logic services
 builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddScoped<ICampaignService, CampaignService>();
+builder.Services.AddScoped<IAdminPanelService, AdminPanelService>();
+
 
 // Register Razor Pages and session services
 builder.Services.AddRazorPages();

@@ -1,26 +1,39 @@
-using Microsoft.AspNetCore.Mvc.RazorPages;
 using FundHopeBLL.Interface;
 using FundHopeShared.Campaign;
-using System.Collections.Generic;
-using System.Linq;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.AspNetCore.Mvc;
+using System;
 
-namespace FundHope_Web_.Pages
+public class CampaignsListModel : PageModel
 {
-    public class CampaignsListModel : PageModel
+    private readonly ICampaignService _campaignService;
+
+    public List<BaseCampaign> Campaigns { get; set; }
+    public int TotalCampaigns { get; set; }
+    public int TotalPages { get; set; }
+    public int PageSize { get; set; } = 10;
+
+    public CampaignsListModel(ICampaignService campaignService)
     {
-        private readonly ICampaignService _campaignService;
+        _campaignService = campaignService;
+    }
 
-        public CampaignsListModel(ICampaignService campaignService)
+    public IActionResult OnGet()
+    {
+        TotalCampaigns = _campaignService.GetCampaignsCount();
+        TotalPages = (int)Math.Ceiling((double)TotalCampaigns / PageSize);
+        Campaigns = _campaignService.GetPagedCampaigns(1, PageSize);
+        return Page();
+    }
+
+    public JsonResult OnGetCampaigns(int pageNumber)
+    {
+        if (pageNumber > TotalPages)
         {
-            _campaignService = campaignService;
+            return new JsonResult(new { campaigns = new List<BaseCampaign>() });
         }
 
-        public List<BaseCampaign> Campaigns { get; set; } = new List<BaseCampaign>();
-
-        public void OnGet()
-        {
-            // Retrieve all campaigns from the service
-            Campaigns = _campaignService.GetAllCampaignsForDisplay(); 
-        }
+        var campaigns = _campaignService.GetPagedCampaigns(pageNumber, PageSize);
+        return new JsonResult(new { campaigns });
     }
 }

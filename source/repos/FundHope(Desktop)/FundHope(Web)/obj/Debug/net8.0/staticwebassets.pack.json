@@ -5,10 +5,6 @@
       "PackagePath": "staticwebassets\\FundHope(Web) Presentation.bundle.scp.css"
     },
     {
-      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignDetails.css",
-      "PackagePath": "staticwebassets\\css\\CampaignDetails.css"
-    },
-    {
       "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignOwnerDetails.css",
       "PackagePath": "staticwebassets\\css\\CampaignOwnerDetails.css"
     },
@@ -17,12 +13,16 @@
       "PackagePath": "staticwebassets\\css\\Campaigns.css"
     },
     {
-      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignsList.css",
-      "PackagePath": "staticwebassets\\css\\CampaignsList.css"
-    },
-    {
       "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\EditCampaign.css",
       "PackagePath": "staticwebassets\\css\\EditCampaign.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\campaigndetails.css",
+      "PackagePath": "staticwebassets\\css\\campaigndetails.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\campaignslist.css",
+      "PackagePath": "staticwebassets\\css\\campaignslist.css"
     },
     {
       "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\site.css",
@@ -43,6 +43,10 @@
     {
       "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\image_123650291 (1).JPG",
       "PackagePath": "staticwebassets\\images\\image_123650291 (1).JPG"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\js\\campaigns.js",
+      "PackagePath": "staticwebassets\\js\\campaigns.js"
     },
     {
       "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\js\\scripts.js",

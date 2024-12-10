@@ -34,10 +34,14 @@ namespace FundHope_Desktop_
 
         private void AdminDashboardForm_Load(object sender, EventArgs e)
         {
+            int totalActiveCampaigns = _adminPanelService.GetTotalActiveCampaigns();
             int totalCampaigns = _adminPanelService.GetTotalCampaigns();
+            int totalActiveUsers = _adminPanelService.GetTotalActiveUsers();
             int totalUsers = _adminPanelService.GetTotalUsers();
             labelTotalProjects.Text = totalCampaigns.ToString();
             labelTotalUsers.Text = totalUsers.ToString();
+            labelActiveUsers.Text = totalActiveUsers.ToString();
+            labelActiveProjects.Text = totalActiveCampaigns.ToString();
 
         }
 

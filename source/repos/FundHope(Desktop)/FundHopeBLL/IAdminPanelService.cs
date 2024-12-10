@@ -8,5 +8,7 @@ namespace FundHopeBLL
     {
         int GetTotalCampaigns();
         int GetTotalUsers();
+        int GetTotalActiveUsers();
+        int GetTotalActiveCampaigns();
     }
 }

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "4aPEaoTC8fmMu1cfiUuhS4xjv1DF38ID76odLR+JtG4=",
+  "Hash": "KKZthnWFnaEtP8SrBxpA6pyQhwr6xlGDXfz5AOO6obs=",
   "Source": "FundHope(Web) Presentation",
   "BasePath": "_content/FundHope(Web) Presentation",
   "Mode": "Default",
@@ -55,12 +55,12 @@
       "OriginalItemSpec": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FundHope(Web) Presentation.bundle.scp.css"
     },
     {
-      "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignDetails.css",
+      "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\campaigndetails.css",
       "SourceId": "FundHope(Web) Presentation",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\",
       "BasePath": "_content/FundHope(Web) Presentation",
-      "RelativePath": "css/CampaignDetails.css",
+      "RelativePath": "css/campaigndetails.css",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -71,7 +71,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\css\\CampaignDetails.css"
+      "OriginalItemSpec": "wwwroot\\css\\campaigndetails.css"
     },
     {
       "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignOwnerDetails.css",
@@ -112,12 +112,12 @@
       "OriginalItemSpec": "wwwroot\\css\\Campaigns.css"
     },
     {
-      "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignsList.css",
+      "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\campaignslist.css",
       "SourceId": "FundHope(Web) Presentation",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\",
       "BasePath": "_content/FundHope(Web) Presentation",
-      "RelativePath": "css/CampaignsList.css",
+      "RelativePath": "css/campaignslist.css",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -128,7 +128,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\css\\CampaignsList.css"
+      "OriginalItemSpec": "wwwroot\\css\\campaignslist.css"
     },
     {
       "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\EditCampaign.css",
@@ -243,6 +243,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\image_123650291 (1).JPG"
+    },
+    {
+      "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\js\\campaigns.js",
+      "SourceId": "FundHope(Web) Presentation",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\",
+      "BasePath": "_content/FundHope(Web) Presentation",
+      "RelativePath": "js/campaigns.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\campaigns.js"
     },
     {
       "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\js\\scripts.js",

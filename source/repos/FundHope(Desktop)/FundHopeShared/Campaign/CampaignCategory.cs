@@ -6,11 +6,11 @@
         Health = 2,
         Education = 3,
         Environment = 4,
-        CommunityDevelopment = 5,
-        ArtsAndCulture = 6,
-        EmergencyRelief = 7,
-        SportsAndRecreation = 8,
-        SmallBusiness = 9,
+        CommunityㅤDevelopment = 5,
+        ArtsㅤandㅤCulture = 6,
+        EmergencyㅤRelief = 7,
+        SportsㅤandㅤRecreation = 8,
+        Small‎ㅤBusiness = 9,
         Technology = 10
     }
 }

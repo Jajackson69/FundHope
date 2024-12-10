@@ -12,6 +12,9 @@ namespace FundHopeBLL.Interface
         void DeleteCampaign(int id);
         BaseCampaign GetCampaignById(int id);
         List<BaseCampaign> GetAllCampaignsForDisplay();
+        List<BaseCampaign> GetPagedCampaigns(int pageNumber, int pageSize);
+        int GetCampaignsCount();
+
 
     }
 }

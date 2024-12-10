@@ -18,7 +18,7 @@
             <option value="">Select a category</option>
             @foreach (var category in Enum.GetValues(typeof(FundHopeShared.Campaign.CampaignCategory)).Cast<FundHopeShared.Campaign.CampaignCategory>())
             {
-                <option value="@category">@category</option> <!-- Use enum values directly -->
+                <option value="@category">@category</option> 
             }
         </select>
 

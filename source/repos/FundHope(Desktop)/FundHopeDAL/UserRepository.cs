@@ -13,9 +13,9 @@ namespace FundHopeDAL
     {
         private readonly string _connectionString;
 
-        public UserRepository(string connectionString)
+        public UserRepository()
         {
-            _connectionString = connectionString;
+            _connectionString = ConnectionStringProvider.GetConnectionString();
         }
 
         public BaseUser GetUser(string username, string password)

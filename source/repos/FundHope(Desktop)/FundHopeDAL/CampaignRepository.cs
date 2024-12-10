@@ -12,9 +12,9 @@ namespace FundHopeDAL
     {
         private readonly string _connectionString;
 
-        public CampaignRepository(string connectionString)
+        public CampaignRepository()
         {
-            _connectionString = connectionString;
+            _connectionString = ConnectionStringProvider.GetConnectionString();
         }
 
         public void CreateCampaign(BaseCampaign campaign)
@@ -164,6 +164,7 @@ namespace FundHopeDAL
                                 Id = (int)reader["Id"],
                                 Title = (string)reader["Title"],
                                 Picture = (string)reader["Picture"],
+                                Category = (CampaignCategory)Enum.ToObject(typeof(CampaignCategory), (int)reader["CategoryId"]),
                                 Description = (string)reader["Description"],
                                 ImageDescription = (string)reader["ImageDescription"],
                                 AmountToRaise = (decimal)reader["AmountToRaise"],
@@ -204,7 +205,6 @@ namespace FundHopeDAL
                             AmountToRaise = (decimal)reader["AmountToRaise"],
                             AmountRaised = (decimal)reader["AmountRaised"],
                             ProgressPercentage = (decimal)reader["ProgressPercentage"],
-                            // Fix the Category mapping, assuming CategoryId is an int that corresponds to the enum value
                             Category = (CampaignCategory)Enum.ToObject(typeof(CampaignCategory), (int)reader["CategoryId"]),
                             Status = reader["Status"] as string,
                             StartDate = reader["StartDate"] as DateTime?,
@@ -220,10 +220,13 @@ namespace FundHopeDAL
             return campaigns;
         }
 
-        public DataTable GetPagedCampaigns(int pageNumber, int pageSize)
+        public List<BaseCampaign> GetPagedCampaigns(int pageNumber, int pageSize)
         {
+            var campaigns = new List<BaseCampaign>();
             var offset = (pageNumber - 1) * pageSize;
-            string query = "SELECT c.Id, c.Title, c.AmountToRaise, c.Description, c.UserName, c.AmountRaised, c.ProgressPercentage, cat.CategoryName AS Category, c.Status, c.StartDate, c.DateLimit, c.ApprovalStatus, u.Email " +
+
+            string query = "SELECT c.Id, c.Title, c.AmountToRaise, c.Description, c.UserName, c.AmountRaised, c.ProgressPercentage, " +
+                           "cat.CategoryId AS CategoryId, c.Status, c.StartDate, c.DateLimit, c.ApprovalStatus, u.Email, c.Picture " +
                            "FROM Campaigns c " +
                            "INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId " +
                            "INNER JOIN Users u ON c.UserName = u.UserName " +
@@ -236,12 +239,48 @@ namespace FundHopeDAL
                 cmd.Parameters.AddWithValue("@Offset", offset);
                 cmd.Parameters.AddWithValue("@PageSize", pageSize);
 
-                var adapter = new SqlDataAdapter(cmd);
-                var dataTable = new DataTable();
                 conn.Open();
-                adapter.Fill(dataTable);
-                return dataTable;
+                using (var reader = cmd.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        var campaign = new BaseCampaign
+                        {
+                            Id = (int)reader["Id"],
+                            Title = reader["Title"].ToString(),
+                            AmountToRaise = (decimal)reader["AmountToRaise"],
+                            Description = reader["Description"].ToString(),
+                            UserName = reader["UserName"].ToString(),
+                            AmountRaised = (decimal)reader["AmountRaised"],
+                            ProgressPercentage = (decimal)reader["ProgressPercentage"],
+                            Category = (CampaignCategory)(int)reader["CategoryId"], 
+                            Status = reader["Status"].ToString(),
+                            StartDate = (DateTime)reader["StartDate"],
+                            DateLimit = (DateTime)reader["DateLimit"],
+                            Picture = reader["Picture"].ToString() 
+                        };
+                        campaigns.Add(campaign);
+                    }
+                }
             }
+
+            return campaigns;
+        }
+
+        public int GetCampaignsCount()
+        {
+            int count = 0;
+
+            string query = "SELECT COUNT(*) FROM Campaigns";
+
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                var cmd = new SqlCommand(query, conn);
+                conn.Open();
+                count = (int)cmd.ExecuteScalar();
+            }
+
+            return count;
         }
 
     }

@@ -24,9 +24,26 @@
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-page="/Privacy">Privacy</a>
                         </li>
+                        <!-- New Links -->
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="/Campaigns">Create Campaign</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="/Whoweare">Who we are</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="/CampaignsList">Campaigns</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="/Popular">Popular</a>
+                        </li>
                     </ul>
+
+                    <!-- Login/Logout Links -->
                     <div class="navbar-nav ms-auto">
                         @if (Context.Session.GetString("Username") != null)
+
+
 
                         {
                             <li class="nav-item">
@@ -37,7 +54,11 @@
                             </li>
                         }
 
+
+
                         else
+
+
 
                         {
                             <li class="nav-item">

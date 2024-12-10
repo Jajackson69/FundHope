@@ -49,6 +49,13 @@ namespace FundHopeBLL
         public List<BaseCampaign> GetAllCampaignsForDisplay()
         { return _campaignDataAccess.GetAllCampaignsForDisplay();}
 
-
+        public List<BaseCampaign> GetPagedCampaigns(int pageNumber, int pageSize)
+        {
+            return _campaignDataAccess.GetPagedCampaigns(pageNumber, pageSize);
+        }
+        public int GetCampaignsCount()
+        {
+           return _campaignDataAccess.GetCampaignsCount();
+        }
     }
 }

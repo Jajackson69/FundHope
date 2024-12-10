@@ -1,112 +1,106 @@
-﻿/* CampaignDetails.css */
+﻿/* General Reset and Body Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7fc;
     color: #333;
-}
-
-.campaign-container {
-    max-width: 800px;
-    margin: 20px auto;
-    background-color: #fff;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.campaign-image img {
-    width: 100%;
-    border-radius: 8px;
-    object-fit: cover;
-}
-
-.campaign-info h1 {
-    font-size: 24px;
-    margin-bottom: 5px;
-}
-
-.category {
-    font-size: 14px;
-    color: #888;
-    margin-bottom: 15px;
-}
-
-.progress-section {
-    margin: 15px 0;
-}
-
-.amount-raised {
-    font-size: 16px;
-    font-weight: bold;
-    margin-bottom: 5px;
-}
-
-.progress-bar {
-    background-color: #e9ecef;
-    border-radius: 5px;
-    height: 10px;
-    width: 100%;
-    overflow: hidden;
-    position: relative;
-}
-
-.progress {
-    background-color: #28a745;
-    height: 100%;
-    width: 0; /* dynamic width based on progress percentage */
-    border-radius: 5px;
-}
-
-.action-buttons {
-    display: flex;
-    gap: 10px;
-    margin-top: 15px;
-}
-
-.donate-button {
-    background-color: #007bff;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-.share-button {
-    background-color: #6c757d;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-.donate-button:hover {
-    background-color: #0056b3;
-}
-
-.share-button:hover {
-    background-color: #5a6268;
-}
-
-.campaign-description h2 {
-    font-size: 20px;
-    margin-top: 15px;
-    margin-bottom: 10px;
-}
-
-.campaign-description p {
     line-height: 1.6;
 }
 
+.campaign-details {
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+    .campaign-details h1 {
+        font-size: 32px;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+.campaign-image {
+    width: 100%;
+    height: 0;
+    padding-top: 100%; /* Maintain 1:1 aspect ratio */
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+    .campaign-image img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain; /* Ensures the full image is visible */
+        border-radius: 8px;
+    }
+
 .campaign-details p {
-    font-size: 14px;
+    font-size: 18px;
     color: #555;
-    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.campaign-details strong {
+    color: #007bff;
+}
+
+.category, .image-description, .description, .amount-raised, .date-limit {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.category {
+    background-color: #e9ecef;
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.amount-raised {
+    font-weight: 600;
+    color: #28a745;
+}
+
+.date-limit {
+    font-style: italic;
+    color: #888;
+}
+
+@media (max-width: 768px) {
+    .campaign-details {
+        padding: 20px;
+    }
+
+        .campaign-details h1 {
+            font-size: 28px;
+        }
+
+    .category {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+
+    .campaign-details p {
+        font-size: 16px;
+    }
 }
