@@ -1,5 +1,7 @@
-﻿using FundHopeBLL;
-using FundHopeBLL.Interface;
+﻿using FundHopeBLL.AdminPanel;
+using FundHopeBLL.Campaign;
+using FundHopeBLL.CampaignManagement;
+using FundHopeBLL.User;
 using System;
 using System.Windows.Forms;
 
@@ -23,7 +25,7 @@ namespace FundHope_Desktop_
 
         private void buttonViewReports_Click(object sender, EventArgs e)
         {
-            Reports_and_Analytics_Form reports_And_Analytics_Form = new Reports_and_Analytics_Form();
+            Manage_Contributions_Form reports_And_Analytics_Form = new Manage_Contributions_Form();
             reports_And_Analytics_Form.Show();
         }
 

@@ -1,4 +1,5 @@
-using FundHopeBLL.Interface;
+using FundHopeBLL.User;
+using FundHopeShared;
 using FundHopeShared.Campaign;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
@@ -38,18 +39,19 @@ public class LoginModel : PageModel
             return Page();
         }
 
-        // Check if the user exists
+        // check if the user exists
         bool isAuthenticated = _userService.AuthenticateUser(Username, Password);
 
         if (isAuthenticated)
         {
             HttpContext.Session.SetString("Username", Username);
+            HttpContext.Session.SetInt32("UserId", LoggedInUser.UserID);
             HttpContext.Session.SetString(nameof(CampaignCategory.Animals), Username);
             HttpContext.Session.SetString(ClaimTypes.Name, Username);
             return RedirectToPage("/Index");
         }
 
-        // If authentication fails, show custom error message
+        // if authentication fails, show custom error message
         ModelState.AddModelError(string.Empty, "Invalid login attempt. Please check your username or password.");
         return Page();
     }

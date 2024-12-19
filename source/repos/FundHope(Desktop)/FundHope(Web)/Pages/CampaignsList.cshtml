@@ -3,9 +3,29 @@
 
 <head>
     <link rel="stylesheet" href="~/css/CampaignsList.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 </head>
 
-<h1>All Campaigns</h1>
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="alert alert-custom alert-dismissible fade show" role="alert">
+        <strong>Error!</strong>
+        @ViewData.ModelState.Values.SelectMany(v => v.Errors).FirstOrDefault()?.ErrorMessage ?? "An unknown error occurred. Please try again."
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<h1>Campaigns</h1>
+
+<!-- Campaign Filter Dropdown -->
+<form method="get" class="mb-4">
+    <label for="filter" class="form-label">Filter Campaigns:</label>
+    <select id="filter" name="filter" class="form-select" onchange="this.form.submit();">
+        <option value="All" selected="@(Model.Filter == "All")">All Campaigns</option>
+        <option value="Trending" selected="@(Model.Filter == "Trending")">Trending Campaigns</option>
+        <option value="TopLiked" selected="@(Model.Filter == "TopLiked")">Top Liked Campaigns</option>
+    </select>
+</form>
 
 <div id="campaignList" class="row">
     @foreach (var campaign in Model.Campaigns)
@@ -17,8 +37,23 @@
                     <h5 class="card-title">@campaign.Title</h5>
                     <p class="card-text">@campaign.Description</p>
                     <p class="card-text"><small class="text-muted">@campaign.Category</small></p>
-                    <div class="d-flex justify-content-between">
+
+                    <!-- Show the Total Likes -->
+                    <p class="card-text">
+                        <strong>@campaign.TotalLikes</strong> Likes
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center">
                         <a href="/CampaignDetails/@campaign.Id" class="btn btn-primary">Learn More</a>
+
+                        <!-- Like Button Form -->
+                        <form method="post" asp-page-handler="LikeCampaign" class="like-form">
+                            <input type="hidden" name="campaignId" value="@campaign.Id" />
+                            <input type="hidden" name="category" value="@campaign.Category" />
+                            <button type="submit" class="like-btn">
+                                <i class="fas fa-heart"></i> 
+                            </button>
+                        </form>
                     </div>
                 </div>
             </div>
@@ -26,42 +61,15 @@
     }
 </div>
 
-<nav aria-label="Campaigns pagination">
-    <ul class="pagination justify-content-center">
-        @if (Model.PageNumber > 1)
+<!-- Pagination -->
+@if (Model.TotalPages > 1)
+{
+    <div class="pagination">
+        @for (int i = 1; i <= Model.TotalPages; i++)
         {
-            <li class="page-item">
-                <a class="page-link" href="/CampaignsList?pageNumber=@(Model.PageNumber - 1)">Previous</a>
-            </li>
+            <a href="@Url.Page("/CampaignsList", new { pageNumber = i, filter = Model.Filter })" class="btn btn-pagination">
+                @i
+            </a>
         }
-        else
-        {
-            <li class="page-item disabled">
-                <span class="page-link">Previous</span>
-            </li>
-        }
-
-        @for (int i = Model.PageNumber - 1; i <= Model.PageNumber + 1 && i <= Model.TotalPages; i++)
-        {
-            if (i >= 1)
-            {
-                <li class="page-item @(i == Model.PageNumber ? "active" : "")">
-                    <a class="page-link" href="/CampaignsList?pageNumber=@i">@i</a>
-                </li>
-            }
-        }
-
-        @if (Model.PageNumber < Model.TotalPages)
-        {
-            <li class="page-item">
-                <a class="page-link" href="/CampaignsList?pageNumber=@(Model.PageNumber + 1)">Next</a>
-            </li>
-        }
-        else
-        {
-            <li class="page-item disabled">
-                <span class="page-link">Next</span>
-            </li>
-        }
-    </ul>
-</nav>
+    </div>
+}

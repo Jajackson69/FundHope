@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "4aPEaoTC8fmMu1cfiUuhS4xjv1DF38ID76odLR+JtG4=",
+  "Hash": "4a8M1ATKaYazP/fjjKM0NWpelIOZC2eDkn5tBKeylWY=",
   "Source": "FundHope(Web) Presentation",
   "BasePath": "_content/FundHope(Web) Presentation",
   "Mode": "Default",
@@ -129,6 +129,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\CampaignsList.css"
+    },
+    {
+      "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\DonationSuccess.css",
+      "SourceId": "FundHope(Web) Presentation",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\",
+      "BasePath": "_content/FundHope(Web) Presentation",
+      "RelativePath": "css/DonationSuccess.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\DonationSuccess.css"
     },
     {
       "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\EditCampaign.css",
@@ -1478,6 +1497,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\cuttlefish.jpeg"
+    },
+    {
+      "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\FIELD.jpg",
+      "SourceId": "FundHope(Web) Presentation",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\",
+      "BasePath": "_content/FundHope(Web) Presentation",
+      "RelativePath": "uploads/FIELD.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\FIELD.jpg"
     },
     {
       "Identity": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\image_123650291 (1).JPG",

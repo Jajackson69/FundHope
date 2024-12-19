@@ -1,0 +1,598 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Data.SqlClient;
+using FundHopeDAL.Interface;
+using FundHopeShared;
+using FundHopeShared.Campaign;
+
+namespace FundHopeDAL
+{
+    public class CampaignRepository : ICampaignRepository
+    {
+        private readonly string _connectionString;
+
+        public CampaignRepository()
+        {
+            _connectionString = ConnectionStringProvider.GetConnectionString();
+        }
+
+        public void CreateCampaign(BaseCampaign campaign)
+        {
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                string query = @"INSERT INTO Campaigns 
+                                (Title, Description, CategoryId, Picture, ImageDescription, AmountToRaise, 
+                                 UserName, AmountRaised, StartDate, DateLimit)
+                                 VALUES 
+                                (@Title, @Description, @CategoryId, @Picture, @ImageDescription, @AmountToRaise, 
+                                 @UserName, @AmountRaised, @StartDate, @DateLimit)";
+
+                using (var cmd = new SqlCommand(query, conn))
+                {
+                    cmd.Parameters.AddWithValue("@Title", campaign.Title);
+                    cmd.Parameters.AddWithValue("@Description", campaign.Description);
+                    cmd.Parameters.AddWithValue("@CategoryId", campaign.Category);
+                    cmd.Parameters.AddWithValue("@Picture", campaign.Picture);
+                    cmd.Parameters.AddWithValue("@ImageDescription", campaign.ImageDescription);
+                    cmd.Parameters.AddWithValue("@AmountToRaise", campaign.AmountToRaise);
+                    cmd.Parameters.AddWithValue("@UserName", campaign.UserName);
+                    cmd.Parameters.AddWithValue("@AmountRaised", campaign.AmountRaised);
+                    cmd.Parameters.AddWithValue("@StartDate", campaign.StartDate ?? DateTime.Now);
+                    cmd.Parameters.AddWithValue("@DateLimit", campaign.DateLimit ?? DateTime.Now.AddMonths(1));
+
+                    conn.Open();
+                    cmd.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public List<BaseCampaign> GetUserCampaigns(string username)
+        {
+            var campaigns = new List<BaseCampaign>();
+
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                string query = "SELECT * FROM Campaigns WHERE UserName = @UserName";
+
+                using (var cmd = new SqlCommand(query, conn))
+                {
+                    cmd.Parameters.AddWithValue("@UserName", username);
+
+                    conn.Open();
+                    using (var reader = cmd.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            BaseCampaign campaign = new BaseCampaign();
+                            campaign.Id = reader["Id"] as int? ?? 0;
+                            campaign.Title = reader["Title"] as string;
+                            campaign.Category = (CampaignCategory)(int)reader["CategoryId"];
+                            campaign.Picture = reader["Picture"] as string;
+                            campaign.Description = reader["Description"] as string;
+                            campaign.ImageDescription = reader["ImageDescription"] as string;
+                            campaign.AmountToRaise = reader["AmountToRaise"] as decimal? ?? 0m;
+                            campaign.AmountRaised = reader["AmountRaised"] as decimal? ?? 0m;
+                            campaign.DateLimit = reader["DateLimit"] as DateTime?;
+                            campaign.UserName = reader["UserName"] as string;
+
+                            campaigns.Add(campaign);
+                        }
+                    }
+                }
+            }
+
+            return campaigns;
+        }
+
+        public void UpdateCampaign(BaseCampaign campaign)
+        {
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                string query = @"UPDATE Campaigns 
+                                 SET Title = @Title, Picture = @Picture, 
+                                     Description = @Description, ImageDescription = @ImageDescription, 
+                                     AmountToRaise = @AmountToRaise, AmountRaised = @AmountRaised, 
+                                     DateLimit = @DateLimit
+                                 WHERE Id = @Id";
+
+                using (var cmd = new SqlCommand(query, conn))
+                {
+                    cmd.Parameters.AddWithValue("@Id", campaign.Id);
+                    cmd.Parameters.AddWithValue("@Title", campaign.Title);
+                    cmd.Parameters.AddWithValue("@Picture", campaign.Picture);
+                    cmd.Parameters.AddWithValue("@Description", campaign.Description);
+                    cmd.Parameters.AddWithValue("@ImageDescription", campaign.ImageDescription);
+                    cmd.Parameters.AddWithValue("@AmountToRaise", campaign.AmountToRaise);
+                    cmd.Parameters.AddWithValue("@AmountRaised", campaign.AmountRaised);
+                    cmd.Parameters.AddWithValue("@StartDate", campaign.StartDate ?? DateTime.Now);
+                    cmd.Parameters.AddWithValue("@DateLimit", campaign.DateLimit ?? DateTime.Now.AddMonths(1));
+
+                    conn.Open();
+                    cmd.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public void DeleteCampaign(int id)
+        {
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                string query = "DELETE FROM Campaigns WHERE Id = @Id";
+                using (var cmd = new SqlCommand(query, conn))
+                {
+                    cmd.Parameters.AddWithValue("@Id", id);
+                    conn.Open();
+                    cmd.ExecuteNonQuery();
+                }
+            }
+        }
+
+        public DataTable GetAllCampaigns()
+        {
+            string query = @"SELECT c.Id, c.Title, c.AmountToRaise, c.UserName, c.AmountRaised, c.ProgressPercentage, 
+                                    cat.CategoryName AS Category, c.Status, c.StartDate, c.DateLimit 
+                             FROM Campaigns c 
+                             INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId";
+
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                var cmd = new SqlCommand(query, conn);
+                var adapter = new SqlDataAdapter(cmd);
+                var dataTable = new DataTable();
+
+                conn.Open();
+                adapter.Fill(dataTable);
+                return dataTable;
+            }
+        }
+
+        public BaseCampaign GetCampaignById(int id)
+        {
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                string query = "SELECT * FROM Campaigns WHERE Id = @Id";
+                using (var cmd = new SqlCommand(query, conn))
+                {
+                    cmd.Parameters.AddWithValue("@Id", id);
+                    conn.Open();
+                    using (var reader = cmd.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            var campaign = new BaseCampaign
+                            {
+                                Id = (int)reader["Id"],
+                                Title = (string)reader["Title"],
+                                Picture = (string)reader["Picture"],
+                                Category = (CampaignCategory)Enum.ToObject(typeof(CampaignCategory), (int)reader["CategoryId"]),
+                                Description = (string)reader["Description"],
+                                ImageDescription = (string)reader["ImageDescription"],
+                                AmountToRaise = (decimal)reader["AmountToRaise"],
+                                AmountRaised = (decimal)reader["AmountRaised"],
+                                DateLimit = reader["DateLimit"] as DateTime?,
+                                UserName = (string)reader["UserName"],
+                            };
+                            return campaign;
+                        }
+                    }
+                }
+            }
+            return null;
+        }
+
+        public List<BaseCampaign> GetAllCampaignsForDisplay()
+        {
+            var campaigns = new List<BaseCampaign>();
+
+            string query = @"SELECT c.Id, c.Title, c.AmountToRaise, c.AmountRaised, c.ProgressPercentage, 
+                            cat.CategoryName AS Category, c.Status, c.StartDate, c.DateLimit, c.UserName, c.CategoryId
+                     FROM Campaigns c 
+                     INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId";
+
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                var cmd = new SqlCommand(query, conn);
+                conn.Open();
+
+                using (var reader = cmd.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        var campaign = new BaseCampaign
+                        {
+                            Id = (int)reader["Id"],
+                            Title = reader["Title"] as string,
+                            AmountToRaise = (decimal)reader["AmountToRaise"],
+                            AmountRaised = (decimal)reader["AmountRaised"],
+                            ProgressPercentage = (decimal)reader["ProgressPercentage"],
+                            Category = (CampaignCategory)Enum.ToObject(typeof(CampaignCategory), (int)reader["CategoryId"]),
+                            Status = reader["Status"] as string,
+                            StartDate = reader["StartDate"] as DateTime?,
+                            DateLimit = reader["DateLimit"] as DateTime?,
+                            UserName = reader["UserName"] as string
+                        };
+
+                        campaigns.Add(campaign);
+                    }
+                }
+            }
+
+            return campaigns;
+        }
+
+        public List<BaseCampaign> GetPagedCampaigns(int pageNumber, int pageSize)
+        {
+            var campaigns = new List<BaseCampaign>();
+            var offset = (pageNumber - 1) * pageSize;
+
+            string query = "SELECT c.Id, c.Title, c.AmountToRaise, c.Description, c.UserName, c.AmountRaised, c.ProgressPercentage, " +
+                           "cat.CategoryId AS CategoryId, c.Status, c.StartDate, c.DateLimit, c.ApprovalStatus, u.Email, c.Picture " +
+                           "FROM Campaigns c " +
+                           "INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId " +
+                           "INNER JOIN Users u ON c.UserName = u.UserName " +
+                           "ORDER BY c.StartDate " +
+                           "OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY";
+
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                var cmd = new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@Offset", offset);
+                cmd.Parameters.AddWithValue("@PageSize", pageSize);
+
+                conn.Open();
+                using (var reader = cmd.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        var campaign = new BaseCampaign
+                        {
+                            Id = (int)reader["Id"],
+                            Title = reader["Title"].ToString(),
+                            AmountToRaise = (decimal)reader["AmountToRaise"],
+                            Description = reader["Description"].ToString(),
+                            UserName = reader["UserName"].ToString(),
+                            AmountRaised = (decimal)reader["AmountRaised"],
+                            ProgressPercentage = (decimal)reader["ProgressPercentage"],
+                            Category = (CampaignCategory)(int)reader["CategoryId"],
+                            Status = reader["Status"].ToString(),
+                            StartDate = (DateTime)reader["StartDate"],
+                            DateLimit = (DateTime)reader["DateLimit"],
+                            Picture = reader["Picture"].ToString()
+                        };
+                        campaigns.Add(campaign);
+                    }
+                }
+            }
+
+            return campaigns;
+        }
+
+        public int GetCampaignsCount()
+        {
+            int count = 0;
+
+            string query = "SELECT COUNT(*) FROM Campaigns";
+
+            using (var conn = new SqlConnection(_connectionString))
+            {
+                var cmd = new SqlCommand(query, conn);
+                conn.Open();
+                count = (int)cmd.ExecuteScalar();
+            }
+
+            return count;
+        }
+
+
+        public void AddLike(int userId, int campaignId, int categoryId)
+        {
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                connection.Open();
+
+                // check if user exists
+                if (!EntityExists(connection, "Users", "UserID", userId))
+                {
+                    throw new Exception("User not found.");
+                }
+
+                // check if category exists
+                if (!EntityExists(connection, "Categories", "CategoryId", categoryId))
+                {
+                    throw new Exception("Category not found.");
+                }
+
+                // check if campaign exists
+                if (!EntityExists(connection, "Campaigns", "Id", campaignId))
+                {
+                    throw new Exception("Campaign not found.");
+                }
+
+                // insert like into Likes table
+                string insertQuery = @"
+                INSERT INTO Likes (UserID, CampaignID, CategoryID, LikedAt)
+                VALUES (@UserID, @CampaignID, @CategoryID, GETDATE());";
+
+                using (SqlCommand insertCommand = new SqlCommand(insertQuery, connection))
+                {
+                    insertCommand.Parameters.AddWithValue("@UserID", userId);
+                    insertCommand.Parameters.AddWithValue("@CampaignID", campaignId);
+                    insertCommand.Parameters.AddWithValue("@CategoryID", categoryId);
+
+                    insertCommand.ExecuteNonQuery();
+                }
+            }
+        }
+
+        // helper method to check if entity exists
+        private bool EntityExists(SqlConnection connection, string tableName, string columnName, int id)
+        {
+            string query = $"SELECT COUNT(1) FROM {tableName} WHERE {columnName} = @Id";
+            using (SqlCommand command = new SqlCommand(query, connection))
+            {
+                command.Parameters.AddWithValue("@Id", id);
+                return (int)command.ExecuteScalar() > 0;
+            }
+        }
+
+        public bool HasUserLiked(int userId, int campaignId, int categoryId)
+        {
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                connection.Open();
+
+                // check if like already exists
+                string query = @"
+        SELECT COUNT(1)
+        FROM Likes 
+        WHERE UserID = @UserID AND CampaignID = @CampaignID AND CategoryID = @CategoryID";
+
+                using (SqlCommand command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@UserID", userId);
+                    command.Parameters.AddWithValue("@CampaignID", campaignId);
+                    command.Parameters.AddWithValue("@CategoryID", categoryId);
+
+                    // return true if like exists
+                    return (int)command.ExecuteScalar() > 0;
+                }
+            }
+        }
+
+        // get user's score for specific category
+        public int GetUserCategoryScore(int userId, int category)
+        {
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(_connectionString))
+                {
+                    string query = @"
+            SELECT ISNULL(Score, 0)
+            FROM UserCategoryScores
+            WHERE UserId = @UserId AND Category = @Category;";
+
+                    SqlCommand command = new SqlCommand(query, connection);
+                    command.Parameters.AddWithValue("@UserId", userId);
+                    command.Parameters.AddWithValue("@Category", category);
+
+                    connection.Open();
+                    object result = command.ExecuteScalar();
+
+                    return result != null ? Convert.ToInt32(result) : 0;
+                }
+            }
+            catch (Exception ex)
+            {
+                // log exception
+                Console.WriteLine($"Error retrieving score: {ex.Message}");
+
+                return 0;
+            }
+        }
+
+        // update user's score for category not yet implemented
+        public void UpdateUserCategoryScore(int userId, int categoryId, int score)
+        {
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                connection.Open();
+
+                // check if record exists
+                string checkQuery = @"
+        SELECT COUNT(*) FROM UserCategoryScore 
+        WHERE UserID = @UserID AND CategoryID = @CategoryID";
+
+                SqlCommand checkCommand = new SqlCommand(checkQuery, connection);
+                checkCommand.Parameters.AddWithValue("@UserID", userId);
+                checkCommand.Parameters.AddWithValue("@CategoryID", categoryId);
+
+                int count = (int)checkCommand.ExecuteScalar();
+
+                if (count > 0)  // update if record exists
+                {
+                    string updateQuery = @"
+            UPDATE UserCategoryScore 
+            SET Score = @Score 
+            WHERE UserID = @UserID AND CategoryID = @CategoryID";
+
+                    SqlCommand updateCommand = new SqlCommand(updateQuery, connection);
+                    updateCommand.Parameters.AddWithValue("@UserID", userId);
+                    updateCommand.Parameters.AddWithValue("@CategoryID", categoryId);
+                    updateCommand.Parameters.AddWithValue("@Score", score);
+
+                    updateCommand.ExecuteNonQuery();
+                }
+                else  // insert if no record exists
+                {
+                    string insertQuery = @"
+            INSERT INTO UserCategoryScore (UserID, CategoryID, Score)
+            VALUES (@UserID, @CategoryID, @Score)";
+
+                    SqlCommand insertCommand = new SqlCommand(insertQuery, connection);
+                    insertCommand.Parameters.AddWithValue("@UserID", userId);
+                    insertCommand.Parameters.AddWithValue("@CategoryID", categoryId);
+                    insertCommand.Parameters.AddWithValue("@Score", score);
+
+                    insertCommand.ExecuteNonQuery();
+                }
+            }
+        }
+
+        // get campaigns by user preferences (not impl)
+        public List<BaseCampaign> GetCampaignsByUserPreferences(int userId)
+        {
+            List<BaseCampaign> campaigns = new List<BaseCampaign>();
+
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                string query = @"
+        SELECT C.Id, C.Title, C.Category, C.Picture, C.Description, C.AmountToRaise, C.AmountRaised
+        FROM Campaigns C
+        JOIN UserCategoryScores UCS ON C.Category = UCS.Category
+        WHERE UCS.UserId = @UserId
+        ORDER BY UCS.Score DESC, C.Title ASC;"; //should display from top to bottom based on score
+
+                SqlCommand command = new SqlCommand(query, connection);
+                command.Parameters.AddWithValue("@UserId", userId);
+
+                connection.Open();
+                SqlDataReader reader = command.ExecuteReader();
+                while (reader.Read())
+                {
+                    campaigns.Add(new BaseCampaign
+                    {
+                        Id = Convert.ToInt32(reader["Id"]),
+                        Title = reader["Title"].ToString(),
+                        Category = (CampaignCategory)Convert.ToInt32(reader["Category"]),
+                        Picture = reader["Picture"].ToString(),
+                        Description = reader["Description"].ToString(),
+                        AmountToRaise = Convert.ToDecimal(reader["AmountToRaise"]),
+                        AmountRaised = Convert.ToDecimal(reader["AmountRaised"]),
+                    });
+                }
+            }
+
+            return campaigns;
+        }
+        public List<BaseCampaign> GetTopLikedCampaigns()
+        {
+            List<BaseCampaign> campaigns = new List<BaseCampaign>();
+
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                string query = @"
+        SELECT C.Id, C.Title, C.CategoryId, C.Picture, C.Description, C.AmountToRaise, C.AmountRaised, COUNT(L.CampaignID) AS LikeCount
+        FROM Campaigns C
+        LEFT JOIN Likes L ON C.Id = L.CampaignID
+        GROUP BY C.Id, C.Title, C.CategoryId, C.Picture, C.Description, C.AmountToRaise, C.AmountRaised
+        ORDER BY LikeCount DESC;";
+
+                SqlCommand command = new SqlCommand(query, connection);
+                connection.Open();
+                SqlDataReader reader = command.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    campaigns.Add(new BaseCampaign
+                    {
+                        Id = Convert.ToInt32(reader["Id"]),
+                        Title = reader["Title"].ToString(),
+                        Category = (CampaignCategory)(int)reader["CategoryId"],
+                        Picture = reader["Picture"].ToString(),
+                        Description = reader["Description"].ToString(),
+                        AmountToRaise = Convert.ToDecimal(reader["AmountToRaise"]),
+                        AmountRaised = Convert.ToDecimal(reader["AmountRaised"]),
+                        TotalLikes = Convert.ToInt32(reader["LikeCount"])
+                    });
+                }
+            }
+
+            return campaigns;
+        }
+        public List<BaseCampaign> GetTrendingCampaigns(int hours)
+        {
+            List<BaseCampaign> campaigns = new List<BaseCampaign>();
+
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                string query = @"
+        SELECT C.Id, C.Title, C.Picture, C.CategoryId, COUNT(L.CampaignID) AS RecentLikes
+        FROM Campaigns C
+        JOIN Likes L ON C.Id = L.CampaignID
+        WHERE L.LikedAt >= DATEADD(HOUR, @HoursAgo, GETDATE())
+        GROUP BY C.Id, C.Title, C.Picture, C.CategoryId
+        ORDER BY RecentLikes DESC;";
+
+                SqlCommand command = new SqlCommand(query, connection);
+                command.Parameters.AddWithValue("@HoursAgo", -hours);
+                connection.Open();
+                SqlDataReader reader = command.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    campaigns.Add(new BaseCampaign
+                    {
+                        Id = Convert.ToInt32(reader["Id"]),
+                        Title = reader["Title"].ToString(),
+                        Picture = reader["Picture"].ToString(),
+                        RecentLikes = Convert.ToInt32(reader["RecentLikes"]),
+                        Description = $"{reader["RecentLikes"]} likes in the last {hours} hours.",
+                        Category = (CampaignCategory)(int)reader["CategoryId"],
+                    });
+                }
+            }
+
+            return campaigns;
+        }
+
+        public int GetTotalLikesForCampaign(int campaignId)
+        {
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                string query = "SELECT COUNT(*) FROM Likes WHERE CampaignID = @CampaignID";
+                SqlCommand command = new SqlCommand(query, connection);
+                command.Parameters.AddWithValue("@CampaignID", campaignId);
+
+                connection.Open();
+                return (int)command.ExecuteScalar();
+            }
+        }
+
+        public List<BaseCampaign> GetPersonalizedCampaigns(int userId)
+        {
+            List<BaseCampaign> campaigns = new List<BaseCampaign>();
+
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                string query = @"
+            SELECT C.Id, C.Title, C.Category, C.Picture, COUNT(L.CampaignID) AS TotalLikes
+            FROM Campaigns C
+            JOIN Likes L ON C.Category = L.CategoryID
+            WHERE L.UserID = @UserId
+            GROUP BY C.Id, C.Title, C.Category, C.Picture
+            ORDER BY TotalLikes DESC;";
+
+                SqlCommand command = new SqlCommand(query, connection);
+                command.Parameters.AddWithValue("@UserId", userId);
+
+                connection.Open();
+                SqlDataReader reader = command.ExecuteReader();
+
+                while (reader.Read())
+                {
+                    campaigns.Add(new BaseCampaign
+                    {
+                        Id = Convert.ToInt32(reader["Id"]),
+                        Title = reader["Title"].ToString(),
+                        Category = (CampaignCategory)Convert.ToInt32(reader["Category"]),
+                        Picture = reader["Picture"].ToString()
+                    });
+                }
+            }
+
+            return campaigns;
+        }
+
+    }
+}

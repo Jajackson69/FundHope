@@ -1,9 +1,14 @@
 ﻿using System;
 using System.Windows.Forms;
-using FundHopeBLL;
-using FundHopeBLL.Interface;
+using FundHopeBLL.AdminPanel;
+using FundHopeBLL.Campaign;
+using FundHopeBLL.CampaignManagement;
+using FundHopeBLL.User;
 using FundHopeDAL;
+using FundHopeDAL.AdminPanel;
+using FundHopeDAL.CampaignManagement;
 using FundHopeDAL.Interface;
+using FundHopeDAL.User;
 
 namespace FundHope_Desktop_
 {

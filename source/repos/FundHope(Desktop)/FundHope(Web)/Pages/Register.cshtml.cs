@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using FundHopeBLL.Interface;
 using System;
 using System.ComponentModel.DataAnnotations;
+using FundHopeBLL.User;
 
 public class RegisterModel : PageModel
 {

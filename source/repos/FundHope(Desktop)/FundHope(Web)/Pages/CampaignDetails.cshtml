@@ -1,19 +1,26 @@
 ﻿@page "{id:int}"
 @model CampaignDetailsModel
 
-<link rel="stylesheet" href="~/css/campaigndetails.css" />
+<link rel="stylesheet" href="~/css/CampaignDetails.css" />
 
 <div class="campaign-details">
     <h1>@Model.Campaign.Title</h1>
     <div class="campaign-image">
         <img src="@Model.Campaign.Picture" alt="Campaign Image" />
     </div>
-    <p><strong>Category:</strong> <span class="category">@Model.Campaign.Category</span></p>
+    <p><strong>Category:</strong> @Model.Campaign.Category</p>
     <p><strong>Image Description:</strong> @Model.Campaign.ImageDescription</p>
     <p><strong>Description:</strong> @Model.Campaign.Description</p>
-    <p><strong>Amount to Raise:</strong> @Model.Campaign.AmountToRaise €</p>
+    <p><strong>Amount to Raise:</strong> $@Model.Campaign.AmountToRaise</p>
     @if (Model.Campaign.DateLimit.HasValue)
     {
-        <p><strong>Date Limit:</strong> @Model.Campaign.DateLimit.Value.ToString("dd MMMM, yyyy")</p>
+        <p><strong>Date Limit:</strong> @Model.Campaign.DateLimit.Value.ToString("MMMM dd, yyyy")</p>
     }
+
+    <!-- Donate Button -->
+    <div class="donate-button">
+        <a asp-page="/CampaignPayment" asp-route-id="@Model.Campaign.Id" class="btn btn-primary">
+            Donate Now
+        </a>
+    </div>
 </div>

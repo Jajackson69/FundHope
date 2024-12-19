@@ -1,7 +1,14 @@
-using FundHopeBLL;
 using FundHopeDAL;
-using FundHopeBLL.Interface;
 using FundHopeDAL.Interface;
+//using FundHopeBLL.Strategy;
+//using FundHopeDAL.Repositories;
+using FundHopeBLL.Campaign;
+using FundHopeBLL.PaymentStrategy;
+using FundHopeBLL.User;
+using FundHopeBLL.AdminPanel;
+using FundHopeDAL.AdminPanel;
+using FundHopeDAL.User;
+using FundHopeDAL.PaymentStrategy;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -13,12 +20,15 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddScoped<IUserRepository>(_ => new UserRepository());
 builder.Services.AddScoped<ICampaignRepository>(_ => new CampaignRepository());
 builder.Services.AddScoped<IAdminPanelRepository>(_ => new AdminPanelRepository());
+builder.Services.AddScoped<IPaymentRepository>(_ => new PaymentRepository());
 
 
 // Register business logic services
+builder.Services.AddScoped<PaymentProcessor>();
 builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddScoped<ICampaignService, CampaignService>();
 builder.Services.AddScoped<IAdminPanelService, AdminPanelService>();
+builder.Services.AddScoped<PaymentProcessor>();
 
 
 // Register Razor Pages and session services

@@ -1,5 +1,4 @@
-using FundHopeBLL;
-using FundHopeBLL.Interface;
+using FundHopeBLL.AdminPanel;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace FundHope_Web_.Pages
@@ -13,7 +12,8 @@ namespace FundHope_Web_.Pages
         public int TotalUsers { get; set; }
         public int TotalActiveCampaigns { get; set; }
         public int TotalActiveUsers { get; set; }
-
+        public int TotalAmountRaised { get; set; }
+        public int TotalDonors { get; set; }
         public IndexModel(ILogger<IndexModel> logger, IAdminPanelService adminPanelService)
         {
             _logger = logger;
@@ -26,6 +26,8 @@ namespace FundHope_Web_.Pages
             TotalUsers = _adminPanelService.GetTotalUsers();
             TotalActiveCampaigns = _adminPanelService.GetTotalActiveCampaigns();
             TotalActiveUsers = _adminPanelService.GetTotalActiveUsers();
+            TotalAmountRaised = _adminPanelService.GetTotalAmountRaised();
+            TotalDonors = _adminPanelService.GetTotalDonors();
         }
     }
 }

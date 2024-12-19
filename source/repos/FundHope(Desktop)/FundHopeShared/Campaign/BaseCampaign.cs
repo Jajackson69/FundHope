@@ -18,6 +18,8 @@ namespace FundHopeShared.Campaign
         public DateTime? DateLimit { get; set; }
         public string UserName { get; set; }
         public string Status { get; set; }
+        public int RecentLikes { get; set; }
+        public int TotalLikes { get; set; }
 
     }
 }

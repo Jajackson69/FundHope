@@ -4,9 +4,9 @@ using System.Collections.Generic;
 using System.Data;
 using System.Windows.Forms;
 using FundHopeBLL;
-using FundHopeBLL.Interface;
 using FundHopeShared.BaseUser;
 using FundHopeShared.Campaign;
+using FundHopeBLL.CampaignManagement;
 
 namespace FundHope_Desktop_
 {

@@ -213,7 +213,7 @@
             this.buttonViewReports.Name = "buttonViewReports";
             this.buttonViewReports.Size = new System.Drawing.Size(311, 127);
             this.buttonViewReports.TabIndex = 7;
-            this.buttonViewReports.Text = "View Reports";
+            this.buttonViewReports.Text = "View Contributions";
             this.buttonViewReports.UseVisualStyleBackColor = true;
             this.buttonViewReports.Click += new System.EventHandler(this.buttonViewReports_Click);
             // 

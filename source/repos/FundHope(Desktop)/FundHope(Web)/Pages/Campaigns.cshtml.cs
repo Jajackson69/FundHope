@@ -1,4 +1,3 @@
-using FundHopeBLL.Interface;
 using FundHopeShared;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Http;
@@ -6,6 +5,7 @@ using System.IO;
 using System.Collections.Generic;
 using Microsoft.AspNetCore.Mvc;
 using FundHopeShared.Campaign;
+using FundHopeBLL.Campaign;
 
 namespace FundHope_Web_.Pages
 {

@@ -244,7 +244,6 @@ C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\Fund
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Desktop)\obj\Debug\FundHope_Desktop_.Manage_Projects_Form.resources
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Desktop)\obj\Debug\FundHope_Desktop_.Manage_Users_Form.resources
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Desktop)\obj\Debug\FundHope_Desktop_.Properties.Resources.resources
-C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Desktop)\obj\Debug\FundHope_Desktop_.Reports_and_Analytics_Form.resources
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Desktop)\obj\Debug\FundHope(Desktop).csproj.GenerateResource.cache
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Desktop)\obj\Debug\FundHope(Desktop).csproj.CoreCompileInputs.cache
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Desktop)\obj\Debug\FundHope.44AC4987.Up2Date

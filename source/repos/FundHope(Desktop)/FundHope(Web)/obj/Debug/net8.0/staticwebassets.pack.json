@@ -21,6 +21,10 @@
       "PackagePath": "staticwebassets\\css\\CampaignsList.css"
     },
     {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\DonationSuccess.css",
+      "PackagePath": "staticwebassets\\css\\DonationSuccess.css"
+    },
+    {
       "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\EditCampaign.css",
       "PackagePath": "staticwebassets\\css\\EditCampaign.css"
     },
@@ -283,6 +287,10 @@
     {
       "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\Cats.jpeg",
       "PackagePath": "staticwebassets\\uploads\\Cats.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\FIELD.jpg",
+      "PackagePath": "staticwebassets\\uploads\\FIELD.jpg"
     },
     {
       "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\IMG_5636.JPG",

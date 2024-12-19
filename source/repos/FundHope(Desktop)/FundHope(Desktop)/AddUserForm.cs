@@ -1,4 +1,4 @@
-﻿using FundHopeBLL.Interface;
+﻿using FundHopeBLL.User;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;

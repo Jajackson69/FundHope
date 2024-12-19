@@ -1,0 +1,30 @@
+﻿@page
+@model DonationSuccessModel
+
+@{
+    
+}
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card shadow-sm">
+                <div class="card-body text-center">
+                    <h3 class="card-title text-success">Donation Successful!</h3>
+                    <p class="card-text lead">
+                        Thank you for your donation of <strong>@Model.DonationAmount</strong> € to the campaign "<strong>@Model.CampaignName</strong>"!
+                    </p>
+                    <p class="card-text">
+                        <strong>Campaign Creator:</strong> <span class="text-primary">@Model.CreatorName</span>
+                    </p>
+                    <a href="/CampaignsList" class="btn btn-success">Back to Campaigns</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>

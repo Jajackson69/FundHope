@@ -160,3 +160,5 @@ C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\Fund
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.pdb
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\FundHope(Web) Presentation.genruntimeconfig.cache
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Web)\obj\Debug\net8.0\ref\FundHope(Web) Presentation.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Web)\bin\Debug\net8.0\Stripe.net.dll

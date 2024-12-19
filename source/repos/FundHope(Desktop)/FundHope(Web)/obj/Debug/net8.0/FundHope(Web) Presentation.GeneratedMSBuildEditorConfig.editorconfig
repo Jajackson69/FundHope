@@ -26,6 +26,10 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25Pd25lckRldGFpbHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/CampaignPayment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25QYXltZW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Campaigns.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25zLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
@@ -36,6 +40,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Donate.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9uYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/DonationSuccess.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9uYXRpb25TdWNjZXNzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/EditCampaign.cshtml]

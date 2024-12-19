@@ -1,4 +1,4 @@
-﻿using FundHopeBLL.Interface;
+﻿using FundHopeBLL.User;
 using FundHopeShared.BaseUser;
 using System;
 using System.Windows.Forms;

@@ -1,8 +1,8 @@
 using Azure.Core;
-using FundHopeBLL.Interface;
 using FundHopeShared.Campaign;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc;
+using FundHopeBLL.Campaign;
 
 public class EditCampaignModel : PageModel
 {

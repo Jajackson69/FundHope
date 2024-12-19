@@ -377,3 +377,4 @@ C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\Unit
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\UnitTest\obj\Debug\net8.0\UnitTest.pdb
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\UnitTest\obj\Debug\net8.0\UnitTest.genruntimeconfig.cache
 C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\UnitTest\obj\Debug\net8.0\ref\UnitTest.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\UnitTest\bin\Debug\net8.0\Stripe.net.dll
