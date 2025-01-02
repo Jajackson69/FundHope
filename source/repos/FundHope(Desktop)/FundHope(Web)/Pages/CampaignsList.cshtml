@@ -28,6 +28,13 @@
 </form>
 
 <div id="campaignList" class="row">
+    @if (!string.IsNullOrEmpty(TempData["Message"] as string))
+    {
+        <div class="alert alert-warning" role="alert">
+            @TempData["Message"]
+        </div>
+    }
+
     @foreach (var campaign in Model.Campaigns)
     {
         <div class="col-md-4 mb-4">
@@ -51,7 +58,7 @@
                             <input type="hidden" name="campaignId" value="@campaign.Id" />
                             <input type="hidden" name="category" value="@campaign.Category" />
                             <button type="submit" class="like-btn">
-                                <i class="fas fa-heart"></i> 
+                                <i class="fas fa-heart"></i>
                             </button>
                         </form>
                     </div>
@@ -60,6 +67,7 @@
         </div>
     }
 </div>
+
 
 <!-- Pagination -->
 @if (Model.TotalPages > 1)

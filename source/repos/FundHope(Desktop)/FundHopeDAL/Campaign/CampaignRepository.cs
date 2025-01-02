@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
+using System.Linq;
 using FundHopeDAL.Interface;
 using FundHopeShared;
 using FundHopeShared.Campaign;
@@ -557,6 +558,55 @@ namespace FundHopeDAL
                 connection.Open();
                 return (int)command.ExecuteScalar();
             }
+        }
+
+        public Dictionary<int, List<int>> GetLikesForAllUsers()
+        {
+            var likesDictionary = new Dictionary<int, List<int>>();
+
+            string query = "SELECT UserID, CampaignID FROM Likes ORDER BY UserID;";
+
+            using (SqlConnection connection = new SqlConnection(_connectionString))
+            {
+                connection.Open();
+
+                using (SqlCommand command = new SqlCommand(query, connection))
+                {
+                    using (SqlDataReader reader = command.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            int userId = reader.GetInt32(0);
+                            int campaignId = reader.GetInt32(1);
+
+                            // add CampaignID to the respective UserID list
+                            if (!likesDictionary.ContainsKey(userId))
+                            {
+                                likesDictionary[userId] = new List<int>();
+                            }
+                            likesDictionary[userId].Add(campaignId);
+                        }
+                    }
+                }
+            }
+
+            return likesDictionary;
+        }
+
+        public List<BaseCampaign> GetCampaignsByIds(List<int> campaignIds)
+        {
+            var campaigns = new List<BaseCampaign>();
+
+            foreach (var id in campaignIds)
+            {
+                var campaign = GetCampaignById(id);
+                if (campaign != null)
+                {
+                    campaigns.Add(campaign);
+                }
+            }
+
+            return campaigns;
         }
 
         public List<BaseCampaign> GetPersonalizedCampaigns(int userId)

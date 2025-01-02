@@ -36,6 +36,10 @@ public class CampaignsListModel : PageModel
         {
             // fetch trending campaigns based on hours
             Campaigns = _campaignService.GetTrendingCampaigns(Hours);
+            if (Campaigns.Count == 0)
+            {
+                TempData["Message"] = "No campaigns are trending right now! Just like any campaign as of right now and it will become trending!";
+            }
             TotalCampaigns = Campaigns.Count;
             TotalPages = 1; // trending campaigns are not paginated
         }
@@ -69,6 +73,7 @@ public class CampaignsListModel : PageModel
         return Page();
     }
 
+
     public IActionResult OnPostLikeCampaign(int campaignId, CampaignCategory category)
     {
         int? userId = HttpContext.Session.GetInt32("UserId");
@@ -99,7 +104,6 @@ public class CampaignsListModel : PageModel
         }
         catch (Exception ex)
         {
-            Console.WriteLine($"Error liking campaign: {ex}");
             ModelState.AddModelError(string.Empty, "An error occurred while liking the campaign.");
             ReloadCampaigns();
             return Page();

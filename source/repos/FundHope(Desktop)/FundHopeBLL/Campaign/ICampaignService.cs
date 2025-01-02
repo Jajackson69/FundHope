@@ -20,9 +20,7 @@ namespace FundHopeBLL.Campaign
         List<BaseCampaign> GetTrendingCampaigns(int hours);
         int GetTotalLikesForCampaign(int campaignId);
         List<BaseCampaign> GetTopLikedCampaigns();
-
-
-
+        Dictionary<int, List<int>> GetLikesForAllUsers();
 
     }
 }

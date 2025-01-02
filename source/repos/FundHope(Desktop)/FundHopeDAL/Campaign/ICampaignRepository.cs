@@ -15,13 +15,15 @@ namespace FundHopeDAL.Interface
         List<BaseCampaign> GetAllCampaignsForDisplay();
         List<BaseCampaign> GetPagedCampaigns(int pageNumber, int pageSize);
         int GetCampaignsCount();
-        void AddLike(int userId, int campaignId, int category); //works
+        void AddLike(int userId, int campaignId, int category);
         int GetUserCategoryScore(int userId, int category);
         void UpdateUserCategoryScore(int userId, int categoryId, int score);        
         List<BaseCampaign> GetCampaignsByUserPreferences(int userId);
-        bool HasUserLiked(int userId, int campaignId, int category); //works
+        bool HasUserLiked(int userId, int campaignId, int category); 
         List<BaseCampaign> GetTrendingCampaigns(int hours);
         int GetTotalLikesForCampaign(int campaignId);
         List<BaseCampaign> GetTopLikedCampaigns();
+        Dictionary<int, List<int>> GetLikesForAllUsers();
+        List<BaseCampaign> GetCampaignsByIds(List<int> campaignIds);
     }
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FundHope(Web) Presentation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+112c78f19c0ac3974823282e7324fafb2c69f275")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8e342a35ed53ee473029270b874f9bda95da116")]
 [assembly: System.Reflection.AssemblyProductAttribute("FundHope(Web) Presentation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FundHope(Web) Presentation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
