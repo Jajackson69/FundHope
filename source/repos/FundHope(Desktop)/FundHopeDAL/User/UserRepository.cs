@@ -17,28 +17,36 @@ namespace FundHopeDAL.User
             _connectionString = ConnectionStringProvider.GetConnectionString();
         }
 
-        public BaseUser GetUser(string username, string password)
+        public BaseUser GetUser(string username, string enteredPassword)
         {
             string query = @"SELECT UserID, Username, Password, Email, RoleID, CreatedAt 
                      FROM Users 
-                     WHERE Username COLLATE SQL_Latin1_General_CP1_CS_AS = @Username 
-                     AND Password COLLATE SQL_Latin1_General_CP1_CS_AS = @Password";
+                     WHERE Username COLLATE SQL_Latin1_General_CP1_CS_AS = @Username";
 
             using (var connection = new SqlConnection(_connectionString))
             {
                 var command = new SqlCommand(query, connection);
                 command.Parameters.AddWithValue("@Username", username);
-                command.Parameters.AddWithValue("@Password", password);
 
                 connection.Open();
+
                 using (var reader = command.ExecuteReader())
                 {
                     if (reader.Read())
                     {
+                        string storedHashedPassword = reader.GetString(reader.GetOrdinal("Password"));
+
+                        // verifies password against hashed stored
+                        if (!BCrypt.Net.BCrypt.Verify(enteredPassword, storedHashedPassword))
+                        {
+                            return null; // Password is incorrect
+                        }
+
+                        // if correct map the user
                         int userId = reader.GetInt32(reader.GetOrdinal("UserID"));
                         string userUsername = reader.GetString(reader.GetOrdinal("Username"));
 
-                        // store UserID and Username in LoggedInUser to use it later
+                        // store UserID and Username in loggedInUser to use later
                         LoggedInUser.UserID = userId;
                         LoggedInUser.Username = userUsername;
 
@@ -51,7 +59,7 @@ namespace FundHopeDAL.User
                                 {
                                     Id = userId,
                                     Username = userUsername,
-                                    Password = reader.GetString(reader.GetOrdinal("Password")),
+                                    Password = storedHashedPassword,
                                     Email = reader.GetString(reader.GetOrdinal("Email")),
                                     CreatedAt = reader.GetDateTime(reader.GetOrdinal("CreatedAt"))
                                 };
@@ -60,7 +68,7 @@ namespace FundHopeDAL.User
                                 {
                                     Id = userId,
                                     Username = userUsername,
-                                    Password = reader.GetString(reader.GetOrdinal("Password")),
+                                    Password = storedHashedPassword,
                                     Email = reader.GetString(reader.GetOrdinal("Email")),
                                     CreatedAt = reader.GetDateTime(reader.GetOrdinal("CreatedAt"))
                                 };
@@ -71,20 +79,24 @@ namespace FundHopeDAL.User
                 }
             }
 
-            return null;
+            return null; // User not found
         }
 
 
         public bool InsertUser(string username, string password, string email, UserRole role)
         {
             string query = @"INSERT INTO Users (Username, Password, Email, RoleID, CreatedAt) 
-                             VALUES (@Username, @Password, @Email, @RoleID, @CreatedAt)";
+                     VALUES (@Username, @Password, @Email, @RoleID, @CreatedAt)";
 
             using (var connection = new SqlConnection(_connectionString))
             {
                 var command = new SqlCommand(query, connection);
+
+                // Hash the password
+                string hashedPassword = BCrypt.Net.BCrypt.HashPassword(password);
+
                 command.Parameters.AddWithValue("@Username", username);
-                command.Parameters.AddWithValue("@Password", password);
+                command.Parameters.AddWithValue("@Password", hashedPassword); // hashed password
                 command.Parameters.AddWithValue("@Email", email);
                 command.Parameters.AddWithValue("@RoleID", GetRoleId(role));
                 command.Parameters.AddWithValue("@CreatedAt", DateTime.UtcNow);
@@ -95,6 +107,7 @@ namespace FundHopeDAL.User
                 return rowsAffected > 0;
             }
         }
+
 
         private int GetRoleId(UserRole role)
         {

@@ -3,64 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DD60F559-23F7-467E-AA70-495E59F0238F}|FundHope(Desktop)\\FundHope(Desktop).csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(desktop)\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD60F559-23F7-467E-AA70-495E59F0238F}|FundHope(Desktop)\\FundHope(Desktop).csproj|solutionrelative:fundhope(desktop)\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\wwwroot\\css\\campaignslist.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\wwwroot\\css\\campaignslist.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{DD60F559-23F7-467E-AA70-495E59F0238F}|FundHope(Desktop)\\FundHope(Desktop).csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(desktop)\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD60F559-23F7-467E-AA70-495E59F0238F}|FundHope(Desktop)\\FundHope(Desktop).csproj|solutionrelative:fundhope(desktop)\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\recommendations.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\recommendations.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopebll\\user\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|solutionrelative:fundhopebll\\user\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\campaignslist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\campaignslist.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopebll\\user\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|solutionrelative:fundhopebll\\user\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopedal\\user\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|solutionrelative:fundhopedal\\user\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopebll\\campaign\\campaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|solutionrelative:fundhopebll\\campaign\\campaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopebll\\campaign\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|solutionrelative:fundhopebll\\campaign\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopedal\\campaign\\icampaignrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|solutionrelative:fundhopedal\\campaign\\icampaignrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopedal\\user\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|solutionrelative:fundhopedal\\user\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopedal\\campaign\\campaignrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|solutionrelative:fundhopedal\\campaign\\campaignrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{41E342A9-D7A6-4194-8307-38C59FCDB1A8}|UnitTest\\UnitTest.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\unittest\\fakecampaigndal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{41E342A9-D7A6-4194-8307-38C59FCDB1A8}|UnitTest\\UnitTest.csproj|solutionrelative:unittest\\fakecampaigndal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\campaignpayment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\campaignpayment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\campaignownerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\campaignownerdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\campaigndetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\campaigndetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\campaigns.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\campaigns.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\campaignownerdetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -135,10 +107,6 @@
       "RelativeMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|solutionrelative:fundhopebll\\adminpanel\\iadminpanelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopedal\\user\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|solutionrelative:fundhopedal\\user\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopedal\\campaignmanagement\\campaignmanagementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3C5F5EE1-0E49-4269-890D-F0B02E38BC54}|FundHopeDAL\\FundHopeDAL.csproj|solutionrelative:fundhopedal\\campaignmanagement\\campaignmanagementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -171,10 +139,6 @@
       "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\campaigns.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhopebll\\user\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{424DC93C-2CC3-4AB2-B98C-9243440CFA29}|FundHopeBLL\\FundHopeBLL.csproj|solutionrelative:fundhopebll\\user\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|c:\\users\\ashid\\desktop\\fhope\\jackson_project\\source\\repos\\fundhope(desktop)\\fundhope(web)\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F4C8A79C-C63E-45B8-9537-55A23458AC50}|FundHope(Web)\\FundHope(Web) Presentation.csproj|solutionrelative:fundhope(web)\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -198,226 +162,62 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CampaignsList.css",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignsList.css",
-              "RelativeDocumentMoniker": "FundHope(Web)\\wwwroot\\css\\CampaignsList.css",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignsList.css*",
-              "RelativeToolTip": "FundHope(Web)\\wwwroot\\css\\CampaignsList.css*",
-              "ViewState": "AgIAANEAAAAAAAAAAAAAAN0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-01-02T15:54:46.433Z",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FundHope(Desktop)\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\LoginForm.cs*",
+              "RelativeToolTip": "FundHope(Desktop)\\LoginForm.cs*",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwDwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T19:46:58.523Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CampaignsList.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignsList.cshtml.cs",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\CampaignsList.cshtml.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignsList.cshtml.cs",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\CampaignsList.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FundHope(Desktop)\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\LoginForm.cs [Design]*",
+              "RelativeToolTip": "FundHope(Desktop)\\LoginForm.cs [Design]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-02T15:48:10.111Z",
+              "WhenOpened": "2025-01-06T19:46:38.659Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\User\\IUserService.cs",
+              "RelativeDocumentMoniker": "FundHopeBLL\\User\\IUserService.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\User\\IUserService.cs*",
+              "RelativeToolTip": "FundHopeBLL\\User\\IUserService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T19:45:45.529Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Login.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Login.cshtml.cs",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Login.cshtml.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Login.cshtml.cs",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\Login.cshtml.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAqwEEAAAAAAAAAAAAAAA==",
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\User\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "FundHopeDAL\\User\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\User\\IUserRepository.cs*",
+              "RelativeToolTip": "FundHopeDAL\\User\\IUserRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-17T00:17:15.36Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Login.cshtml",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Login.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Login.cshtml",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\Login.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-12-17T00:17:14.353Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Recommendations.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Recommendations.cshtml",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Recommendations.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Recommendations.cshtml*",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\Recommendations.cshtml*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-01-02T15:01:46.892Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Recommendations.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Recommendations.cshtml.cs",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Recommendations.cshtml.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Recommendations.cshtml.cs",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\Recommendations.cshtml.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAABLAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-02T15:02:30.877Z",
+              "WhenOpened": "2025-01-06T19:45:24.8Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "CampaignRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\Campaign\\CampaignRepository.cs",
-              "RelativeDocumentMoniker": "FundHopeDAL\\Campaign\\CampaignRepository.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\Campaign\\CampaignRepository.cs",
-              "RelativeToolTip": "FundHopeDAL\\Campaign\\CampaignRepository.cs",
-              "ViewState": "AgIAACUCAAAAAAAAAAAkwGICAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-17T10:29:07.327Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ICampaignService.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\Campaign\\ICampaignService.cs",
-              "RelativeDocumentMoniker": "FundHopeBLL\\Campaign\\ICampaignService.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\Campaign\\ICampaignService.cs",
-              "RelativeToolTip": "FundHopeBLL\\Campaign\\ICampaignService.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-02T14:49:18.333Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "FakeCampaignDAL.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\UnitTest\\FakeCampaignDAL.cs",
-              "RelativeDocumentMoniker": "UnitTest\\FakeCampaignDAL.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\UnitTest\\FakeCampaignDAL.cs",
-              "RelativeToolTip": "UnitTest\\FakeCampaignDAL.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-12T11:17:31.006Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CampaignPayment.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignPayment.cshtml",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\CampaignPayment.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignPayment.cshtml",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\CampaignPayment.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-12-17T11:13:10.871Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ICampaignRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\Campaign\\ICampaignRepository.cs",
-              "RelativeDocumentMoniker": "FundHopeDAL\\Campaign\\ICampaignRepository.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\Campaign\\ICampaignRepository.cs",
-              "RelativeToolTip": "FundHopeDAL\\Campaign\\ICampaignRepository.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAA1wBsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-17T02:04:14.323Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CampaignService.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\Campaign\\CampaignService.cs",
-              "RelativeDocumentMoniker": "FundHopeBLL\\Campaign\\CampaignService.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\Campaign\\CampaignService.cs",
-              "RelativeToolTip": "FundHopeBLL\\Campaign\\CampaignService.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAIwHsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-17T10:30:03.762Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "CampaignDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignDetails.cshtml",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\CampaignDetails.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignDetails.cshtml",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\CampaignDetails.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-12-17T01:20:57.899Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Campaigns.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Campaigns.cshtml",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Campaigns.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Campaigns.cshtml",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\Campaigns.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-12-17T00:53:24.744Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "CampaignOwnerDetails.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-12-31T14:03:09.004Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "CampaignOwnerDetails.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml.cs",
-              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml.cs",
-              "RelativeToolTip": "FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAgwBEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-31T14:13:12.534Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ManageProjectsForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\ManageProjectsForm.cs",
-              "RelativeDocumentMoniker": "FundHope(Desktop)\\ManageProjectsForm.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\ManageProjectsForm.cs [Design]",
-              "RelativeToolTip": "FundHope(Desktop)\\ManageProjectsForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-30T03:39:36.312Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Shared\\_Layout.cshtml",
@@ -429,7 +229,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 10,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Index.cshtml",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Index.cshtml",
@@ -441,7 +241,82 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 5,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\User\\UserRepository.cs",
+              "RelativeDocumentMoniker": "FundHopeDAL\\User\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\User\\UserRepository.cs*",
+              "RelativeToolTip": "FundHopeDAL\\User\\UserRepository.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwFUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T02:04:51.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CampaignOwnerDetails.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml.cs",
+              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml.cs",
+              "RelativeToolTip": "FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T14:13:12.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\User\\UserService.cs",
+              "RelativeDocumentMoniker": "FundHopeBLL\\User\\UserService.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\User\\UserService.cs*",
+              "RelativeToolTip": "FundHopeBLL\\User\\UserService.cs*",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAwE4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T11:19:01.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManageProjectsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\ManageProjectsForm.cs",
+              "RelativeDocumentMoniker": "FundHope(Desktop)\\ManageProjectsForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\ManageProjectsForm.cs [Design]",
+              "RelativeToolTip": "FundHope(Desktop)\\ManageProjectsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T03:39:36.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CampaignRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\Campaign\\CampaignRepository.cs",
+              "RelativeDocumentMoniker": "FundHopeDAL\\Campaign\\CampaignRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\Campaign\\CampaignRepository.cs",
+              "RelativeToolTip": "FundHopeDAL\\Campaign\\CampaignRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOAAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T14:04:32.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CampaignOwnerDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml",
+              "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml",
+              "RelativeToolTip": "FundHope(Web)\\Pages\\CampaignOwnerDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-31T14:03:09.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "CreditCardPaymentStrategy.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\PaymentStrategy\\CreditCardPaymentStrategy.cs",
               "RelativeDocumentMoniker": "FundHopeBLL\\PaymentStrategy\\CreditCardPaymentStrategy.cs",
@@ -453,7 +328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 12,
               "Title": "CampaignCategory.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\Campaign\\CampaignCategory.cs",
               "RelativeDocumentMoniker": "FundHopeShared\\Campaign\\CampaignCategory.cs",
@@ -465,7 +340,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 15,
               "Title": "PaymentProcessor.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\PaymentStrategy\\PaymentProcessor.cs",
               "RelativeDocumentMoniker": "FundHopeBLL\\PaymentStrategy\\PaymentProcessor.cs",
@@ -477,7 +352,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 13,
               "Title": "BaseCampaign.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\Campaign\\BaseCampaign.cs",
               "RelativeDocumentMoniker": "FundHopeShared\\Campaign\\BaseCampaign.cs",
@@ -489,7 +364,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 14,
               "Title": "PaymentStrategy.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\PaymentStrategy\\PaymentStrategy.cs",
               "RelativeDocumentMoniker": "FundHopeBLL\\PaymentStrategy\\PaymentStrategy.cs",
@@ -501,7 +376,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 16,
               "Title": "PaypalPaymentStrategy.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\PaymentStrategy\\PaypalPaymentStrategy.cs",
               "RelativeDocumentMoniker": "FundHopeBLL\\PaymentStrategy\\PaypalPaymentStrategy.cs",
@@ -513,7 +388,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 18,
               "Title": "IPaymentStrategy.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\PaymentStrategy\\IPaymentStrategy.cs",
               "RelativeDocumentMoniker": "FundHopeBLL\\PaymentStrategy\\IPaymentStrategy.cs",
@@ -525,7 +400,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 19,
               "Title": "Donate.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Donate.cshtml.cs",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Donate.cshtml.cs",
@@ -537,7 +412,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 20,
               "Title": "AdminDashboardForm.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\AdminDashboardForm.cs",
               "RelativeDocumentMoniker": "FundHope(Desktop)\\AdminDashboardForm.cs",
@@ -549,7 +424,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 21,
               "Title": "Donate.cshtml",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Donate.cshtml",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Donate.cshtml",
@@ -561,7 +436,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 22,
               "Title": "IPaymentRepository.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\PaymentStrategy\\IPaymentRepository.cs",
               "RelativeDocumentMoniker": "FundHopeDAL\\PaymentStrategy\\IPaymentRepository.cs",
@@ -573,7 +448,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 23,
               "Title": "PaymentRepository.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\PaymentStrategy\\PaymentRepository.cs",
               "RelativeDocumentMoniker": "FundHopeDAL\\PaymentStrategy\\PaymentRepository.cs",
@@ -585,19 +460,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\User\\UserRepository.cs",
-              "RelativeDocumentMoniker": "FundHopeDAL\\User\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\User\\UserRepository.cs",
-              "RelativeToolTip": "FundHopeDAL\\User\\UserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-17T02:04:51.885Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 25,
               "Title": "IAdminPanelService.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\AdminPanel\\IAdminPanelService.cs",
               "RelativeDocumentMoniker": "FundHopeBLL\\AdminPanel\\IAdminPanelService.cs",
@@ -609,7 +472,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 24,
               "Title": "IAdminPanelRepository.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\AdminPanel\\IAdminPanelRepository.cs",
               "RelativeDocumentMoniker": "FundHopeDAL\\AdminPanel\\IAdminPanelRepository.cs",
@@ -621,7 +484,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 26,
               "Title": "CampaignManagementRepository.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\CampaignManagement\\CampaignManagementRepository.cs",
               "RelativeDocumentMoniker": "FundHopeDAL\\CampaignManagement\\CampaignManagementRepository.cs",
@@ -633,7 +496,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 27,
               "Title": "Contribution.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\Campaign\\Contribution.cs",
               "RelativeDocumentMoniker": "FundHopeShared\\Campaign\\Contribution.cs",
@@ -645,7 +508,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 28,
               "Title": "BaseUser.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\BaseUser\\BaseUser.cs",
               "RelativeDocumentMoniker": "FundHopeShared\\BaseUser\\BaseUser.cs",
@@ -657,7 +520,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 29,
               "Title": "DonationSuccess.cshtml",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\DonationSuccess.cshtml",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\DonationSuccess.cshtml",
@@ -669,7 +532,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 30,
               "Title": "DonationSuccess.css",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\DonationSuccess.css",
               "RelativeDocumentMoniker": "FundHope(Web)\\wwwroot\\css\\DonationSuccess.css",
@@ -681,7 +544,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 31,
               "Title": "DonationSuccess.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\DonationSuccess.cshtml.cs",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\DonationSuccess.cshtml.cs",
@@ -693,7 +556,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 32,
               "Title": "CampaignDetails.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\CampaignDetails.cshtml.cs",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\CampaignDetails.cshtml.cs",
@@ -705,7 +568,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 33,
               "Title": "Campaigns.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Campaigns.cshtml.cs",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Campaigns.cshtml.cs",
@@ -717,19 +580,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\User\\UserService.cs",
-              "RelativeDocumentMoniker": "FundHopeBLL\\User\\UserService.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeBLL\\User\\UserService.cs",
-              "RelativeToolTip": "FundHopeBLL\\User\\UserService.cs",
-              "ViewState": "AgIAACsAAAAAAAAAACBjwE4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-12T11:19:01.159Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 34,
               "Title": "Error.cshtml",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\Pages\\Error.cshtml",
               "RelativeDocumentMoniker": "FundHope(Web)\\Pages\\Error.cshtml",
@@ -741,7 +592,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 35,
               "Title": "RegularUser.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeShared\\BaseUser\\RegularUser.cs",
               "RelativeDocumentMoniker": "FundHopeShared\\BaseUser\\RegularUser.cs",
@@ -753,7 +604,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 36,
               "Title": "ConnectionString.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHopeDAL\\ConnectionString.cs",
               "RelativeDocumentMoniker": "FundHopeDAL\\ConnectionString.cs",
@@ -765,7 +616,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 37,
               "Title": "AdminDashboardForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Desktop)\\AdminDashboardForm.cs",
               "RelativeDocumentMoniker": "FundHope(Desktop)\\AdminDashboardForm.cs",
