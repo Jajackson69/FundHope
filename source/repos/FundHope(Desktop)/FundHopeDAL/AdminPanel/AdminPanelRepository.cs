@@ -17,78 +17,99 @@ namespace FundHopeDAL.AdminPanel
         public int GetTotalCampaigns()
         {
             string query = @"
-        SELECT COUNT(*) FROM Campaigns
-        UNION ALL
-        SELECT COUNT(*) FROM DeletedCampaigns";
+            SELECT COUNT(*) FROM Campaigns
+            UNION ALL
+            SELECT COUNT(*) FROM DeletedCampaigns";
 
-            using (SqlConnection connection = new SqlConnection(_connectionString))
+            try
             {
-                connection.Open();
-
-                using (SqlCommand command = new SqlCommand(query, connection))
+                using (SqlConnection connection = new SqlConnection(_connectionString))
                 {
-                    using (SqlDataReader reader = command.ExecuteReader())
+                    connection.Open();
+
+                    using (SqlCommand command = new SqlCommand(query, connection))
                     {
-                        int totalCampaigns = 0;
-                        if (reader.Read())
+                        using (SqlDataReader reader = command.ExecuteReader())
                         {
-                            totalCampaigns += (int)reader[0]; // Count of active campaigns
+                            int totalCampaigns = 0;
+                            if (reader.Read())
+                            {
+                                totalCampaigns += (int)reader[0]; // count of active campaigns
+                            }
+                            if (reader.Read())
+                            {
+                                totalCampaigns += (int)reader[0]; // count of deleted campaigns
+                            }
+                            return totalCampaigns;
                         }
-                        if (reader.Read())
-                        {
-                            totalCampaigns += (int)reader[0]; // Count of deleted campaigns
-                        }
-                        return totalCampaigns;
                     }
                 }
             }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+                return 0; 
+            }
         }
-
 
         public int GetTotalUsers()
         {
             string query = @"
-        SELECT COUNT(*) FROM Users WHERE RoleId != 1
-        UNION ALL
-        SELECT COUNT(*) FROM DeletedUsers";
+            SELECT COUNT(*) FROM Users WHERE RoleId != 1
+            UNION ALL
+            SELECT COUNT(*) FROM DeletedUsers";
 
-            using (SqlConnection connection = new SqlConnection(_connectionString))
+            try
             {
-                connection.Open();
-
-                using (SqlCommand command = new SqlCommand(query, connection))
+                using (SqlConnection connection = new SqlConnection(_connectionString))
                 {
-                    using (SqlDataReader reader = command.ExecuteReader())
+                    connection.Open();
+
+                    using (SqlCommand command = new SqlCommand(query, connection))
                     {
-                        int totalUsers = 0;
-                        if (reader.Read())
+                        using (SqlDataReader reader = command.ExecuteReader())
                         {
-                            totalUsers += (int)reader[0]; // Count of active users
+                            int totalUsers = 0;
+                            if (reader.Read())
+                            {
+                                totalUsers += (int)reader[0]; // count of active users
+                            }
+                            if (reader.Read())
+                            {
+                                totalUsers += (int)reader[0]; // count of deleted users
+                            }
+                            return totalUsers;
                         }
-                        if (reader.Read())
-                        {
-                            totalUsers += (int)reader[0]; // Count of deleted users
-                        }
-                        return totalUsers;
                     }
                 }
             }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+                return 0;
+            }
         }
-
-
 
         public int GetTotalActiveCampaigns()
         {
             string query = "SELECT COUNT(*) FROM Campaigns WHERE Status = 'Active'";
 
-            using (SqlConnection connection = new SqlConnection(_connectionString))
+            try
             {
-                connection.Open();
-
-                using (SqlCommand command = new SqlCommand(query, connection))
+                using (SqlConnection connection = new SqlConnection(_connectionString))
                 {
-                    return (int)command.ExecuteScalar();
+                    connection.Open();
+
+                    using (SqlCommand command = new SqlCommand(query, connection))
+                    {
+                        return (int)command.ExecuteScalar();
+                    }
                 }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+                return 0;
             }
         }
 
@@ -96,14 +117,22 @@ namespace FundHopeDAL.AdminPanel
         {
             string query = "SELECT COUNT(*) FROM Users WHERE RoleId != 1";
 
-            using (SqlConnection connection = new SqlConnection(_connectionString))
+            try
             {
-                connection.Open();
-
-                using (SqlCommand command = new SqlCommand(query, connection))
+                using (SqlConnection connection = new SqlConnection(_connectionString))
                 {
-                    return (int)command.ExecuteScalar();
+                    connection.Open();
+
+                    using (SqlCommand command = new SqlCommand(query, connection))
+                    {
+                        return (int)command.ExecuteScalar();
+                    }
                 }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+                return 0; 
             }
         }
 
@@ -111,33 +140,48 @@ namespace FundHopeDAL.AdminPanel
         {
             string query = "SELECT SUM(AmountRaised) FROM Campaigns";
 
-            using (SqlConnection connection = new SqlConnection(_connectionString))
+            try
             {
-                connection.Open();
-
-                using (SqlCommand command = new SqlCommand(query, connection))
+                using (SqlConnection connection = new SqlConnection(_connectionString))
                 {
-                    object result = command.ExecuteScalar();
-                    return result == DBNull.Value ? 0 : Convert.ToInt32(result);
+                    connection.Open();
+
+                    using (SqlCommand command = new SqlCommand(query, connection))
+                    {
+                        object result = command.ExecuteScalar();
+                        return result == DBNull.Value ? 0 : Convert.ToInt32(result);
+                    }
                 }
             }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+                return 0; 
+            }
         }
+
         public int GetTotalDonors()
         {
             string query = "SELECT COUNT(DISTINCT UserId) FROM Contributions";
 
-            using (SqlConnection connection = new SqlConnection(_connectionString))
+            try
             {
-                connection.Open();
-
-                using (SqlCommand command = new SqlCommand(query, connection))
+                using (SqlConnection connection = new SqlConnection(_connectionString))
                 {
-                    object result = command.ExecuteScalar();
-                    return result == DBNull.Value ? 0 : Convert.ToInt32(result);
+                    connection.Open();
+
+                    using (SqlCommand command = new SqlCommand(query, connection))
+                    {
+                        object result = command.ExecuteScalar();
+                        return result == DBNull.Value ? 0 : Convert.ToInt32(result);
+                    }
                 }
             }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+                return 0; 
+            }
         }
-
-
     }
 }

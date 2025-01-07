@@ -25,7 +25,7 @@ namespace FundHope_Desktop_
 
         private void buttonViewReports_Click(object sender, EventArgs e)
         {
-            Manage_Contributions_Form reports_And_Analytics_Form = new Manage_Contributions_Form();
+            Manage_Contributions_Form reports_And_Analytics_Form = new Manage_Contributions_Form(_campaignManagementService);
             reports_And_Analytics_Form.Show();
         }
 

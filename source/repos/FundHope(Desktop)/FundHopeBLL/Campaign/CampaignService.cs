@@ -115,8 +115,8 @@ namespace FundHopeBLL.Campaign
 
             // Step 4: sort campaigns by score and retrieve campaign details
             var recommendedCampaignIds = campaignScores
-                .OrderByDescending(c => c.Value)
-                .Select(c => c.Key)
+                .OrderByDescending(c => c.Value) //sort scores
+                .Select(c => c.Key) //select ids
                 .Take(10) //max 10 recommendations
                 .ToList();
 

@@ -15,6 +15,15 @@ namespace FundHopeBLL.CampaignManagement
             _campaignManagementDataAccess = campaignManagementDataAccess;
         }
 
+        public DataTable GetPaymentsByCampaignAndDateRange(int campaignId, DateTime startDate, DateTime endDate)
+        {
+            if (startDate > endDate)
+            {
+                throw new ArgumentException("Start date cannot be later than the end date.");
+            }
+            return _campaignManagementDataAccess.GetPaymentsByCampaignAndDateRange(campaignId, startDate, endDate);
+        }
+
         public DataTable GetAllCampaigns()
         { return _campaignManagementDataAccess.GetAllCampaigns(); }
         public void ApproveCampaign(int campaignId)

@@ -102,40 +102,6 @@ namespace FundHopeDAL.CampaignManagement
             }
         }
 
-
-        public List<CampaignContribution> GetContributions()
-        {
-            List<CampaignContribution> contributions = new List<CampaignContribution>();
-            try
-            {
-                using (SqlConnection connection = new SqlConnection(_connectionString))
-                {
-                    connection.Open();
-                    string query = "SELECT Id AS CampaignId, AmountRaised, AmountToRaise FROM Campaigns";
-                    using (SqlCommand command = new SqlCommand(query, connection))
-                    {
-                        using (SqlDataReader reader = command.ExecuteReader())
-                        {
-                            while (reader.Read())
-                            {
-                                contributions.Add(new CampaignContribution
-                                {
-                                    CampaignId = reader.GetInt32(0),
-                                    AmountRaised = reader.GetDecimal(1),
-                                    AmountToRaise = reader.GetDecimal(2)
-                                });
-                            }
-                        }
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-            }
-            return contributions;
-        }
-
-
         public void ApproveCampaign(int campaignId)
         {
             using (var conn = new SqlConnection(_connectionString))
@@ -296,5 +262,41 @@ namespace FundHopeDAL.CampaignManagement
                 return dataTable;
             }
         }
+
+        public DataTable GetPaymentsByCampaignAndDateRange(int campaignId, DateTime startDate, DateTime endDate)
+        {
+            using (var connection = new SqlConnection(_connectionString))
+            {
+                string query = @"
+        SELECT 
+            con.ContributionId,
+            con.Amount,
+            con.ContributionDate,
+            c.Title,
+            c.AmountToRaise,
+            c.AmountRaised
+        FROM Contributions con
+        JOIN Campaigns c ON c.Id = con.CampaignId
+        WHERE c.Id = @CampaignId
+          AND con.ContributionDate BETWEEN @StartDate AND @EndDate";
+
+                using (var command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@CampaignId", campaignId);
+                    command.Parameters.AddWithValue("@StartDate", startDate);
+                    command.Parameters.AddWithValue("@EndDate", endDate);
+
+                    connection.Open();
+                    using (var adapter = new SqlDataAdapter(command))
+                    {
+                        DataTable result = new DataTable();
+                        adapter.Fill(result);
+                        return result;
+                    }
+                }
+            }
+        }
+
+
     }
 }

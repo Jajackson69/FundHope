@@ -6,7 +6,6 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace FundHope_Web_.Pages
 {
-
     public class RecommendationsModel : PageModel
     {
         private readonly ICampaignService _campaignService;
@@ -29,6 +28,9 @@ namespace FundHope_Web_.Pages
             if (userId == null)
             {
                 UserIsLoggedIn = false;
+
+                // redirect to login page if not logged in
+                return RedirectToPage("/Login");
             }
 
             UserIsLoggedIn = true;
@@ -36,10 +38,9 @@ namespace FundHope_Web_.Pages
             // get recommended campaigns 
             RecommendedCampaigns = _campaignService.GetRecommendedCampaigns(userId.Value);
 
-            // if no campaigns liked 
+            // if no campaigns liked, show a message
             if (RecommendedCampaigns.Count == 0)
             {
-                
                 ViewData["NoRecommendations"] = true;
             }
 
