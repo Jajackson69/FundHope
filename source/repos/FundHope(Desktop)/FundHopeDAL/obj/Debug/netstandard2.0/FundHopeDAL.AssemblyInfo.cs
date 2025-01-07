@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FundHopeDAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1c836a4029e79bf62bd17bec16a6ef4c4ff776a7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5e60cd38ca84fd652a1138226c312909aade692")]
 [assembly: System.Reflection.AssemblyProductAttribute("FundHopeDAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FundHopeDAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

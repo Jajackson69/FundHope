@@ -212,7 +212,11 @@ namespace FundHope_Desktop_
                     labelEndDateValue.Text = "Invalid Date";
                 }
 
-                labelPercentageValue.Text = $"{Convert.ToDecimal(selectedRow.Cells["ProgressPercentage"].Value):0.00}%";
+                decimal newPercentage = Convert.ToDecimal(selectedRow.Cells["ProgressPercentage"].Value);
+                if (labelPercentageValue.Text != $"{newPercentage:0.00}%")
+                {
+                    labelPercentageValue.Text = $"{newPercentage:0.00}%";
+                }
                 checkBoxApproved.Checked = valid == "Approved";
             }
         }

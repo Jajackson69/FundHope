@@ -36,7 +36,6 @@ namespace FundHopeDAL.PaymentStrategy
             }
             catch (Exception ex)
             {
-                // Log exception or rethrow
                 Console.WriteLine($"Error updating campaign: {ex.Message}");
                 throw;
             }

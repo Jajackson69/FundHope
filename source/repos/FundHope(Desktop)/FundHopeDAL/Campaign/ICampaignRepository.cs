@@ -8,7 +8,6 @@ namespace FundHopeDAL.Interface
     {
         void CreateCampaign(BaseCampaign campaign);
         List<BaseCampaign> GetUserCampaigns(string username);
-        DataTable GetAllCampaigns();
         void UpdateCampaign(BaseCampaign campaign);
         void DeleteCampaign(int id);
         BaseCampaign GetCampaignById(int id);
@@ -18,7 +17,6 @@ namespace FundHopeDAL.Interface
         void AddLike(int userId, int campaignId, int category);
         int GetUserCategoryScore(int userId, int category);
         void UpdateUserCategoryScore(int userId, int categoryId, int score);        
-        List<BaseCampaign> GetCampaignsByUserPreferences(int userId);
         bool HasUserLiked(int userId, int campaignId, int category); 
         List<BaseCampaign> GetTrendingCampaigns(int hours);
         int GetTotalLikesForCampaign(int campaignId);

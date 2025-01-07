@@ -313,17 +313,17 @@
             // labelPercentageValue
             // 
             this.labelPercentageValue.AutoSize = true;
-            this.labelPercentageValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 22.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelPercentageValue.Location = new System.Drawing.Point(273, 9);
+            this.labelPercentageValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelPercentageValue.Location = new System.Drawing.Point(272, 19);
             this.labelPercentageValue.Name = "labelPercentageValue";
-            this.labelPercentageValue.Size = new System.Drawing.Size(0, 67);
+            this.labelPercentageValue.Size = new System.Drawing.Size(0, 55);
             this.labelPercentageValue.TabIndex = 21;
             // 
             // labelPercentage
             // 
             this.labelPercentage.AutoSize = true;
             this.labelPercentage.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelPercentage.Location = new System.Drawing.Point(0, 22);
+            this.labelPercentage.Location = new System.Drawing.Point(9, 22);
             this.labelPercentage.Name = "labelPercentage";
             this.labelPercentage.Size = new System.Drawing.Size(248, 51);
             this.labelPercentage.TabIndex = 20;
@@ -344,9 +344,9 @@
             this.panel6.BackColor = System.Drawing.Color.Peru;
             this.panel6.Controls.Add(this.FundingGoalValue);
             this.panel6.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.panel6.Location = new System.Drawing.Point(240, 272);
+            this.panel6.Location = new System.Drawing.Point(7, 272);
             this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(253, 76);
+            this.panel6.Size = new System.Drawing.Size(453, 76);
             this.panel6.TabIndex = 15;
             // 
             // FundingGoalValue
@@ -364,9 +364,9 @@
             this.panel5.BackColor = System.Drawing.Color.Peru;
             this.panel5.Controls.Add(this.FundsRaisedValue);
             this.panel5.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.125F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.panel5.Location = new System.Drawing.Point(240, 85);
+            this.panel5.Location = new System.Drawing.Point(7, 85);
             this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(247, 76);
+            this.panel5.Size = new System.Drawing.Size(453, 76);
             this.panel5.TabIndex = 14;
             // 
             // FundsRaisedValue
