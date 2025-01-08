@@ -2,7 +2,6 @@ using FundHopeBLL.Campaign;
 using FundHopeShared.Campaign;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc;
-using System;
 
 public class CampaignsListModel : PageModel
 {
@@ -23,39 +22,50 @@ public class CampaignsListModel : PageModel
 
     public IActionResult OnGet(int pageNumber = 1, string filter = "All", int hours = 24)
     {
-        if (pageNumber < 1)
-        {
-            pageNumber = 1;
-        }
-
-        PageNumber = pageNumber;
+        PageNumber = pageNumber < 1 ? 1 : pageNumber;
         Filter = filter;
         Hours = hours;
 
+        // Ensure proper pagination and filter handling
         if (Filter == "Trending")
         {
-            // fetch trending campaigns based on hours
-            Campaigns = _campaignService.GetTrendingCampaigns(Hours);
-            if (Campaigns.Count == 0)
-            {
-                TempData["Message"] = "No campaigns are trending right now! Just like any campaign as of right now and it will become trending!";
-            }
-            TotalCampaigns = Campaigns.Count;
-            TotalPages = 1; // trending campaigns are not paginated
+            GetCampaignsForFilter(hours: hours);
         }
         else if (Filter == "TopLiked")
         {
-            // fetch top liked campaigns
-            Campaigns = _campaignService.GetTopLikedCampaigns();
-            TotalCampaigns = Campaigns.Count;
-            TotalPages = 1; // top liked campaigns are also not paginated
+            GetCampaignsForFilter();
         }
         else
         {
-            // for all campaigns
-            TotalCampaigns = _campaignService.GetCampaignsCount();
-            TotalPages = (int)Math.Ceiling((double)TotalCampaigns / PageSize);
-            Campaigns = _campaignService.GetPagedCampaigns(PageNumber, PageSize);
+            GetCampaignsForFilter();
+        }
+
+        return Page();
+    }
+
+    private void GetCampaignsForFilter(int hours = 24)
+    {
+        TotalCampaigns = _campaignService.GetCampaignsCount();
+        TotalPages = (int)Math.Ceiling((double)TotalCampaigns / PageSize);
+
+        switch (Filter)
+        {
+            case "Trending":
+                Campaigns = _campaignService.GetTrendingCampaigns(Hours, PageNumber, PageSize);
+                break;
+            case "TopLiked":
+                Campaigns = _campaignService.GetTopLikedCampaigns(PageNumber, PageSize);
+                break;
+            default:
+                Campaigns = _campaignService.GetPagedCampaigns(PageNumber, PageSize);
+                break;
+        }
+
+        if (Campaigns.Count == 0)
+        {
+            TempData["Message"] = Filter == "Trending"
+                ? "No campaigns are trending right now! Like a campaign to make it trending!"
+                : "No campaigns found for this filter!";
         }
 
         // populate TotalLikes for each campaign
@@ -63,25 +73,16 @@ public class CampaignsListModel : PageModel
         {
             campaign.TotalLikes = _campaignService.GetTotalLikesForCampaign(campaign.Id);
         }
-
-        // redirect if requested page is greater than total pages
-        if (PageNumber > TotalPages && TotalPages > 0)
-        {
-            return RedirectToPage("/CampaignsList", new { pageNumber = TotalPages, filter = Filter });
-        }
-
-        return Page();
     }
-
 
     public IActionResult OnPostLikeCampaign(int campaignId, CampaignCategory category)
     {
         int? userId = HttpContext.Session.GetInt32("UserId");
+
         if (!userId.HasValue)
         {
             ModelState.AddModelError(string.Empty, "You must be logged in to like a campaign.");
-            ReloadCampaigns();
-            return Page();
+            return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber });
         }
 
         try
@@ -92,49 +93,16 @@ public class CampaignsListModel : PageModel
             if (_campaignService.HasUserLiked(userIdValue, campaignId, (int)category))
             {
                 ModelState.AddModelError(string.Empty, "You have already liked this campaign.");
-                ReloadCampaigns();
-                return Page();
+                return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber });
             }
 
-            // like the campaign
             _campaignService.LikeCampaign(userIdValue, campaignId, (int)category);
-
-            // redirect to prevent form resubmission
             return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber });
         }
         catch (Exception ex)
         {
             ModelState.AddModelError(string.Empty, "An error occurred while liking the campaign.");
-            ReloadCampaigns();
-            return Page();
-        }
-    }
-
-    private void ReloadCampaigns()
-    {
-        if (Filter == "Trending")
-        {
-            Campaigns = _campaignService.GetTrendingCampaigns(Hours);
-            TotalCampaigns = Campaigns.Count;
-            TotalPages = 1;
-        }
-        else if (Filter == "TopLiked")
-        {
-            Campaigns = _campaignService.GetTopLikedCampaigns();
-            TotalCampaigns = Campaigns.Count;
-            TotalPages = 1; 
-        }
-        else
-        {
-            TotalCampaigns = _campaignService.GetCampaignsCount();
-            TotalPages = (int)Math.Ceiling((double)TotalCampaigns / PageSize);
-            Campaigns = _campaignService.GetPagedCampaigns(PageNumber, PageSize);
-        }
-
-        // populate TotalLikes for each campaign after reload
-        foreach (var campaign in Campaigns)
-        {
-            campaign.TotalLikes = _campaignService.GetTotalLikesForCampaign(campaign.Id);
+            return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber });
         }
     }
 }

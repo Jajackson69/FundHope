@@ -9,7 +9,7 @@ namespace FundHopeBLL.PaymentStrategy
     {
         private IPaymentStrategy _paymentStrategy;
         private readonly IPaymentRepository _paymentRepository;
-        private readonly ICampaignService _campaignService; 
+        private readonly ICampaignService _campaignService;
 
         public PaymentProcessor(IPaymentRepository paymentRepository, ICampaignService campaignService)
         {
@@ -22,7 +22,14 @@ namespace FundHopeBLL.PaymentStrategy
             _paymentStrategy = paymentStrategy;
         }
 
-        public bool ProcessDonation(decimal donationAmount, int campaignId, int userId)
+        // Process the payment and return the payment result message
+        public string ProcessPayment(decimal donationAmount)
+        {
+            // Delegate the payment processing and message generation to the strategy
+            return _paymentStrategy.ProcessPayment(donationAmount);
+        }
+
+        public string ProcessDonation(decimal donationAmount, int campaignId, int userId)
         {
             if (_paymentStrategy == null)
             {
@@ -31,10 +38,10 @@ namespace FundHopeBLL.PaymentStrategy
 
             try
             {
-                // process payment
-                _paymentStrategy.ProcessPayment(donationAmount);
+                // Capture the payment processing result as a string
+                string paymentResult = ProcessPayment(donationAmount);
 
-                // record the donation to send database after
+                // Record the donation to send to the database
                 var contribution = new Contribution
                 {
                     CampaignId = campaignId,
@@ -45,18 +52,15 @@ namespace FundHopeBLL.PaymentStrategy
 
                 _paymentRepository.AddContribution(contribution);
 
-                // update campaign amount via the CampaignService
+                // Update the campaign amount raised via the repository
                 _paymentRepository.UpdateCampaignAmountRaised(campaignId, donationAmount);
 
-                Console.WriteLine("Donation processed successfully.");
-                return true;
+                return paymentResult; // Return the payment success message
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"Error processing payment: {ex.Message}");
-                return false;
+                return $"Error processing payment: {ex.Message}"; // Return error message
             }
         }
     }
-
 }

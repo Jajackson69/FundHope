@@ -21,16 +21,19 @@
                 }
             </select>
 
-
             <!-- Credit Card Input (only shown if CreditCard is selected) -->
             <div id="credit-card-fields" style="display: none;">
                 <label for="CardNumber">Card Number:</label>
-                <input type="text" id="CardNumber" name="CardNumber" maxlength="16" placeholder="Enter your card number" pattern="\d{16,}" title="Card number must be at least 16 digits" required />
+                <input type="text" asp-for="CardNumber" maxlength="16" placeholder="Enter your card number" pattern="\d{16,}" title="Card number must be at least 16 digits" required />
 
                 <label for="ExpirationDate">Expiration Date (MM/YY):</label>
-                <input type="text" id="ExpirationDate" name="ExpirationDate" placeholder="MM/YY"
-                       pattern="^(0[1-9]|1[0-2])\/\d{2}$" title="Expiration date must be in MM/YY format"
-                       required />
+                <input type="text" asp-for="ExpirationDate" placeholder="MM/YY" pattern="^(0[1-9]|1[0-2])\/\d{2}$" title="Expiration date must be in MM/YY format" required />
+            </div>
+
+            <!-- PayPal Email Input (only shown if PayPal is selected) -->
+            <div id="paypal-email-fields" style="display: none;">
+                <label for="PayPalEmail">PayPal Email:</label>
+                <input type="email" asp-for="PayPalEmail" placeholder="Enter your PayPal email" required />
             </div>
 
             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
@@ -59,13 +62,23 @@
 
 @section Scripts {
     <script>
-        // shows/hide Credit Card Fields based on Payment Method
+        // Show/hide fields based on Payment Method
         document.getElementById("PaymentMethod").addEventListener("change", function () {
             var creditCardFields = document.getElementById("credit-card-fields");
+            var paypalFields = document.getElementById("paypal-email-fields");
+
+            // Hide both fields initially
+            creditCardFields.style.display = "none";
+            paypalFields.style.display = "none";
+            document.querySelectorAll("#credit-card-fields input").forEach(el => el.required = false);
+            document.querySelectorAll("#paypal-email-fields input").forEach(el => el.required = false);
+
             if (this.value === "CreditCard") {
                 creditCardFields.style.display = "block";
-            } else {
-                creditCardFields.style.display = "none";
+                document.querySelectorAll("#credit-card-fields input").forEach(el => el.required = true);
+            } else if (this.value === "PayPal") {
+                paypalFields.style.display = "block";
+                document.querySelectorAll("#paypal-email-fields input").forEach(el => el.required = true);
             }
         });
     </script>

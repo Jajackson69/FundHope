@@ -37,9 +37,8 @@ public class CreditCardPaymentStrategy : IPaymentStrategy
         _expirationDate = expirationDate;
     }
 
-    public void ProcessPayment(decimal amount)
+    public string ProcessPayment(decimal amount)
     {
-        
-        Console.WriteLine($"Processing payment of {amount:C} using Credit Card ending in {_cardNumber.Substring(_cardNumber.Length - 4)}");
+        return $"Payment of {amount:C} successfully processed using Credit Card ending in {_cardNumber.Substring(_cardNumber.Length - 4)}.";
     }
 }

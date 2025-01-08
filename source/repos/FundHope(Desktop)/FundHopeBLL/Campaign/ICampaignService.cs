@@ -17,9 +17,9 @@ namespace FundHopeBLL.Campaign
         void LikeCampaign(int userId, int campaignId, int category);
         bool HasUserLiked(int userId, int campaignId, int category);
         List<BaseCampaign> GetRecommendedCampaigns(int userId);
-        List<BaseCampaign> GetTrendingCampaigns(int hours);
+        List<BaseCampaign> GetTrendingCampaigns(int hours, int pageNumber, int pageSize);
         int GetTotalLikesForCampaign(int campaignId);
-        List<BaseCampaign> GetTopLikedCampaigns();
+        List<BaseCampaign> GetTopLikedCampaigns(int pageNumber, int pageSize);
         Dictionary<int, List<int>> GetLikesForAllUsers();
 
     }

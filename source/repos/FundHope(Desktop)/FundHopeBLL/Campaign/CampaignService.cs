@@ -123,9 +123,9 @@ namespace FundHopeBLL.Campaign
             return _campaignDataAccess.GetCampaignsByIds(recommendedCampaignIds);
         }
 
-        public List<BaseCampaign> GetTrendingCampaigns(int hours)
+        public List<BaseCampaign> GetTrendingCampaigns(int hours, int pageNumber, int pageSize)
         {
-            return _campaignDataAccess.GetTrendingCampaigns(hours);
+            return _campaignDataAccess.GetTrendingCampaigns(hours, pageNumber, pageSize);
         }
 
         public int GetTotalLikesForCampaign(int campaignId)
@@ -133,9 +133,9 @@ namespace FundHopeBLL.Campaign
             return _campaignDataAccess.GetTotalLikesForCampaign(campaignId);
         }
 
-        public List<BaseCampaign> GetTopLikedCampaigns()
+        public List<BaseCampaign> GetTopLikedCampaigns(int pageNumber, int pageSize)
         {
-            return _campaignDataAccess.GetTopLikedCampaigns();
+            return _campaignDataAccess.GetTopLikedCampaigns(pageNumber, pageSize);
         }
 
         public Dictionary<int, List<int>> GetLikesForAllUsers()

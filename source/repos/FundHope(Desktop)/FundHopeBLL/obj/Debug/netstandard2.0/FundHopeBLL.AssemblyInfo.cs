@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FundHopeBLL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5e60cd38ca84fd652a1138226c312909aade692")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+138c2ce306626a5791be6c7bd583ac2337096011")]
 [assembly: System.Reflection.AssemblyProductAttribute("FundHopeBLL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FundHopeBLL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

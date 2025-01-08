@@ -4,6 +4,9 @@ using FundHopeDAL.PaymentStrategy;
 using FundHopeShared.Campaign;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Http;
+using System;
+using System.Collections.Generic;
 
 public class CampaignPaymentModel : PageModel
 {
@@ -23,8 +26,12 @@ public class CampaignPaymentModel : PageModel
     [BindProperty]
     public string ExpirationDate { get; set; }
 
+    [BindProperty]
+    public string PayPalEmail { get; set; }
+
     public BaseCampaign Campaign { get; private set; }
     public IEnumerable<string> PaymentMethods { get; private set; }
+    public string PaymentMessage { get; private set; }
 
     public CampaignPaymentModel(
         ICampaignService campaignService,
@@ -51,31 +58,47 @@ public class CampaignPaymentModel : PageModel
 
     public IActionResult OnPostDonate(int campaignId)
     {
-        // error handling
+        // Validate donation amount
         if (DonationAmount <= 0)
         {
             ModelState.AddModelError("DonationAmount", "Donation amount must be a positive value.");
             return Page();
         }
 
+        // Validate payment method
         if (string.IsNullOrEmpty(PaymentMethod))
         {
             ModelState.AddModelError("PaymentMethod", "Please select a valid payment method.");
             return Page();
         }
 
-        // handle credit card payment method
+        // Initialize the payment strategy
         IPaymentStrategy paymentStrategy;
         try
         {
             if (PaymentMethod == "CreditCard")
             {
+                if (string.IsNullOrWhiteSpace(CardNumber) || string.IsNullOrWhiteSpace(ExpirationDate))
+                {
+                    ModelState.AddModelError("PaymentMethod", "Credit card details are required.");
+                    return Page();
+                }
+
                 paymentStrategy = new CreditCardPaymentStrategy(CardNumber, ExpirationDate);
+            }
+            else if (PaymentMethod == "PayPal")
+            {
+                if (string.IsNullOrWhiteSpace(PayPalEmail))
+                {
+                    ModelState.AddModelError("PaymentMethod", "PayPal email is required.");
+                    return Page();
+                }
+
+                paymentStrategy = new PayPalPaymentStrategy(PayPalEmail);
             }
             else
             {
-                // Custom error message for unsupported payment methods
-                TempData["ErrorMessage"] = "The selected payment method is not supported yet.";
+                TempData["ErrorMessage"] = "The selected payment method is not supported.";
                 return RedirectToPage();
             }
         }
@@ -87,7 +110,6 @@ public class CampaignPaymentModel : PageModel
 
         // Get the userId from session
         int? userId = HttpContext.Session.GetInt32("UserId");
-
         if (userId == null)
         {
             ModelState.AddModelError("", "You must be logged in to donate.");
@@ -96,20 +118,15 @@ public class CampaignPaymentModel : PageModel
 
         try
         {
+            // Set the payment strategy and process the donation
             _paymentProcessor.SetPaymentStrategy(paymentStrategy);
-            _paymentProcessor.ProcessDonation(DonationAmount, campaignId, userId.Value);
+            string paymentMessage = _paymentProcessor.ProcessDonation(DonationAmount, campaignId, userId.Value);
 
-            // details to show on success page
-            var campaign = _campaignService.GetCampaignById(campaignId);
-            if (campaign != null)
-            {
-                HttpContext.Session.SetString("DonationAmount", DonationAmount.ToString());
-                HttpContext.Session.SetString("CampaignName", campaign.Title);
-                HttpContext.Session.SetString("CreatorName", campaign.UserName); 
-            }
+            // Display success message
+            TempData["DonationSuccess"] = paymentMessage;
 
-            // redirect to the DonationSuccess page
-            return RedirectToPage("DonationSuccess");
+            // Redirect to a success page or stay on the same page
+            return RedirectToPage();
         }
         catch (Exception ex)
         {
@@ -117,6 +134,5 @@ public class CampaignPaymentModel : PageModel
             return Page();
         }
     }
-
 
 }

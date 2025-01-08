@@ -30,7 +30,7 @@ namespace FundHope_Desktop_
 
         private void buttonLogin_Click(object sender, EventArgs e)
         {
-            string username = textBoxUsername.Text;
+            string username = textBoxUsername.Text.ToLower();
             string password = textBoxPassword.Text;
 
             try

@@ -547,73 +547,85 @@ namespace FundHopeDAL
             }
         }
 
-        public List<BaseCampaign> GetTopLikedCampaigns()
+        public List<BaseCampaign> GetTopLikedCampaigns(int pageNumber, int pageSize)
         {
-            List<BaseCampaign> campaigns = new List<BaseCampaign>();
+            var campaigns = new List<BaseCampaign>();
+            var offset = (pageNumber - 1) * pageSize;
+
+            string query = @"
+        SELECT C.Id, C.Title, C.CategoryId, C.Picture, C.Description, 
+               C.AmountToRaise, C.AmountRaised, COUNT(L.CampaignID) AS LikeCount
+        FROM Campaigns C
+        LEFT JOIN Likes L ON C.Id = L.CampaignID
+        GROUP BY C.Id, C.Title, C.CategoryId, C.Picture, C.Description, 
+                 C.AmountToRaise, C.AmountRaised
+        ORDER BY LikeCount DESC
+        OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY;";
 
             try
             {
-                using (SqlConnection connection = new SqlConnection(_connectionString))
+                using (var conn = new SqlConnection(_connectionString))
                 {
-                    string query = @"
-            SELECT C.Id, C.Title, C.CategoryId, C.Picture, C.Description, C.AmountToRaise, C.AmountRaised, COUNT(L.CampaignID) AS LikeCount
-            FROM Campaigns C
-            LEFT JOIN Likes L ON C.Id = L.CampaignID
-            GROUP BY C.Id, C.Title, C.CategoryId, C.Picture, C.Description, C.AmountToRaise, C.AmountRaised
-            ORDER BY LikeCount DESC;";
+                    var cmd = new SqlCommand(query, conn);
+                    cmd.Parameters.AddWithValue("@Offset", offset);
+                    cmd.Parameters.AddWithValue("@PageSize", pageSize);
 
-                    SqlCommand command = new SqlCommand(query, connection);
-                    connection.Open();
-                    SqlDataReader reader = command.ExecuteReader();
-
-                    while (reader.Read())
+                    conn.Open();
+                    using (var reader = cmd.ExecuteReader())
                     {
-                        campaigns.Add(new BaseCampaign
+                        while (reader.Read())
                         {
-                            Id = Convert.ToInt32(reader["Id"]),
-                            Title = reader["Title"].ToString(),
-                            Category = (CampaignCategory)(int)reader["CategoryId"],
-                            Picture = reader["Picture"].ToString(),
-                            Description = reader["Description"].ToString(),
-                            AmountToRaise = Convert.ToDecimal(reader["AmountToRaise"]),
-                            AmountRaised = Convert.ToDecimal(reader["AmountRaised"]),
-                            TotalLikes = Convert.ToInt32(reader["LikeCount"])
-                        });
+                            var campaign = new BaseCampaign
+                            {
+                                Id = Convert.ToInt32(reader["Id"]),
+                                Title = reader["Title"].ToString(),
+                                Category = (CampaignCategory)(int)reader["CategoryId"],
+                                Picture = reader["Picture"].ToString(),
+                                Description = reader["Description"].ToString(),
+                                AmountToRaise = Convert.ToDecimal(reader["AmountToRaise"]),
+                                AmountRaised = Convert.ToDecimal(reader["AmountRaised"]),
+                                TotalLikes = Convert.ToInt32(reader["LikeCount"])
+                            };
+                            campaigns.Add(campaign);
+                        }
                     }
                 }
             }
             catch (SqlException ex)
             {
                 Console.WriteLine($"SQL Error occurred while retrieving top liked campaigns: {ex.Message}");
-                return new List<BaseCampaign>();
             }
             catch (Exception ex)
             {
                 Console.WriteLine($"An error occurred: {ex.Message}");
-                return new List<BaseCampaign>();
             }
 
             return campaigns;
         }
 
-        public List<BaseCampaign> GetTrendingCampaigns(int hours)
+        public List<BaseCampaign> GetTrendingCampaigns(int hours, int pageNumber, int pageSize)
         {
             List<BaseCampaign> campaigns = new List<BaseCampaign>();
+            int offset = (pageNumber - 1) * pageSize;
+
+            string query = @"
+    SELECT C.Id, C.Title, C.Picture, C.CategoryId, COUNT(L.CampaignID) AS RecentLikes
+    FROM Campaigns C
+    JOIN Likes L ON C.Id = L.CampaignID
+    WHERE L.LikedAt >= DATEADD(HOUR, @HoursAgo, GETDATE())
+    GROUP BY C.Id, C.Title, C.Picture, C.CategoryId
+    ORDER BY RecentLikes DESC
+    OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY;";
 
             try
             {
                 using (SqlConnection connection = new SqlConnection(_connectionString))
                 {
-                    string query = @"
-            SELECT C.Id, C.Title, C.Picture, C.CategoryId, COUNT(L.CampaignID) AS RecentLikes
-            FROM Campaigns C
-            JOIN Likes L ON C.Id = L.CampaignID
-            WHERE L.LikedAt >= DATEADD(HOUR, @HoursAgo, GETDATE())
-            GROUP BY C.Id, C.Title, C.Picture, C.CategoryId
-            ORDER BY RecentLikes DESC;";
-
                     SqlCommand command = new SqlCommand(query, connection);
-                    command.Parameters.AddWithValue("@HoursAgo", -hours);
+                    command.Parameters.AddWithValue("@HoursAgo", -hours); // Use negative to adjust for hours in the past
+                    command.Parameters.AddWithValue("@Offset", offset);
+                    command.Parameters.AddWithValue("@PageSize", pageSize);
+
                     connection.Open();
                     SqlDataReader reader = command.ExecuteReader();
 

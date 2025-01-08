@@ -12,10 +12,9 @@ namespace FundHopeBLL.PaymentStrategy
             _email = email;
         }
 
-        public void ProcessPayment(decimal amount)
+        public string ProcessPayment(decimal amount)
         {
-            // logic for processing PayPal payment
-            Console.WriteLine($"Processing PayPal payment of {amount:C} using email {_email}");
+            return $"Payment of {amount:C} successfully processed using PayPal with email {_email}.";
         }
     }
 }
