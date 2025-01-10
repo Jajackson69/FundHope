@@ -16,5 +16,8 @@ namespace FundHopeDAL.User
         DataTable GetAllDeletedRegularUsers();
         bool UpdateRegularUser(RegularUser user);
         void DeleteRegularUser(int userId, string deletionReason, int deletedBy);
+        string GetUsernameById(int userId);
+        BaseUser GetUserById(int userId);
+
     }
 }

@@ -1,0 +1,393 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\obj\\Release\\net8.0\\scopedcss\\projectbundle\\FundHope(Web) Presentation.bundle.scp.css",
+      "PackagePath": "staticwebassets\\FundHope(Web) Presentation.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignDetails.css",
+      "PackagePath": "staticwebassets\\css\\CampaignDetails.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignOwnerDetails.css",
+      "PackagePath": "staticwebassets\\css\\CampaignOwnerDetails.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\Campaigns.css",
+      "PackagePath": "staticwebassets\\css\\Campaigns.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\CampaignsList.css",
+      "PackagePath": "staticwebassets\\css\\CampaignsList.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\DonationSuccess.css",
+      "PackagePath": "staticwebassets\\css\\DonationSuccess.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\EditCampaign.css",
+      "PackagePath": "staticwebassets\\css\\EditCampaign.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\BlindKidDog.jpg",
+      "PackagePath": "staticwebassets\\images\\BlindKidDog.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\City park.jpg",
+      "PackagePath": "staticwebassets\\images\\City park.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\Community park.jpg",
+      "PackagePath": "staticwebassets\\images\\Community park.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\Green park.jpg",
+      "PackagePath": "staticwebassets\\images\\Green park.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\Groceries.jpg",
+      "PackagePath": "staticwebassets\\images\\Groceries.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\Max.jpg",
+      "PackagePath": "staticwebassets\\images\\Max.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\Oasis.jpg",
+      "PackagePath": "staticwebassets\\images\\Oasis.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\Park for the people.jpg",
+      "PackagePath": "staticwebassets\\images\\Park for the people.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\Park.jpg",
+      "PackagePath": "staticwebassets\\images\\Park.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\a7b031a0-9c6e-4af8-a47f-388c658ee867.JPG",
+      "PackagePath": "staticwebassets\\images\\a7b031a0-9c6e-4af8-a47f-388c658ee867.JPG"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\asics.webp",
+      "PackagePath": "staticwebassets\\images\\asics.webp"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\basketball.jpg",
+      "PackagePath": "staticwebassets\\images\\basketball.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\civ-drapeau.jpg",
+      "PackagePath": "staticwebassets\\images\\civ-drapeau.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\image_123650291 (1).JPG",
+      "PackagePath": "staticwebassets\\images\\image_123650291 (1).JPG"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\sweets.jpg",
+      "PackagePath": "staticwebassets\\images\\sweets.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\images\\teacheronearm.jpg",
+      "PackagePath": "staticwebassets\\images\\teacheronearm.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\js\\scripts.js",
+      "PackagePath": "staticwebassets\\js\\scripts.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\987f653c-03d4-48bb-be7d-07abb4408ebf.JPG",
+      "PackagePath": "staticwebassets\\uploads\\987f653c-03d4-48bb-be7d-07abb4408ebf.JPG"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\Cats.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\Cats.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\FIELD.jpg",
+      "PackagePath": "staticwebassets\\uploads\\FIELD.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\IMG_5636.JPG",
+      "PackagePath": "staticwebassets\\uploads\\IMG_5636.JPG"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\a2b2a6df-ffde-424f-aff2-00bcddc74afa.JPG",
+      "PackagePath": "staticwebassets\\uploads\\a2b2a6df-ffde-424f-aff2-00bcddc74afa.JPG"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\bc6cf7e1-0e8a-49aa-9db6-3ff561acc690.JPG",
+      "PackagePath": "staticwebassets\\uploads\\bc6cf7e1-0e8a-49aa-9db6-3ff561acc690.JPG"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\cat.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\cat.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\cr7.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\cr7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\cuttlefish.jpeg",
+      "PackagePath": "staticwebassets\\uploads\\cuttlefish.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\ashid\\Desktop\\FHope\\jackson_project\\source\\repos\\FundHope(Desktop)\\FundHope(Web)\\wwwroot\\uploads\\image_123650291 (1).JPG",
+      "PackagePath": "staticwebassets\\uploads\\image_123650291 (1).JPG"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.FundHope(Web) Presentation.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.FundHope(Web) Presentation.props",
+      "PackagePath": "build\\FundHope(Web) Presentation.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FundHope(Web) Presentation.props",
+      "PackagePath": "buildMultiTargeting\\FundHope(Web) Presentation.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.FundHope(Web) Presentation.props",
+      "PackagePath": "buildTransitive\\FundHope(Web) Presentation.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

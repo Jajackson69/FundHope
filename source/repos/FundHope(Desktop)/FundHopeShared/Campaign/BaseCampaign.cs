@@ -20,6 +20,7 @@ namespace FundHopeShared.Campaign
         public string Status { get; set; }
         public int RecentLikes { get; set; }
         public int TotalLikes { get; set; }
+        public bool IsLiked { get; set; }
 
     }
 }

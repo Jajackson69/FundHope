@@ -15,12 +15,16 @@ namespace FundHopeBLL.Campaign
         List<BaseCampaign> GetPagedCampaigns(int pageNumber, int pageSize);
         int GetCampaignsCount();
         void LikeCampaign(int userId, int campaignId, int category);
+        void RemoveLike(int userId, int campaignId, int categoryId);
         bool HasUserLiked(int userId, int campaignId, int category);
         List<BaseCampaign> GetRecommendedCampaigns(int userId);
         List<BaseCampaign> GetTrendingCampaigns(int hours, int pageNumber, int pageSize);
         int GetTotalLikesForCampaign(int campaignId);
         List<BaseCampaign> GetTopLikedCampaigns(int pageNumber, int pageSize);
         Dictionary<int, List<int>> GetLikesForAllUsers();
+        List<int> GetLikedCampaignsForUser(int userId);
+        List<Contribution> GetTopDonationsByCampaignId(int campaignId, int count);
+
 
     }
 }

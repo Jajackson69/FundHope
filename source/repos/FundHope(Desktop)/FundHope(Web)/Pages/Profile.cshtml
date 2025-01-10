@@ -1,4 +1,17 @@
 ﻿@page
 @model FundHope_Web_.Pages.ProfileModel
 @{
+    ViewData["Title"] = "User Profile";
 }
+
+<h2>Your Profile</h2>
+
+<div>
+    <p><strong>Username:</strong> @Model.Username</p>
+    <p><strong>Email:</strong> @Model.Email</p>
+    <p><strong>Password:</strong> **Hidden for security**</p>
+    <p><strong>Account Created:</strong> @Model.CreatedAt</p>
+
+    
+</div>
+

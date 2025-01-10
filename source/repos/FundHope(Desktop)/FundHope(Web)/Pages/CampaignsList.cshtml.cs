@@ -14,6 +14,7 @@ public class CampaignsListModel : PageModel
     public int PageNumber { get; set; } = 1;
     public string Filter { get; set; } = "All";
     public int Hours { get; set; }
+    public List<int> LikedCampaigns { get; set; } 
 
     public CampaignsListModel(ICampaignService campaignService)
     {
@@ -26,52 +27,45 @@ public class CampaignsListModel : PageModel
         Filter = filter;
         Hours = hours;
 
-        // Ensure proper pagination and filter handling
-        if (Filter == "Trending")
+        // Retrieve liked campaigns from session or database only if user is logged in
+        var userId = HttpContext.Session.GetInt32("UserId");
+        if (userId.HasValue)
         {
-            GetCampaignsForFilter(hours: hours);
-        }
-        else if (Filter == "TopLiked")
-        {
-            GetCampaignsForFilter();
+            LikedCampaigns = _campaignService.GetLikedCampaignsForUser(userId.Value);
         }
         else
         {
-            GetCampaignsForFilter();
+            LikedCampaigns = new List<int>(); // Clear or reset likes if user is not logged in
         }
+
+        GetCampaigns();
 
         return Page();
     }
 
-    private void GetCampaignsForFilter(int hours = 24)
+    private void GetCampaigns()
     {
         TotalCampaigns = _campaignService.GetCampaignsCount();
         TotalPages = (int)Math.Ceiling((double)TotalCampaigns / PageSize);
 
-        switch (Filter)
+        Campaigns = Filter switch
         {
-            case "Trending":
-                Campaigns = _campaignService.GetTrendingCampaigns(Hours, PageNumber, PageSize);
-                break;
-            case "TopLiked":
-                Campaigns = _campaignService.GetTopLikedCampaigns(PageNumber, PageSize);
-                break;
-            default:
-                Campaigns = _campaignService.GetPagedCampaigns(PageNumber, PageSize);
-                break;
-        }
+            "Trending" => _campaignService.GetTrendingCampaigns(Hours, PageNumber, PageSize),
+            "TopLiked" => _campaignService.GetTopLikedCampaigns(PageNumber, PageSize),
+            _ => _campaignService.GetPagedCampaigns(PageNumber, PageSize)
+        };
 
-        if (Campaigns.Count == 0)
+        if (!Campaigns.Any())
         {
             TempData["Message"] = Filter == "Trending"
                 ? "No campaigns are trending right now! Like a campaign to make it trending!"
                 : "No campaigns found for this filter!";
         }
 
-        // populate TotalLikes for each campaign
         foreach (var campaign in Campaigns)
         {
             campaign.TotalLikes = _campaignService.GetTotalLikesForCampaign(campaign.Id);
+            campaign.IsLiked = LikedCampaigns.Contains(campaign.Id); // Add flag for liked campaigns
         }
     }
 
@@ -82,27 +76,31 @@ public class CampaignsListModel : PageModel
         if (!userId.HasValue)
         {
             ModelState.AddModelError(string.Empty, "You must be logged in to like a campaign.");
-            return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber });
+            return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber, filter = Filter });
         }
 
         try
         {
             int userIdValue = userId.Value;
 
-            // check if already liked
             if (_campaignService.HasUserLiked(userIdValue, campaignId, (int)category))
             {
-                ModelState.AddModelError(string.Empty, "You have already liked this campaign.");
-                return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber });
+                // User has already liked the campaign, hence unlike it
+                _campaignService.RemoveLike(userIdValue, campaignId, (int)category);
+            }
+            else
+            {
+                // User has not liked the campaign yet, hence like it
+                _campaignService.LikeCampaign(userIdValue, campaignId, (int)category);
             }
 
-            _campaignService.LikeCampaign(userIdValue, campaignId, (int)category);
-            return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber });
+            return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber, filter = Filter });
         }
         catch (Exception ex)
         {
-            ModelState.AddModelError(string.Empty, "An error occurred while liking the campaign.");
-            return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber });
+            ModelState.AddModelError(string.Empty, "An error occurred while liking/unliking the campaign.");
+            return RedirectToPage("/CampaignsList", new { pageNumber = PageNumber, filter = Filter });
         }
     }
+
 }

@@ -1,4 +1,3 @@
-using Azure.Core;
 using FundHopeShared.Campaign;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc;
@@ -16,6 +15,9 @@ public class EditCampaignModel : PageModel
     [BindProperty]
     public BaseCampaign Campaign { get; set; }
 
+    [BindProperty]
+    public CampaignCategory SelectedCategory { get; set; }
+
     public IActionResult OnGet(int id)
     {
         Campaign = _campaignService.GetCampaignById(id);
@@ -30,32 +32,35 @@ public class EditCampaignModel : PageModel
     {
         if (ModelState.IsValid)
         {
-            // If the user has uploaded a new image, handle the upload
+            // Handle image upload if a new image is uploaded
             if (Request.Form.Files.Count > 0)
             {
                 var file = Request.Form.Files[0];
-                // Logic to save the file and get its path (ensure the path matches your file structure)
                 var filePath = Path.Combine("wwwroot/images", file.FileName);
                 using (var stream = new FileStream(filePath, FileMode.Create))
                 {
                     file.CopyTo(stream);
                 }
-
-                // Set the new picture path
                 Campaign.Picture = "/images/" + file.FileName;
             }
             else
             {
-                // If no file is uploaded, retain the current picture path
+                // Retain existing picture if no new image is uploaded
                 var existingCampaign = _campaignService.GetCampaignById(id);
-                Campaign.Picture = existingCampaign.Picture; // Keep existing picture
+                Campaign.Picture = existingCampaign.Picture;
             }
 
-            // Save the updated campaign details
+            // Set the category using the selected enum value
+            Campaign.Category = SelectedCategory;
+
+            // Update the campaign
             _campaignService.UpdateCampaign(Campaign);
             return RedirectToPage("/CampaignOwnerDetails", new { id = Campaign.Id });
         }
-
+        else if (!ModelState.IsValid)
+        {
+            return RedirectToPage("/CampaignOwnerDetails", new { id = Campaign.Id });
+        }
         return Page();
     }
 }

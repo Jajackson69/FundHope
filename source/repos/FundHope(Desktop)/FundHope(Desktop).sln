@@ -13,7 +13,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FundHopeDAL", "FundHopeDAL\
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FundHopeShared", "FundHopeShared\FundHopeShared.csproj", "{FAAA3416-1156-41CA-837A-A9F153D7BCD8}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UnitTest", "UnitTest\UnitTest.csproj", "{41E342A9-D7A6-4194-8307-38C59FCDB1A8}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Test", "Test\Test.csproj", "{C2516FF0-91A2-4A49-9746-1531352C4F71}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -41,10 +41,10 @@ Global
 		{FAAA3416-1156-41CA-837A-A9F153D7BCD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FAAA3416-1156-41CA-837A-A9F153D7BCD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FAAA3416-1156-41CA-837A-A9F153D7BCD8}.Release|Any CPU.Build.0 = Release|Any CPU
-		{41E342A9-D7A6-4194-8307-38C59FCDB1A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{41E342A9-D7A6-4194-8307-38C59FCDB1A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{41E342A9-D7A6-4194-8307-38C59FCDB1A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{41E342A9-D7A6-4194-8307-38C59FCDB1A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2516FF0-91A2-4A49-9746-1531352C4F71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2516FF0-91A2-4A49-9746-1531352C4F71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2516FF0-91A2-4A49-9746-1531352C4F71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2516FF0-91A2-4A49-9746-1531352C4F71}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

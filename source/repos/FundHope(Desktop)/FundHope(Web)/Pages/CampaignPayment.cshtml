@@ -4,59 +4,66 @@
 <div class="donation-form">
     <h3>Donate to this Campaign</h3>
 
-    @if (Model.Campaign != null)
+    @if (HttpContext.Session.GetString("Username") != null)
     {
-        <form method="post" asp-page-handler="Donate">
-            <input type="hidden" name="campaignId" value="@Model.Campaign.Id" />
+        @if (Model.Campaign != null)
+        {
+            <form method="post" asp-page-handler="Donate">
+                <input type="hidden" name="campaignId" value="@Model.Campaign.Id" />
 
-            <label for="DonationAmount">Donation Amount (€):</label>
-            <input type="number" asp-for="DonationAmount" min="1" required />
+                <label for="DonationAmount">Donation Amount (€):</label>
+                <input type="number" asp-for="DonationAmount" min="1" required />
 
-            <label for="PaymentMethod">Payment Method:</label>
-            <select asp-for="PaymentMethod" required>
-                <option value="" disabled selected>Select a payment method</option>
-                @foreach (var method in Model.PaymentMethods)
-                {
-                    <option value="@method">@method</option>
-                }
-            </select>
+                <label for="PaymentMethod">Payment Method:</label>
+                <select asp-for="PaymentMethod" required>
+                    <option value="" disabled selected>Select a payment method</option>
+                    @foreach (var method in Model.PaymentMethods)
+                    {
+                        <option value="@method">@method</option>
+                    }
+                </select>
 
-            <!-- Credit Card Input (only shown if CreditCard is selected) -->
-            <div id="credit-card-fields" style="display: none;">
-                <label for="CardNumber">Card Number:</label>
-                <input type="text" asp-for="CardNumber" maxlength="16" placeholder="Enter your card number" pattern="\d{16,}" title="Card number must be at least 16 digits" required />
+                <!-- Credit Card Input (only shown if CreditCard is selected) -->
+                <div id="credit-card-fields" style="display: none;">
+                    <label for="CardNumber">Card Number:</label>
+                    <input type="text" asp-for="CardNumber" maxlength="16" placeholder="Enter your card number" pattern="\d{16,}" title="Card number must be at least 16 digits" required />
 
-                <label for="ExpirationDate">Expiration Date (MM/YY):</label>
-                <input type="text" asp-for="ExpirationDate" placeholder="MM/YY" pattern="^(0[1-9]|1[0-2])\/\d{2}$" title="Expiration date must be in MM/YY format" required />
+                    <label for="ExpirationDate">Expiration Date (MM/YY):</label>
+                    <input type="text" asp-for="ExpirationDate" placeholder="MM/YY" pattern="^(0[1-9]|1[1-9]|2[0-9]|3[0-1])\/\d{2}$" title="Expiration date must be in MM/YY format" required />
+                </div>
+
+                <!-- PayPal Email Input (only shown if PayPal is selected) -->
+                <div id="paypal-email-fields" style="display: none;">
+                    <label for="PayPalEmail">PayPal Email:</label>
+                    <input type="email" asp-for="PayPalEmail" placeholder="Enter your PayPal email" required />
+                </div>
+
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                <button type="submit">Donate</button>
+            </form>
+        }
+        else
+        {
+            <p>Campaign not found.</p>
+        }
+
+        @if (TempData["DonationSuccess"] != null)
+        {
+            <div class="alert alert-success">
+                @TempData["DonationSuccess"]
             </div>
+        }
 
-            <!-- PayPal Email Input (only shown if PayPal is selected) -->
-            <div id="paypal-email-fields" style="display: none;">
-                <label for="PayPalEmail">PayPal Email:</label>
-                <input type="email" asp-for="PayPalEmail" placeholder="Enter your PayPal email" required />
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger">
+                @TempData["ErrorMessage"]
             </div>
-
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <button type="submit">Donate</button>
-        </form>
+        }
     }
     else
     {
-        <p>Campaign not found.</p>
-    }
-
-    @if (TempData["DonationSuccess"] != null)
-    {
-        <div class="alert alert-success">
-            @TempData["DonationSuccess"]
-        </div>
-    }
-
-    @if (TempData["ErrorMessage"] != null)
-    {
-        <div class="alert alert-danger">
-            @TempData["ErrorMessage"]
-        </div>
+        <p class="alert">You must be logged in to make a donation.</p>
     }
 </div>
 

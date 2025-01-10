@@ -1,0 +1,13 @@
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Release\netstandard2.0\FundHopeDAL.deps.json
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Release\netstandard2.0\FundHopeDAL.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Release\netstandard2.0\FundHopeDAL.pdb
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Release\netstandard2.0\FundHopeShared.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\bin\Release\netstandard2.0\FundHopeShared.pdb
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Release\netstandard2.0\FundHopeDAL.csproj.AssemblyReference.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Release\netstandard2.0\FundHopeDAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Release\netstandard2.0\FundHopeDAL.AssemblyInfoInputs.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Release\netstandard2.0\FundHopeDAL.AssemblyInfo.cs
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Release\netstandard2.0\FundHopeDAL.csproj.CoreCompileInputs.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Release\netstandard2.0\FundHope.7B7E5B83.Up2Date
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Release\netstandard2.0\FundHopeDAL.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeDAL\obj\Release\netstandard2.0\FundHopeDAL.pdb

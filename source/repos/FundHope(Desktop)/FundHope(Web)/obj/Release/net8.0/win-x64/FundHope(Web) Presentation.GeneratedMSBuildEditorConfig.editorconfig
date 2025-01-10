@@ -1,0 +1,123 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FundHope_Web_
+build_property.RootNamespace = FundHope_Web_
+build_property.ProjectDir = C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Web)\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHope(Web)
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/CampaignDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/CampaignOwnerDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25Pd25lckRldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/CampaignPayment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25QYXltZW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Campaigns.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/CampaignsList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FtcGFpZ25zTGlzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/DonationSuccess.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRG9uYXRpb25TdWNjZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/EditCampaign.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRWRpdENhbXBhaWduLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/FAQ.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRkFRLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Goals.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcR29hbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Info.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5mby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Links.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGlua3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9nb3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/NotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Popular.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUG9wdWxhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Recommendations.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVjb21tZW5kYXRpb25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Whoweare.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV2hvd2VhcmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/ashid/Desktop/FHope/jackson_project/source/repos/FundHope(Desktop)/FundHope(Web)/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-pvhaodo9jh

@@ -4,15 +4,15 @@ using FundHopeDAL.PaymentStrategy;
 using FundHopeShared.Campaign;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Http;
-using System;
-using System.Collections.Generic;
+using FundHopeShared;
+
 
 public class CampaignPaymentModel : PageModel
 {
     private readonly ICampaignService _campaignService;
     private readonly IPaymentRepository _paymentRepository;
     private readonly PaymentProcessor _paymentProcessor;
+
 
     [BindProperty]
     public decimal DonationAmount { get; set; }

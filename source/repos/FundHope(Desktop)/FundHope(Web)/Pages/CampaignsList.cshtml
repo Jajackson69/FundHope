@@ -8,11 +8,11 @@
 
 @if (!ViewData.ModelState.IsValid)
 {
-    <div class="alert alert-custom alert-dismissible fade show" role="alert">
-        <strong>Error!</strong>
+        <div class="alert alert-custom alert-dismissible fade show" role="alert">
+            <strong>Error!</strong>
         @ViewData.ModelState.Values.SelectMany(v => v.Errors).FirstOrDefault()?.ErrorMessage ?? "An unknown error occurred. Please try again."
-        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-    </div>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
 }
 
 <h1>Campaigns</h1>
@@ -30,15 +30,15 @@
 <div id="campaignList" class="row">
     @if (!string.IsNullOrEmpty(TempData["Message"] as string))
     {
-        <div class="alert alert-warning" role="alert">
+            <div class="alert alert-warning" role="alert">
             @TempData["Message"]
-        </div>
+            </div>
     }
 
     @foreach (var campaign in Model.Campaigns)
     {
         <div class="col-md-4 mb-4">
-            <div class="card shadow-sm" style="width: 100%;">
+            <div class="card shadow-sm @(campaign.IsLiked ? "red-border" : "")" style="width: 100%;">
                 <img src="@campaign.Picture" class="card-img-top" alt="Image of @campaign.Title">
                 <div class="card-body">
                     <h5 class="card-title">@campaign.Title</h5>
@@ -57,7 +57,7 @@
                         <form method="post" asp-page-handler="LikeCampaign" class="like-form">
                             <input type="hidden" name="campaignId" value="@campaign.Id" />
                             <input type="hidden" name="category" value="@campaign.Category" />
-                            <button type="submit" class="like-btn">
+                            <button type="submit" class="like-btn @(campaign.IsLiked ? "liked" : "")" title="Like this campaign">
                                 <i class="fas fa-heart"></i>
                             </button>
                         </form>
@@ -66,18 +66,18 @@
             </div>
         </div>
     }
-</div>
 
+</div>
 
 <!-- Pagination -->
 @if (Model.TotalPages > 1)
 {
-    <div class="pagination">
+        <div class="pagination">
         @for (int i = 1; i <= Model.TotalPages; i++)
         {
-            <a href="@Url.Page("/CampaignsList", new { pageNumber = i, filter = Model.Filter })" class="btn btn-pagination">
+                    <a href="@Url.Page("/CampaignsList", new { pageNumber = i, filter = Model.Filter })" class="btn btn-pagination">
                 @i
-            </a>
+                    </a>
         }
-    </div>
+        </div>
 }

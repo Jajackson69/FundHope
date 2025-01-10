@@ -72,6 +72,25 @@ namespace FundHopeBLL.Campaign
             _campaignDataAccess.UpdateUserCategoryScore(userId, categoryId, currentScore + 1);
         }
 
+        public void RemoveLike(int userId, int campaignId, int categoryId)
+        {
+            // Check if the user has already liked the campaign
+            bool hasAlreadyLiked = _campaignDataAccess.HasUserLiked(userId, campaignId, categoryId);
+
+            // If the user hasn't liked the campaign, no need to proceed
+            if (!hasAlreadyLiked)
+            {
+                return;
+            }
+
+            // Remove the like
+            _campaignDataAccess.RemoveLike(userId, campaignId, categoryId);
+
+            // Update the user's category score by decrementing it
+            int currentScore = _campaignDataAccess.GetUserCategoryScore(userId, categoryId);
+            _campaignDataAccess.UpdateUserCategoryScore(userId, categoryId, currentScore - 1);
+        }
+
         public bool HasUserLiked(int userId, int campaignId, int category)
         {
             return _campaignDataAccess.HasUserLiked(userId, campaignId, category);
@@ -141,6 +160,16 @@ namespace FundHopeBLL.Campaign
         public Dictionary<int, List<int>> GetLikesForAllUsers()
         {
             return _campaignDataAccess.GetLikesForAllUsers();
+        }
+
+        public List<int> GetLikedCampaignsForUser(int userId)
+        {
+            return _campaignDataAccess.GetLikedCampaignsForUser(userId);
+        }
+
+        public List<Contribution> GetTopDonationsByCampaignId(int campaignId, int count)
+        {
+            return _campaignDataAccess.GetTopDonationsByCampaignId(campaignId, count);
         }
     }
 }

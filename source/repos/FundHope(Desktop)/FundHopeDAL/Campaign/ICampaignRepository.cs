@@ -15,6 +15,7 @@ namespace FundHopeDAL.Interface
         List<BaseCampaign> GetPagedCampaigns(int pageNumber, int pageSize);
         int GetCampaignsCount();
         void AddLike(int userId, int campaignId, int category);
+        void RemoveLike(int userId, int campaignId, int categoryId);
         int GetUserCategoryScore(int userId, int category);
         void UpdateUserCategoryScore(int userId, int categoryId, int score);        
         bool HasUserLiked(int userId, int campaignId, int category);
@@ -23,5 +24,7 @@ namespace FundHopeDAL.Interface
         List<BaseCampaign> GetTopLikedCampaigns(int pageNumber, int pageSize);
         Dictionary<int, List<int>> GetLikesForAllUsers();
         List<BaseCampaign> GetCampaignsByIds(List<int> campaignIds);
+        List<int> GetLikedCampaignsForUser(int userId);
+        List<Contribution> GetTopDonationsByCampaignId(int campaignId, int count);
     }
 }

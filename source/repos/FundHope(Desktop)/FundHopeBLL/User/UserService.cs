@@ -64,6 +64,7 @@ namespace FundHopeBLL.User
         {
             return _userDataAccess.UpdateRegularUser(user);
         }
+
         public void DeleteRegularUser(int userId, string deletionReason)
         {
             // check if there is a logged-in user
@@ -74,5 +75,14 @@ namespace FundHopeBLL.User
 
             _userDataAccess.DeleteRegularUser(userId, deletionReason, LoggedInUser.UserID);
         }
+
+        public string GetUsernameById(int userId)
+        {
+            return _userDataAccess.GetUsernameById(userId);
+        }
+
+        public BaseUser GetUserById(int userId)
+        {  return _userDataAccess.GetUserById(userId);}
+
     }
 }

@@ -1,0 +1,15 @@
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\bin\Release\netstandard2.0\FundHopeBLL.deps.json
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\bin\Release\netstandard2.0\FundHopeBLL.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\bin\Release\netstandard2.0\FundHopeBLL.pdb
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\bin\Release\netstandard2.0\FundHopeDAL.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\bin\Release\netstandard2.0\FundHopeShared.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\bin\Release\netstandard2.0\FundHopeDAL.pdb
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\bin\Release\netstandard2.0\FundHopeShared.pdb
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\obj\Release\netstandard2.0\FundHopeBLL.csproj.AssemblyReference.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\obj\Release\netstandard2.0\FundHopeBLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\obj\Release\netstandard2.0\FundHopeBLL.AssemblyInfoInputs.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\obj\Release\netstandard2.0\FundHopeBLL.AssemblyInfo.cs
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\obj\Release\netstandard2.0\FundHopeBLL.csproj.CoreCompileInputs.cache
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\obj\Release\netstandard2.0\FundHope.6F336421.Up2Date
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\obj\Release\netstandard2.0\FundHopeBLL.dll
+C:\Users\ashid\Desktop\FHope\jackson_project\source\repos\FundHope(Desktop)\FundHopeBLL\obj\Release\netstandard2.0\FundHopeBLL.pdb

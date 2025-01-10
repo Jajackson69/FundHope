@@ -288,6 +288,95 @@ namespace FundHopeDAL.User
                 }
             }
         }
+        public string GetUsernameById(int userId)
+        {
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(_connectionString))
+                {
+                    connection.Open();
+                    string query = "SELECT Username FROM Users WHERE UserID = @UserID";
+                    using (SqlCommand command = new SqlCommand(query, connection))
+                    {
+                        command.Parameters.Add(new SqlParameter("@UserID", userId));
+                        return (string)command.ExecuteScalar();
+                    }
+                }
+            }
+            catch (SqlException ex)
+            {
+                Console.WriteLine($"SQL Error: {ex.Message}");
+                return null; 
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+                return null;
+            }
+        }
+        public BaseUser GetUserById(int userId)
+        {
+            string query = @"SELECT UserID, Username, Password, Email, RoleID, CreatedAt 
+                     FROM Users 
+                     WHERE UserID = @UserID";
+
+            using (var connection = new SqlConnection(_connectionString))
+            {
+                try
+                {
+                    var command = new SqlCommand(query, connection);
+                    command.Parameters.AddWithValue("@UserID", userId);
+
+                    connection.Open();
+
+                    using (var reader = command.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            string storedHashedPassword = reader.GetString(reader.GetOrdinal("Password"));
+
+                            int roleId = reader.GetInt32(reader.GetOrdinal("RoleID"));
+
+                            switch (roleId)
+                            {
+                                case 1: // admin
+                                    return new AdminUser
+                                    {
+                                        Id = userId,
+                                        Username = reader.GetString(reader.GetOrdinal("Username")),
+                                        Password = storedHashedPassword,
+                                        Email = reader.GetString(reader.GetOrdinal("Email")),
+                                        CreatedAt = reader.GetDateTime(reader.GetOrdinal("CreatedAt"))
+                                    };
+                                case 2: // regular User
+                                    return new RegularUser
+                                    {
+                                        Id = userId,
+                                        Username = reader.GetString(reader.GetOrdinal("Username")),
+                                        Password = storedHashedPassword,
+                                        Email = reader.GetString(reader.GetOrdinal("Email")),
+                                        CreatedAt = reader.GetDateTime(reader.GetOrdinal("CreatedAt"))
+                                    };
+                                default:
+                                    throw new ArgumentException($"Invalid RoleID: {roleId}");
+                            }
+                        }
+                    }
+                }
+                catch (SqlException ex)
+                {
+                    Console.WriteLine("SQL Error: " + ex.Message);
+                    throw new Exception("An error occurred while fetching the user.", ex);
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine("Error: " + ex.Message);
+                    throw new Exception("An unexpected error occurred while fetching the user.", ex);
+                }
+            }
+
+            return null; // user not found
+        }
 
     }
 }

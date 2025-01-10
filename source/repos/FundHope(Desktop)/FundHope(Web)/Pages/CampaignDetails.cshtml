@@ -1,26 +1,50 @@
 ﻿@page "{id:int}"
 @model CampaignDetailsModel
 
-<link rel="stylesheet" href="~/css/CampaignDetails.css" />
+<head>
+    <link rel="stylesheet" href="~/css/CampaignDetails.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
 
-<div class="campaign-details">
-    <h1>@Model.Campaign.Title</h1>
+<div class="campaign-container">
+    <!-- Campaign Image Section -->
     <div class="campaign-image">
-        <img src="@Model.Campaign.Picture" alt="Campaign Image" />
+        <img src="@Model.Campaign.Picture" alt="@Model.Campaign.Title" />
     </div>
-    <p><strong>Category:</strong> @Model.Campaign.Category</p>
-    <p><strong>Image Description:</strong> @Model.Campaign.ImageDescription</p>
-    <p><strong>Description:</strong> @Model.Campaign.Description</p>
-    <p><strong>Amount to Raise:</strong> $@Model.Campaign.AmountToRaise</p>
-    @if (Model.Campaign.DateLimit.HasValue)
-    {
-        <p><strong>Date Limit:</strong> @Model.Campaign.DateLimit.Value.ToString("MMMM dd, yyyy")</p>
-    }
 
-    <!-- Donate Button -->
+    <!-- Campaign Info Section -->
+    <div class="campaign-info">
+        <h1>@Model.Campaign.Title</h1>
+        <p class="category">@Model.Campaign.Category</p>
+
+        <!-- Progress and Goal Section -->
+        <div class="progress-section">
+            <p class="amount-raised">
+                @Model.Campaign.AmountRaised € raised of @Model.Campaign.AmountToRaise € goal
+            </p>
+            <div class="progress-bar">
+                <div class="progress" style="width: @Model.Campaign.ProgressPercentage%"></div>
+            </div>
+        </div>
+
+        <!-- Campaign Description -->   
+        <div class="campaign-description">
+            <h2>Story</h2>
+            <p>@Model.Campaign.Description</p>
+        </div>
+
+        <!-- Additional Campaign Details -->
+        <div class="campaign-details">
+            <p><strong>Image Description:</strong> @Model.Campaign.ImageDescription</p>
+            <p><strong>End Date:</strong> @Model.Campaign.DateLimit?.ToString("MMMM dd, yyyy")</p>
+        </div>
+    </div>
+
     <div class="donate-button">
         <a asp-page="/CampaignPayment" asp-route-id="@Model.Campaign.Id" class="btn btn-primary">
             Donate Now
         </a>
     </div>
 </div>
+
+<script src="~/js/scripts.js"></script>

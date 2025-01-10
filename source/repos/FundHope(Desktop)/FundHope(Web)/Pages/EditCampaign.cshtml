@@ -3,67 +3,77 @@
 
 <link rel="stylesheet" href="~/css/EditCampaign.css" asp-append-version="true" />
 
-<div class="edit-campaign-container">
-    <h2>Edit Campaign</h2>
+<h2>Edit Campaign</h2>
 
-    <p class="category-reminder">
-        Current Category: <strong>@Model.Campaign.Category.ToString()</strong>
-    </p>
+<p class="category-reminder">
+    Current Category: <strong>@Model.Campaign.Category.ToString()</strong>
+</p>
 
-    <!-- Form with novalidate -->
-    <form method="post" enctype="multipart/form-data" novalidate>
-        <div class="form-group">
-            <label for="Title">Title</label>
-            <input type="text" id="Title" name="Title" value="@Model.Campaign.Title" class="form-control" />
+<!-- Form with novalidate -->
+<form method="post" enctype="multipart/form-data" novalidate>
+    <div class="form-group">
+        <label for="Title">Title</label>
+        <input type="text" id="Title" name="Title" value="@Model.Campaign.Title" class="form-control" required />
+    </div>
+
+    <!-- Current Campaign Image -->
+    <div class="form-group">
+        <label>Current Campaign Image</label>
+        <div class="campaign-image">
+            <img src="@Model.Campaign.Picture" alt="Current Campaign Image" id="zoomImage" />
         </div>
-
-        <!-- Current Campaign Image -->
-        <div class="form-group">
-            <label>Current Campaign Image</label>
-            <div class="campaign-image">
-                <img src="@Model.Campaign.Picture" alt="Current Campaign Image" id="zoomImage" />
-            </div>
-            <!-- Modal for Image Zoom -->
-            <div id="myModal" class="modal">
-                <div class="modal-content">
-                    <span class="close">&times;</span>
-                    <img id="modalImage" src="@Model.Campaign.Picture" alt="Current Campaign Image" />
-                </div>
+        <!-- Modal for Image Zoom -->
+        <div id="myModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <img id="modalImage" src="@Model.Campaign.Picture" alt="Current Campaign Image" />
             </div>
         </div>
+    </div>
 
-        <!-- Upload New Image -->
-        <div class="form-group">
-            <label for="Picture">Upload New Image</label>
-            <input type="file" id="Picture" name="Picture" accept="image/*" />
-            <p class="help-text">Leave blank if you want to keep the current picture.</p>
-        </div>
+    <!-- Upload New Image -->
+    <div class="form-group">
+        <label for="Picture">Upload New Image</label>
+        <input type="file" id="Picture" name="Picture" accept="image/*" />
+        <p class="help-text">Leave blank if you want to keep the current picture.</p>
+    </div>
 
-        <!-- Description -->
-        <div class="form-group">
-            <label for="Description">Description</label>
-            <textarea id="Description" name="Description">@Model.Campaign.Description</textarea>
-        </div>
+    <!-- Description -->
+    <div class="form-group">
+        <label for="Description">Description</label>
+        <textarea id="Description" name="Description" required>@Model.Campaign.Description</textarea>
+    </div>
 
-        <!-- Image Description -->
-        <div class="form-group">
-            <label for="ImageDescription">Image Description</label>
-            <textarea id="ImageDescription" name="ImageDescription">@Model.Campaign.ImageDescription</textarea>
-        </div>
+    <!-- Image Description -->
+    <div class="form-group">
+        <label for="ImageDescription">Image Description</label>
+        <textarea id="ImageDescription" name="ImageDescription">@Model.Campaign.ImageDescription</textarea>
+    </div>
 
-        <!-- Amount to Raise -->
-        <div class="form-group">
-            <label for="AmountToRaise">Goal Amount</label>
-            <input type="number" id="AmountToRaise" name="AmountToRaise" value="@Model.Campaign.AmountToRaise" step="0.01" />
-        </div>
+    <!-- Amount to Raise -->
+    <div class="form-group">
+        <label for="AmountToRaise">Goal Amount</label>
+        <input type="number" id="AmountToRaise" name="AmountToRaise" value="@Model.Campaign.AmountToRaise" step="0.01" required />
+    </div>
 
-        <!-- Date Limit -->
-        <div class="form-group">
-            <label for="DateLimit">End Date</label>
-            <input type="date" id="DateLimit" name="DateLimit" value="@Model.Campaign.DateLimit?.ToString("dd-MM-yyyy")" />
-        </div>
+    <!-- Date Limit -->
+    <div class="form-group">
+        <label for="DateLimit">End Date</label>
+        <input type="date" id="DateLimit" name="DateLimit" value="@Model.Campaign.DateLimit?.ToString("yyyy-MM-dd")" required />
+    </div>
 
-        <!-- Submit Button -->
-        <button type="submit" class="submit-button">Save Changes</button>
-    </form>
-</div>
+    <!-- Category Selection -->
+    <div class="form-group">
+        <label for="CategoryId">Category</label>
+        <select asp-for="SelectedCategory" class="form-control" required>
+            <option value="">Select a category</option>
+            @foreach (var category in Enum.GetValues(typeof(FundHopeShared.Campaign.CampaignCategory)).Cast<FundHopeShared.Campaign.CampaignCategory>())
+            {
+                <option value="@category">@category</option>
+            }
+        </select>
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit" class="submit-button">Save Changes</button>
+</form>

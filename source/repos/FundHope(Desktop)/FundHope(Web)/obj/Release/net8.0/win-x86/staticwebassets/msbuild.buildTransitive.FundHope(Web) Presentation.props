@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\FundHope(Web) Presentation.props" />
+</Project>

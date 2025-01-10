@@ -6,6 +6,7 @@ namespace FundHopeShared.Campaign
     {
         public int CampaignId { get; set; } 
         public int UserId { get; set; } 
+        public string Username { get; set; }
         public decimal Amount { get; set; } 
         public DateTime ContributionDate { get; set; } 
 

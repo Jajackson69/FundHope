@@ -1,0 +1,158 @@
+﻿/* General Card Styling */
+.card {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    margin: 20px auto;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+}
+
+    .card img {
+        width: 100%;
+        height: auto;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+.card-body {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.card-body-left {
+    width: 60%;
+    text-align: left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card-body-right {
+    width: 40%;
+    text-align: left;
+}
+
+.card-title {
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+.card p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #555;
+}
+
+    .card p strong {
+        color: #333;
+    }
+
+/* Progress Section */
+.progress-section {
+    margin: 20px 0;
+}
+
+.amount-raised {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #e6e6e6;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+    .progress-bar .progress {
+        height: 100%;
+        background-color: #28a745;
+        border-radius: 6px;
+        transition: width 0.4s ease-in-out;
+    }
+
+
+/* Donators List Styling */
+.top-donators h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.top-donators ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.top-donators li {
+    padding: 8px 0;
+    font-size: 16px;
+    color: #555;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Button Styling */
+.donate-button {
+    text-align: center;
+    margin-top: 15px;
+}
+
+    .donate-button .btn {
+        background-color: #28a745;
+        color: white;
+        text-decoration: none;
+        padding: 12px 18px;
+        border-radius: 5px;
+        display: inline-block;
+        font-size: 18px;
+        text-align: center;
+        margin-top: 15px;
+        transition: background-color 0.3s ease;
+    }
+
+        .donate-button .btn:hover {
+            background-color: #218838;
+        }
+/* Highlight the card if the campaign is liked */
+.red-border {
+    border: 2px solid red;
+}
+
+/* Default like button styling */
+.like-btn {
+    background: none;
+    border: none;
+    color: gray;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+    /* Highlight the like button if the campaign is liked */
+    .like-btn.liked {
+        color: red;
+    }
+
+    /* Like button hover effect */
+    .like-btn:hover {
+        color: darkred;
+    }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .card {
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    .progress-bar {
+        height: 10px;
+    }
+}

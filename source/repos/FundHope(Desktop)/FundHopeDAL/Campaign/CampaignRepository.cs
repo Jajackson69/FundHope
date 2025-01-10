@@ -6,6 +6,7 @@ using System.Linq;
 using FundHopeDAL.Interface;
 using FundHopeShared;
 using FundHopeShared.Campaign;
+using Stripe.Terminal;
 
 namespace FundHopeDAL
 {
@@ -109,11 +110,11 @@ namespace FundHopeDAL
                 using (var conn = new SqlConnection(_connectionString))
                 {
                     string query = @"UPDATE Campaigns 
-                             SET Title = @Title, Picture = @Picture, 
-                                 Description = @Description, ImageDescription = @ImageDescription, 
-                                 AmountToRaise = @AmountToRaise, AmountRaised = @AmountRaised, 
-                                 DateLimit = @DateLimit
-                             WHERE Id = @Id";
+                     SET Title = @Title, Picture = @Picture, 
+                         Description = @Description, ImageDescription = @ImageDescription, 
+                         AmountToRaise = @AmountToRaise, AmountRaised = @AmountRaised, 
+                         DateLimit = @DateLimit, CategoryId = @CategoryId
+                     WHERE Id = @Id";
 
                     using (var cmd = new SqlCommand(query, conn))
                     {
@@ -126,6 +127,7 @@ namespace FundHopeDAL
                         cmd.Parameters.AddWithValue("@AmountRaised", campaign.AmountRaised);
                         cmd.Parameters.AddWithValue("@StartDate", campaign.StartDate ?? DateTime.Now);
                         cmd.Parameters.AddWithValue("@DateLimit", campaign.DateLimit ?? DateTime.Now.AddMonths(1));
+                        cmd.Parameters.AddWithValue("@CategoryId", campaign.Category);
 
                         conn.Open();
                         cmd.ExecuteNonQuery();
@@ -138,6 +140,7 @@ namespace FundHopeDAL
                 throw new Exception("An error occurred while updating the campaign.", ex);
             }
         }
+
 
         public void DeleteCampaign(int id)
         {
@@ -186,6 +189,7 @@ namespace FundHopeDAL
                                     ImageDescription = (string)reader["ImageDescription"],
                                     AmountToRaise = (decimal)reader["AmountToRaise"],
                                     AmountRaised = (decimal)reader["AmountRaised"],
+                                    ProgressPercentage = (decimal)reader["ProgressPercentage"],
                                     DateLimit = reader["DateLimit"] as DateTime?,
                                     UserName = (string)reader["UserName"],
                                 };
@@ -212,9 +216,11 @@ namespace FundHopeDAL
             var campaigns = new List<BaseCampaign>();
 
             string query = @"SELECT c.Id, c.Title, c.AmountToRaise, c.AmountRaised, c.ProgressPercentage, 
-                    cat.CategoryName AS Category, c.Status, c.StartDate, c.DateLimit, c.UserName, c.CategoryId
-             FROM Campaigns c 
-             INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId";
+            cat.CategoryName AS Category, c.Status, c.StartDate, c.DateLimit, c.UserName, c.CategoryId
+     FROM Campaigns c 
+     INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId
+     WHERE c.ApprovalStatus = 'Approved' AND c.Status = 'Active'";
+
 
             try
             {
@@ -257,19 +263,19 @@ namespace FundHopeDAL
 
             return campaigns;
         }
-
         public List<BaseCampaign> GetPagedCampaigns(int pageNumber, int pageSize)
         {
             var campaigns = new List<BaseCampaign>();
             var offset = (pageNumber - 1) * pageSize;
 
-            string query = "SELECT c.Id, c.Title, c.AmountToRaise, c.Description, c.UserName, c.AmountRaised, c.ProgressPercentage, " +
-                           "cat.CategoryId AS CategoryId, c.Status, c.StartDate, c.DateLimit, c.ApprovalStatus, u.Email, c.Picture " +
-                           "FROM Campaigns c " +
-                           "INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId " +
-                           "INNER JOIN Users u ON c.UserName = u.UserName " +
-                           "ORDER BY c.StartDate " +
-                           "OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY";
+            string query = @"SELECT c.Id, c.Title, c.AmountToRaise, c.Description, c.UserName, c.AmountRaised, c.ProgressPercentage, 
+                   cat.CategoryId AS CategoryId, c.Status, c.StartDate, c.DateLimit, c.ApprovalStatus, u.Email, c.Picture 
+                   FROM Campaigns c 
+                   INNER JOIN Categories cat ON c.CategoryId = cat.CategoryId 
+                   INNER JOIN Users u ON c.UserName = u.UserName 
+                   WHERE c.ApprovalStatus = 'Approved' AND c.Status = 'Active'
+                   ORDER BY c.StartDate 
+                   OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY";
 
             try
             {
@@ -315,6 +321,7 @@ namespace FundHopeDAL
 
             return campaigns;
         }
+
 
         public int GetCampaignsCount()
         {
@@ -392,6 +399,61 @@ namespace FundHopeDAL
                 Console.WriteLine($"An error occurred: {ex.Message}");
             }
         }
+
+        public void RemoveLike(int userId, int campaignId, int categoryId)
+        {
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    // Check if the like exists before attempting to remove it
+                    string checkQuery = @"
+    SELECT COUNT(1)
+    FROM Likes
+    WHERE UserID = @UserID AND CampaignID = @CampaignID AND CategoryID = @CategoryID;";
+
+                    using (SqlCommand checkCommand = new SqlCommand(checkQuery, connection))
+                    {
+                        checkCommand.Parameters.AddWithValue("@UserID", userId);
+                        checkCommand.Parameters.AddWithValue("@CampaignID", campaignId);
+                        checkCommand.Parameters.AddWithValue("@CategoryID", categoryId);
+
+                        int likeCount = (int)checkCommand.ExecuteScalar();
+                        if (likeCount == 0)
+                        {
+                            throw new Exception("Like not found.");
+                        }
+                    }
+
+                    // Delete the like from the Likes table
+                    string deleteQuery = @"
+    DELETE FROM Likes
+    WHERE UserID = @UserID AND CampaignID = @CampaignID AND CategoryID = @CategoryID;";
+
+                    using (SqlCommand deleteCommand = new SqlCommand(deleteQuery, connection))
+                    {
+                        deleteCommand.Parameters.AddWithValue("@UserID", userId);
+                        deleteCommand.Parameters.AddWithValue("@CampaignID", campaignId);
+                        deleteCommand.Parameters.AddWithValue("@CategoryID", categoryId);
+
+                        deleteCommand.ExecuteNonQuery();
+                    }
+                }
+            }
+            catch (SqlException ex)
+            {
+                Console.WriteLine($"SQL Error occurred while removing like: {ex.Message}");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"An error occurred: {ex.Message}");
+            }
+        }
+
+
+
         // helper method to check if entity exists
         private bool EntityExists(SqlConnection connection, string tableName, string columnName, int id)
         {
@@ -451,6 +513,47 @@ namespace FundHopeDAL
             {
                 Console.WriteLine($"An error occurred: {ex.Message}");
                 return false;
+            }
+        }
+
+        public List<int> GetLikedCampaignsForUser(int userId)
+        {
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    string query = @"
+                SELECT CampaignID
+                FROM Likes
+                WHERE UserID = @UserID";
+
+                    using (SqlCommand command = new SqlCommand(query, connection))
+                    {
+                        command.Parameters.AddWithValue("@UserID", userId);
+
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                            List<int> likedCampaigns = new List<int>();
+                            while (reader.Read())
+                            {
+                                likedCampaigns.Add(reader.GetInt32(0)); // Assuming CampaignID is the first column
+                            }
+                            return likedCampaigns;
+                        }
+                    }
+                }
+            }
+            catch (SqlException ex)
+            {
+                Console.WriteLine($"SQL Error occurred while retrieving liked campaigns: {ex.Message}");
+                return new List<int>();
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"An error occurred: {ex.Message}");
+                return new List<int>();
             }
         }
 
@@ -553,14 +656,15 @@ namespace FundHopeDAL
             var offset = (pageNumber - 1) * pageSize;
 
             string query = @"
-        SELECT C.Id, C.Title, C.CategoryId, C.Picture, C.Description, 
-               C.AmountToRaise, C.AmountRaised, COUNT(L.CampaignID) AS LikeCount
-        FROM Campaigns C
-        LEFT JOIN Likes L ON C.Id = L.CampaignID
-        GROUP BY C.Id, C.Title, C.CategoryId, C.Picture, C.Description, 
-                 C.AmountToRaise, C.AmountRaised
-        ORDER BY LikeCount DESC
-        OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY;";
+    SELECT C.Id, C.Title, C.CategoryId, C.Picture, C.Description, 
+           C.AmountToRaise, C.AmountRaised, COUNT(L.CampaignID) AS LikeCount
+    FROM Campaigns C
+    LEFT JOIN Likes L ON C.Id = L.CampaignID
+    WHERE c.ApprovalStatus = 'Approved' AND c.Status = 'Active'
+    GROUP BY C.Id, C.Title, C.CategoryId, C.Picture, C.Description, 
+             C.AmountToRaise, C.AmountRaised
+    ORDER BY LikeCount DESC
+    OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY;";
 
             try
             {
@@ -603,43 +707,46 @@ namespace FundHopeDAL
             return campaigns;
         }
 
+
         public List<BaseCampaign> GetTrendingCampaigns(int hours, int pageNumber, int pageSize)
         {
-            List<BaseCampaign> campaigns = new List<BaseCampaign>();
-            int offset = (pageNumber - 1) * pageSize;
+            var campaigns = new List<BaseCampaign>();
+            var offset = (pageNumber - 1) * pageSize;
 
             string query = @"
     SELECT C.Id, C.Title, C.Picture, C.CategoryId, COUNT(L.CampaignID) AS RecentLikes
     FROM Campaigns C
     JOIN Likes L ON C.Id = L.CampaignID
-    WHERE L.LikedAt >= DATEADD(HOUR, @HoursAgo, GETDATE())
+    WHERE C.ApprovalStatus = 'Approved' AND C.Status = 'Active' AND L.LikedAt >= DATEADD(HOUR, @HoursAgo, GETDATE())
     GROUP BY C.Id, C.Title, C.Picture, C.CategoryId
     ORDER BY RecentLikes DESC
     OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY;";
 
             try
             {
-                using (SqlConnection connection = new SqlConnection(_connectionString))
+                using (var conn = new SqlConnection(_connectionString))
                 {
-                    SqlCommand command = new SqlCommand(query, connection);
-                    command.Parameters.AddWithValue("@HoursAgo", -hours); // Use negative to adjust for hours in the past
-                    command.Parameters.AddWithValue("@Offset", offset);
-                    command.Parameters.AddWithValue("@PageSize", pageSize);
+                    var cmd = new SqlCommand(query, conn);
+                    cmd.Parameters.AddWithValue("@HoursAgo", -hours); // Use negative to adjust for hours in the past
+                    cmd.Parameters.AddWithValue("@Offset", offset);
+                    cmd.Parameters.AddWithValue("@PageSize", pageSize);
 
-                    connection.Open();
-                    SqlDataReader reader = command.ExecuteReader();
-
-                    while (reader.Read())
+                    conn.Open();
+                    using (var reader = cmd.ExecuteReader())
                     {
-                        campaigns.Add(new BaseCampaign
+                        while (reader.Read())
                         {
-                            Id = Convert.ToInt32(reader["Id"]),
-                            Title = reader["Title"].ToString(),
-                            Picture = reader["Picture"].ToString(),
-                            RecentLikes = Convert.ToInt32(reader["RecentLikes"]),
-                            Description = $"{reader["RecentLikes"]} likes in the last {hours} hours.",
-                            Category = (CampaignCategory)(int)reader["CategoryId"],
-                        });
+                            var campaign = new BaseCampaign
+                            {
+                                Id = Convert.ToInt32(reader["Id"]),
+                                Title = reader["Title"].ToString(),
+                                Picture = reader["Picture"].ToString(),
+                                RecentLikes = Convert.ToInt32(reader["RecentLikes"]),
+                                Description = $"{reader["RecentLikes"]} likes in the last {hours} hours.",
+                                Category = (CampaignCategory)(int)reader["CategoryId"]
+                            };
+                            campaigns.Add(campaign);
+                        }
                     }
                 }
             }
@@ -751,5 +858,51 @@ namespace FundHopeDAL
 
             return campaigns;
         }
+
+        public List<Contribution> GetTopDonationsByCampaignId(int campaignId, int count)
+        {
+            var topDonations = new List<Contribution>();
+
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(_connectionString))
+                {
+                    connection.Open();
+
+                    string query = "SELECT TOP (@Count) * FROM Contributions WHERE CampaignId = @CampaignId ORDER BY Amount DESC";
+                    using (SqlCommand command = new SqlCommand(query, connection))
+                    {
+                        command.Parameters.Add(new SqlParameter("@CampaignId", campaignId));
+                        command.Parameters.Add(new SqlParameter("@Count", count));
+
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                            while (reader.Read())
+                            {
+                                var contribution = new Contribution
+                                {
+                                    CampaignId = reader.GetInt32(reader.GetOrdinal("CampaignId")),
+                                    UserId = reader.GetInt32(reader.GetOrdinal("UserId")),
+                                    Amount = reader.GetDecimal(reader.GetOrdinal("Amount")),
+                                    ContributionDate = reader.GetDateTime(reader.GetOrdinal("ContributionDate"))
+                                };
+                                topDonations.Add(contribution);
+                            }
+                        }
+                    }
+                }
+            }
+            catch (SqlException ex)
+            {
+                Console.WriteLine($"SQL Error occurred while retrieving top donations: {ex.Message}");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"An error occurred while retrieving top donations: {ex.Message}");
+            }
+
+            return topDonations;
+        }
+
     }
 }
